@@ -1,8 +1,11 @@
 ## Fonts + KentFont icons
 
 Font families are defined in [_variables.scss](https://github.com/unikent/kent-theme/blob/develop/scss/_variables.scss).
+
 Font faces for web fonts are in [_fonts.scss](https://github.com/unikent/kent-theme/blob/develop/scss/_fonts.scss).
+
 Arial light is used as the predominant body font. Note that the bold and italic elements use Arial Light Medium.
+
 [KentFont](https://github.com/unikent/kent-font) is used for all icons. Examples and documentation can be found [here](https://static.kent.ac.uk/pantheon/static/webfonts/kentfont/kentfont.html)
 
 
@@ -33,7 +36,7 @@ Optionally, you can also add in image and/or citation (footer) as follows:
 
 ## Pull quote
 
-A pull quote is impemented as a `<blockquote>` tag with a `pull-quote` class. For example...
+A pull quote is imlpemented as a `<blockquote>` tag with a `pull-quote` class. For example...
 
     <blockquote class="pull-quote">
       <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
@@ -56,6 +59,8 @@ A chevron can also be added to the end of the link by adding a `chevron-link` cl
 We're following Bootstrap4's standards for tables.
 
 ## Social Media Links
+
+
 
 ## Social quote
 
