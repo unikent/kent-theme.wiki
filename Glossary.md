@@ -59,9 +59,10 @@
 
 ###Images and video
 * Images
+ * Subject focus, aspect ratio
  * Features
- * Feature panels - subject focus, aspect ratio
- * Parallax feature panel - subject focus, aspect ratio
+ * Feature panels
+ * Parallax feature panel
  * Content page images
   * Alignment
   * Title
