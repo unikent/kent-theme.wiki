@@ -21,7 +21,7 @@
 * Postgraduate
 * Panel backgrounds
 
-###Typographic elements
+###[Typographic elements](https://github.com/unikent/kent-theme/wiki/Typographic-Elements)
 * Fonts (Reference icons/Kent font)
 * Headings and paragraphs (including font styles, bold, italic, pre, code)
 * Pullquote
