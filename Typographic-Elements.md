@@ -10,6 +10,21 @@ Arial light is used as the predominant body font. Note that the bold and italic 
 
 We're following Bootstrap4's standards, i.e. use of bottom margins only, etc.
 
+## Block quote
+
+A block quote is implemented using the `<blockquote>` tag. 
+
+    <blockquote>
+      <img class="img-circle" src="media/images/profile-academic.jpg">
+      <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
+      <footer>
+        <cite>
+          Dr David Hume,
+          <span>School of Astrofrench and Other stuff</span>
+        </cite>
+      </footer>
+    </blockquote>
+
 ## Pull quote
 
 A pull quote is impemented as a `<blockquote>` tag with a `pull-quote` class. For example...
@@ -19,8 +34,6 @@ A pull quote is impemented as a `<blockquote>` tag with a `pull-quote` class. Fo
     </blockquote>
 
 Also, adding the `pull-quote-accent` class, will change the colour of the pull quote to the [brand accent](http://link-to-colours-doc) colour.
-
-## Block quote
 
 ## List
 
