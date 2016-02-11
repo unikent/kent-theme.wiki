@@ -33,7 +33,7 @@
 * Social media links (Reference social media feature)
 * Tags
 
-###Forms
+###Forms and buttons
 * Text input
 * Select
 * Radio
