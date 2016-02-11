@@ -54,8 +54,10 @@ Also, adding the `pull-quote-accent` class, will change the colour of the pull q
 A social quote is impemented as a `<blockquote>` tag with a `social-quote` class. For example...
 
     <blockquote class="social-quote social-quote-twitter">
-      <p>Kent study shows that tourism boost in Malta can aid struggling traditional fishermen.</p>
-      <cite><a href="#">@unikentnews</a></cite>
+      <a href="#">
+        <p>Kent study shows that tourism boost in Malta can aid struggling traditional fishermen.</p>
+        <cite><a href="#">@unikentnews</a></cite>
+      </a>
     </blockquote>
 
 Use one of the following classes as necessary to quote your preferred social media platform:
