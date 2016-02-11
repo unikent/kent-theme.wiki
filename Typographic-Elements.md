@@ -1,4 +1,4 @@
-## Fonts
+## Fonts + KentFont icons
 
 ## Headings + Paragraphs
 
