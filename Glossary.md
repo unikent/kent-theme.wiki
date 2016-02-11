@@ -18,11 +18,11 @@
 
 ###Typographic elements
 * Fonts (Reference icons/Kent font)
-* Headings and paragraphs
+* Headings and paragraphs (including font styles, bold, italic, pre, code)
 * Pullquote
 * Blockquote
-* Lists and links
-* Tables
+* Links (standard, chevron and body text)
+* Tables (standard, shaded)
 * Icons (Kent font)
 * Social media links (Reference social media feature)
 * Tags
@@ -50,7 +50,6 @@
 * Horizontal section navigation 
 * Breadcrumb
 * Side navigation 
-* On-this-page links 
 * On-this-page jump links 
 * Priority link feature
 * Tabs
@@ -79,21 +78,32 @@
 ##Featured content
 
 ###Feature panels
+* Standard feature panel
+* Modal video feature panel
+* Looping video feature panel
+* Search feature panel
+* Map feature panel 
+* Split media feature panel 
+* Parallax feature panel
+* Slider feature panel 
+* Hero feature panel
+* Half-width image feature
+* Social media feature
+* Individual profile feature
+* Editorial feature panel
+* Profile feature panel
+* Impact statement
 
-*Standard feature panel
-*Modal video feature panel
-*Looping video feature panel
-*Search feature panel
-*Map feature panel 
-*Split media feature panel 
-*Parallax feature panel
-*Slider feature panel 
-*Hero feature panel
+###Layouts
+ * Two feature
+ * Standard four feature
+ * Feature with three listed
+ * Overlay feature with four listed
+ * Feature with four listed
 
-
-
-
-###Feature layouts
-###Profile feature
-###Split feature
-###Impact statement
+###Summary listings
+ * News listing
+ * Events listing
+ * Profile listing
+ * Course listing
+ * Project listing
