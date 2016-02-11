@@ -1,5 +1,10 @@
 #Glossary
 
+[[my internal link|internal-ref]] 
+* Core elements
+* Featured content
+* Page types
+
 ##Core elements
 
 ###Grid and page structure
