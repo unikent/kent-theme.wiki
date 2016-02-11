@@ -36,7 +36,7 @@ Optionally, you can also add in image and/or citation (footer) as follows:
 
 ## Pull quote
 
-A pull quote is imlpemented as a `<blockquote>` tag with a `pull-quote` class. For example...
+A pull quote is implemented as a `<blockquote>` tag with a `pull-quote` class. For example...
 
     <blockquote class="pull-quote">
       <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
@@ -60,11 +60,20 @@ We're following Bootstrap4's standards for tables.
 
 ## Social Media Links
 
+Social media links can be added as follows:
 
+    <nav class="content-social">
+      <a title="twitter" href="#" class="kf-twitter"></a>
+      <a title="facebook" href="#" class="kf-facebook"></a>
+      <a title="instagram" href="#" class="kf-instagram"></a>
+      <a title="pinterest" href="#" class="kf-pinterest"></a>
+    </nav>
+
+By default, these will appear in grey scale, but will be animated into a coloured version on hover. Adding the class `content-social-colored` to the `nav` tag will mean that they always appear coloured.
 
 ## Social quote
 
-A social quote is impemented as a `<blockquote>` tag with a `social-quote` class. For example...
+A social quote is implemented as a `<blockquote>` tag with a `social-quote` class. For example...
 
     <blockquote class="social-quote social-quote-twitter">
       <a href="#">
