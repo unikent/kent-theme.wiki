@@ -73,3 +73,27 @@
  * Content page video
  * Closed captioning/transcripts
 * Creating impact with videos and images - selection and quality
+
+
+
+##Featured content
+
+###Feature panels
+
+*Standard feature panel
+*Modal video feature panel
+*Looping video feature panel
+*Search feature panel
+*Map feature panel 
+*Split media feature panel 
+*Parallax feature panel
+*Slider feature panel 
+*Hero feature panel
+
+
+
+
+###Feature layouts
+###Profile feature
+###Split feature
+###Impact statement
