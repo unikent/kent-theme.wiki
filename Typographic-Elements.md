@@ -47,6 +47,10 @@ We're following Bootstrap4's standards for `ul`, `ol`, and `dl` lists.
 
 ## Links
 
+Normal links using the `<a>` tag will be styled according to the brand style, and therefore will look and behave differently depending on where in a page it appears.
+
+A chevron can also be added to the end of the link by adding a `chevron-link` class to an `<a>` tag. 
+
 ## Tables
 
 We're following Bootstrap4's standards for tables.
