@@ -8,5 +8,8 @@
   * [Images & Video](https://github.com/unikent/kent-theme/wiki/Images-and-video)
 * [Featured Content](https://github.com/unikent/kent-theme/wiki/Featured-content)
   * [Feature Panels](https://github.com/unikent/kent-theme/wiki/Feature-panels)
+  * [Panel layouts](https://github.com/unikent/kent-theme/wiki/Panel-layouts)
+  * [Profile feature](https://github.com/unikent/kent-theme/wiki/Profile-feature)
+  * [Impact statement](https://github.com/unikent/kent-theme/wiki/Impact-statement)
 * [Page Types](https://github.com/unikent/kent-theme/wiki/Page-types)
 * [Glossary of Terms](https://github.com/unikent/kent-theme/wiki/Glossary)
