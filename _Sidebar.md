@@ -7,5 +7,6 @@
   * [Navigation](https://github.com/unikent/kent-theme/wiki/Navigation)
   * [Images & Video](https://github.com/unikent/kent-theme/wiki/Images-and-video)
 * [Featured Content](https://github.com/unikent/kent-theme/wiki/Featured-content)
+  * [Feature Panels](https://github.com/unikent/kent-theme/wiki/Feature-panels)
 * [Page Types](https://github.com/unikent/kent-theme/wiki/Page-types)
 * [Glossary of Terms](https://github.com/unikent/kent-theme/wiki/Glossary)
