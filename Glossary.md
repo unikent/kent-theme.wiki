@@ -1,6 +1,5 @@
 #Glossary
 
-
 * [Core elements](#core)
 * [Featured content](#featured)
 * [Page types](#pages)
