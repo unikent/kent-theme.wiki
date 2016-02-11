@@ -1,6 +1,8 @@
 #Glossary
 
-[[my internal link|internal-ref]] 
+
+[Core elements](#core)
+
 * Core elements
 * Featured content
 * Page types
