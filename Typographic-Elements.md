@@ -14,11 +14,9 @@ We're following Bootstrap4's standards, i.e. use of bottom margins only, etc.
 
 A pull quote is impemented as a `<blockquote>` tag with a `pull-quote` class. For example...
 
-```
-<blockquote class="pull-quote">
-  <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
-</blockquote>
-```
+    <blockquote class="pull-quote">
+      <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
+    </blockquote>
 
 You could also use an accented version by adding the `pull-quote-accent` class, which will change the colour of the pull quote to the [brand accent](http://link-to-colours-doc) colour.
 
