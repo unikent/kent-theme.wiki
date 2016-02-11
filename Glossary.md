@@ -100,7 +100,7 @@
 * Profile feature panel
 * Impact statement
 
-###Layouts
+###Feature layouts
  * Two feature
  * Standard four feature
  * Feature with three listed
