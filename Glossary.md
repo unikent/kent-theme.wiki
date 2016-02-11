@@ -101,11 +101,13 @@
 * Impact statement
 
 ###Feature layouts
- * Two feature
- * Standard four feature
- * Feature with three listed
- * Overlay feature with four listed
- * Feature with four listed
+ * Standard feature layout 
+ * Twin feature
+ * Feature with list
+ * Feature with grid
+ * Overlay feature with grid
+ * Overlay feature with list
+
 
 ###Summary listings
  * News listing
