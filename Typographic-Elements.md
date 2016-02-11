@@ -43,9 +43,13 @@ Also, adding the `pull-quote-accent` class, will change the colour of the pull q
 
 ## List
 
+We're following Bootstrap4's standards for `ul`, `ol`, and `dl` lists.
+
 ## Links
 
 ## Tables
+
+We're following Bootstrap4's standards for tables.
 
 ## Social Media Links
 
