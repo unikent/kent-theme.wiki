@@ -83,4 +83,4 @@ Use one of the following classes as necessary to quote your preferred social med
 
 ## Labels/Tags
 
-See the [buttons section](https://github.com/unikent/kent-theme/wiki/Forms-and-buttons) for more information about lable/tag buttons.
+See the [buttons section](https://github.com/unikent/kent-theme/wiki/Forms-and-buttons#labelstags) for more information about lable/tag buttons.
