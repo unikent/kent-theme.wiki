@@ -12,7 +12,13 @@ We're following Bootstrap4's standards, i.e. use of bottom margins only, etc.
 
 ## Block quote
 
-A block quote is implemented using the `<blockquote>` tag. 
+A block quote is implemented using the `<blockquote>` tag. Here is an example:
+
+    <blockquote>
+      <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
+    </blockquote>
+
+Optionally, you can also add in image and/or citation (footer) as follows:
 
     <blockquote>
       <img class="img-circle" src="media/images/profile-academic.jpg">
