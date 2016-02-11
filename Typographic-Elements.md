@@ -16,11 +16,11 @@ A pull quote is impemented as a `<blockquote>` tag with a `pull-quote` class. Fo
 
 ```
 <blockquote class="pull-quote">
-<p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
+  <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
 </blockquote>
 ```
 
-`pull-quote-accent`
+You could also use an accented version by adding the `pull-quote-accent` class, which will change the colour of the pull quote to the [brand accent](http://link-to-colours-doc) colour.
 
 ## Block quote
 
