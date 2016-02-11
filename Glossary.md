@@ -1,13 +1,12 @@
 #Glossary
 
 
-[Core elements](#core)
+* [Core elements](#core)
+* [Featured content](#featured)
+* [Page types](#pages)
 
-* Core elements
-* Featured content
-* Page types
+##<a name="core"></a>Core elements
 
-##Core elements
 
 ###Grid and page structure
 * Grid
@@ -82,7 +81,7 @@
 
 
 
-##Featured content
+##<a name="featured"></a>Featured content
 
 ###Feature panels
 * Standard feature panel
@@ -114,3 +113,8 @@
  * Profile listing
  * Course listing
  * Project listing
+
+
+##<a name="page"></a>Page types
+ * Landing page
+ * Content page
