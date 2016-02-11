@@ -11,6 +11,7 @@
   * [Panel layouts](https://github.com/unikent/kent-theme/wiki/Panel-layouts)
   * [Profile feature](https://github.com/unikent/kent-theme/wiki/Profile-feature)
   * [Impact statement](https://github.com/unikent/kent-theme/wiki/Impact-statement)
+  * [Summary listings](https://github.com/unikent/kent-theme/wiki/Summary-listings)
 * [Page Types](https://github.com/unikent/kent-theme/wiki/Page-types)
   * [Landing page](https://github.com/unikent/kent-theme/wiki/Landing-page)
   * [Section landing page](https://github.com/unikent/kent-theme/wiki/Section-landing-page)
