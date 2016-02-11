@@ -115,6 +115,6 @@
  * Project listing
 
 
-##<a name="page"></a>Page types
+##<a name="pages"></a>Page types
  * Landing page
  * Content page
