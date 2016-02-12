@@ -23,6 +23,6 @@ Adding a `.btn` class to a `<button>` or `<a>` tag will apply the default button
 `.btn-info`, `.btn-success`, `.btn-warning` and `.btn-danger` classes can also be used as necessary for ... buttons.
 
 
-## Labels/Tags
+### Labels/Tags
 
 A button can be displayed as a label/tag by adding the `btn-label` class.
