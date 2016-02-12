@@ -15,7 +15,9 @@ The two containers, if wanted could also be mixed and matched as needed
 
 ## Named Page Sections
 
-### Academic bar/Kent bar
+### Audience bar / Kent bar
+
+
 
 ### Global Navigation
 
