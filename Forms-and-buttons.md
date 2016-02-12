@@ -4,7 +4,7 @@ We're following Bootstrap4's standards for forms. See the Bootstrap4 documentati
 
 ### Search
 
-A search widget can be implemented using a bootstrap form group as follows:
+A standard search widget can be implemented using a bootstrap `form-group` as follows:
 
     <div class="form-group">
       <label for="search" class="sr-only">Search</label>
@@ -16,8 +16,9 @@ A search widget can be implemented using a bootstrap form group as follows:
       </div>
     </div>
 
-## All basic elements
-## Search and inline results
+## Buttons
+
+
 ## Labels/Tags
 
 A button can be displayed as a label/tag by adding the `btn-label` class.
