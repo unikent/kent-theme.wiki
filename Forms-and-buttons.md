@@ -20,7 +20,7 @@ A standard search widget can be implemented using a bootstrap `form-group` as fo
 
 Adding a `.btn` class to a `<button>` or `<a>` tag will apply the default button style. For brand-themed buttons, use `.btn-primary`, `.btn-secondary`, `.btn-tertiary` and `.btn-accent`classes as appropriate.
 
-`.btn-info`, `.btn-success`, `.btn-warning` and `.btn-danger` classes can also be used as necessary for ... buttons.
+`.btn-info`, `.btn-success`, `.btn-warning` and `.btn-danger` classes can also be used as semantically necessary.
 
 
 ### Labels/Tags
