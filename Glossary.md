@@ -51,7 +51,7 @@
  * Play, Right/Left buttons, Search (Reference icons)
 
 
-###Local navigation
+###Sectional and local navigation
 * Horizontal section navigation 
 * Breadcrumb
 * Side navigation 
