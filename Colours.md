@@ -3,5 +3,8 @@ All brand colours are defined in the [_variables.scss](https://github.com/uniken
 
 Brand colours are added to the `$brand-colours` array (to be easily iterated over) and one of `$brand-colors-light` or `$brand-colors-dark` arrays depending on whether it is a light or dark colour. The light/dark separation is used to work out the colour in which text will be displayed when placed atop each brand colour.
 
-## Postgraduate colours
-Postgraduate specific colours are however defined in [_variables_postgraduate.scss](https://github.com/unikent/kent-theme/blob/develop/scss/_variables_postgraduate.scss). A an entirely separate CSS file is generated for postgraduate sites with the postgraduate specific colours.
+## Colour Variants
+The theme can be built with a colour variant by using a separate `_variables_{name}.scss` file. See [_variables_postgraduate.scss](https://github.com/unikent/kent-theme/blob/develop/scss/_variables_postgraduate.scss) for a Postgraduate example.
+Note these files should overload the `$brand-primary` and `$brand-primary-tint` colours only.
+Where content should remain blue in all variants `$kent-primary` and `$kent-primary-tint` should be used. 
+An entirely separate CSS file is generated for for each variant using a seperate `master_{name}.scss` file. See [master_postgraduate.scss](https://github.com/unikent/kent-theme/blob/develop/scss/master_postgraduate.scss)
