@@ -24,7 +24,7 @@
 ###[Typographic elements](https://github.com/unikent/kent-theme/wiki/Typographic-Elements)
 * Fonts (Reference icons/Kent font)
 * Headings and paragraphs (including font styles, bold, italic, pre, code)
-* Quote
+* Quotation
 * Blockquote
 * Links (standard, chevron and body text)
 * Tables (standard, shaded)
