@@ -14,6 +14,5 @@
   * [Summary listings](https://github.com/unikent/kent-theme/wiki/Summary-listings)
 * [Page Types](https://github.com/unikent/kent-theme/wiki/Page-types)
   * [Landing page](https://github.com/unikent/kent-theme/wiki/Landing-page)
-  * [Section landing page](https://github.com/unikent/kent-theme/wiki/Section-landing-page)
   * [Content page](https://github.com/unikent/kent-theme/wiki/Content-page)
 * [Glossary of Terms](https://github.com/unikent/kent-theme/wiki/Glossary)
