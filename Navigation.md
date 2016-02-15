@@ -1,4 +1,14 @@
 ## Section Navigation
+
+    <nav class="navbar-menu" id="navbar-menu" role="menu">
+      <a role="menuitem" href="#">Home</a>
+      <a role="menuitem" href="#">Culture</a>
+      <a role="menuitem" href="#">Environment</a>
+      <a role="menuitem" href="#">Science</a>
+      <a role="menuitem" href="#">Society</a>
+      <a role="menuitem" href="#">Kent Life</a>
+    </nav>
+
 ```
 <?php
 	KentThemeHelper::header(
