@@ -1,6 +1,6 @@
 ### Technical Documentation
 * [Core Elements](https://github.com/unikent/kent-theme/wiki/Core-Elements)
-  * [Grid & Page Structure](https://github.com/unikent/kent-theme/wiki/Grid-and-Page-Structure)
+  * [Grid & Page Structure](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements)
   * [Colours](https://github.com/unikent/kent-theme/wiki/Colours)
   * [Typographic Elements](https://github.com/unikent/kent-theme/wiki/Typographic-Elements)
   * [Forms & Buttons](https://github.com/unikent/kent-theme/wiki/Forms-and-buttons)
