@@ -35,7 +35,7 @@ This function takes and array of config options:
 |------------------|----------------|------------|
 | title            | The section title | "Kent Theme Beta" |
 | menu             | The menu items for the Horizontal Section navigation, this should be provided as an associative array in the format `array('link text'=>'link url','link 2'=>'url 2')` | `array()` |
-| meta             | Meta information to be added as `<meta>` tags to the `<head>`, this should be provided as an associative array in the format `array('meta name'=>'meta content','meta 2'=>'content 2')` The values of `title`, `thumb` and `description` keys will be used to produce relevant meta for search engines and social syndication. | ```array('title'=> 'Kent Theme Beta', 'thumb'=>'https://static.kent.ac.uk/pantheon/static/logos/logo-1200-1200.gif')``` | 
+| meta             | Meta information to be added as `<meta>` tags to the `<head>`, this should be provided as an associative array in the format `array('meta name'=>'meta content','meta 2'=>'content 2')` The values of `title`, `thumb` and `description` keys will be used to produce relevant meta for search engines and social syndication. | ```array('title'=> 'Kent Theme Beta', 'thumb'=>'[..](https://static.kent.ac.uk/pantheon/static/logos/logo-1200-1200.gif'))``` | 
 
 
 ### Footer
