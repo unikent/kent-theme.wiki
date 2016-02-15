@@ -2,6 +2,8 @@
 
 ## Landing page
 
-## Section landing page
-
 ## Content page
+
+## Article page
+
+## Course page
