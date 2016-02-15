@@ -1,5 +1,3 @@
-# Grid and Page Structure
-
 ## Bootstrap Grid
 
 The kent-theme utilises the [Bootstrap grid system](http://v4-alpha.getbootstrap.com/layout/overview/) in order to structure its pages, as well as to layout the various components built within the theme.
@@ -15,18 +13,28 @@ We implemented two major container types, which we use in order to define our pr
 
 * [Content](https://github.com/unikent/kent-theme/wiki/Content-page) and [Article](https://github.com/unikent/kent-theme/wiki/Article-page) pages denoted by the presence of the `content-page` class on their `<main>` tag, use a modified container. It includes a small left sidebar (for social icons) and a right sidebar for navigation elements and associated content. The primary column has been tweaked to try and provide an optimal text width across multiple responsive breakpoints, the container is fluid at all sizes. Again this container can be broken and restarted to allow for interspersed full width content. 
 
-## Named Page Sections
+## Global Page Elements
 
-### Audience bar / Kent bar
+The global page elements or theme's _chrome_ can be generated using the [unikent\kent_theme\KentThemeHelper](https://github.com/unikent/kent-theme/blob/develop/lib/theme-helper.php) class provided in this repository.
 
+### Using the KentThemeHelper
+You will need to include the [lib\bootstrap.php](https://github.com/unikent/kent-theme/blob/develop/lib/bootstrap.php) file from this repository.
+The theme helper will attempt to resolve the base path/url to the public directory from which to serve assets etc. If you find this does not work in your environment or vhost you can configure a `.env` file in the root of your clone of the kent-theme repo.
 
+An example `.env` file:
+```
+WEBROOT=//localhost/kent-theme/public/
+```
 
-### Global Navigation
+### Header
+The global page header including the [Audience Bar/Kent Bar](#), [Global Navigation](#), [Global Search](#), [Horizontal Section navigation](#) and the documents `<head>` including relevant `<meta>` tags, are all output using the `KentThemeHelper::header()` function.
 
-### Section Navigation
+This function takes and array of config options:
 
-### Global Search
+| Config Option    | Description    | Default    |
+|------------------|----------------|------------|
+| title            | The section title | "Kent Theme Beta" |
+| menu             | The menu items for the Horizontal Section navigation, this should be provided as an associative array in the format `array('link text'=>'link url','link 2'=>'url 2')` | array() |
 
-### Breadcrumbs
 
 ### Footer
