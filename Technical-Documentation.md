@@ -1,1 +1,1 @@
-See sidebar for links to the themes technical documentation/
+See sidebar for links to the themes technical documentation.
