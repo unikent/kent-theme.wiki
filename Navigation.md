@@ -2,7 +2,23 @@
 
 ## Breadcrumbs
 
-Breadcrumbs can be
+Breadcrumbs can be implemented using the following markup:
+
+    <nav class="breadcrumb">
+      <a href="http://beta.kent.local" rel="index">University of Kent</a>
+      <a href="/news" rel="up">News Centre</a>
+    </nav>
+
+The Kent Theme contains a PHP helper that can be used to generate breadcrumbs. It can be invoked as follows in a PHP template as follows:
+
+```
+<?php
+	KentThemeHelper::breadcrumb(array(
+		'Home' => '/home',
+		'About' => '/about'
+	));
+?>
+```
 
 ## Sidebar Navigation
 
@@ -12,7 +28,7 @@ Breadcrumbs can be
 
 A nav panel feature can be implemented using the following markup:
 
-    <div class="card-panel  card-panel-tertiary nav-links-panel p-b-3 m-b-0">
+    <div class="card-panel  card-panel-tertiary nav-links-panel">
       <div class="card-panel-body">
         <nav role="menu">
           <a role="menuitem" href="//www.kent.ac.uk/about/">
@@ -34,8 +50,6 @@ A nav panel feature can be implemented using the following markup:
         </nav>
       </div>
     </div>
-
-
 
 ## Tabs
 
