@@ -16,31 +16,31 @@ We're following Bootstrap4's standards, i.e. use of bottom margins only, etc.
 ## Block quote
 
 A block quote is implemented using the `<blockquote>` tag. Here is an example:
-
+```
     <blockquote>
       <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
     </blockquote>
-
+```
 Optionally, you can also add in image and/or citation (footer) as follows:
-
+```
     <blockquote>
       <img class="img-circle" src="media/images/profile-academic.jpg">
       <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
-      <footer>
-        <cite>
-          Dr David Hume,
-          <span>School of Astrofrench and Other stuff</span>
-        </cite>
-      </footer>
+      <cite>
+        Dr David Hume,
+        <span>School of Astrofrench and Other stuff</span>
+      </cite>
     </blockquote>
+```
 
 ## Pull quote
 
 A pull quote is implemented as a `<blockquote>` tag with a `pull-quote` class. For example...
-
+```
     <blockquote class="pull-quote">
       <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
     </blockquote>
+```
 
 Also, adding the `pull-quote-accent` class, will change the colour of the pull quote to the [brand accent](http://link-to-colours-doc) colour.
 
@@ -61,39 +61,54 @@ We're following Bootstrap4's standards for tables.
 ## Social Media Links
 
 Social media links can be added as follows:
-
+```
     <nav class="content-social">
       <a title="twitter" href="#" class="kf-twitter"></a>
       <a title="facebook" href="#" class="kf-facebook"></a>
       <a title="instagram" href="#" class="kf-instagram"></a>
       <a title="pinterest" href="#" class="kf-pinterest"></a>
     </nav>
+```
+The following social networks are currently supported and can be use by using the relevant `kf-{network}` class on an `<a>` tag.
+* facebook
+* linkedin
+* twitter
+* youtube
+* flickr
+* rss
+* tumblr
+* pinterest
+* instagram
+* google-plus
 
 By default, these will appear in grey scale, but will be animated into a coloured version on hover. Adding the class `content-social-colored` to the `nav` tag will mean that they always appear coloured.
 
 ## Social quote
 
 A social quote is implemented as a `<blockquote>` tag with a `social-quote` class. For example...
-
+```
     <blockquote class="social-quote social-quote-twitter">
       <a href="#">
+        <button></button>
         <p>Kent study shows that tourism boost in Malta can aid struggling traditional fishermen.</p>
-        <cite><a href="#">@unikentnews</a></cite>
       </a>
+      <cite>
+        <a href="#">@unikentnews</a>
+      </cite>
     </blockquote>
+```
+A class of `social-quote-{network}` should be used to denote which social network the quote is from, with any of the below values currently supported.
 
-Use one of the following classes as necessary to quote your preferred social media platform:
-
-`social-quote-facebook`
-`social-quote-linkedin`
-`social-quote-twitter`
-`social-quote-youtube`
-`social-quote-flickr`
-`social-quote-rss`
-`social-quote-tumblr`
-`social-quote-pinterest`
-`social-quote-instagram`
-`social-quote-google-plus`
+* facebook
+* linkedin
+* twitter
+* youtube
+* flickr
+* rss
+* tumblr
+* pinterest
+* instagram
+* google-plus
 
 ## Labels/Tags
 
