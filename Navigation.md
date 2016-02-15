@@ -1,5 +1,28 @@
 ## Section Navigation
-
+```
+<?php
+	KentThemeHelper::header(
+		array(
+			'title' => "Kent Theme Demo - Story",
+			'menu' => array(
+				'Home' => '#',
+				'Culture' => '#',
+				'Environment' => '#',
+				'Science' => '#',
+				'Society' => '#',
+				'Kent Life' => '#'
+			),
+			'meta' => array('title'=>'Story Demo Page - Kent Theme Beta'),
+			'slim'=>true,
+			'breadcrumb'=> false,
+			'main_class' =>'content-page',
+			'beta_bar' => array(
+				'about_url' => '/about-beta'
+			)
+		)
+	);
+?>
+```
 ## Breadcrumbs
 
 Breadcrumbs can be implemented using the following markup:
@@ -21,6 +44,35 @@ The Kent Theme contains a PHP helper that can be used to generate breadcrumbs. I
 ```
 
 ## Sidebar Navigation
+
+    <aside class="content-sidebar">
+      <nav>
+        <h3>See also</h3>
+        <ul>
+          <li><a href="#">Dr. Michael Fish</a></li>
+          <li><a href="#">DICE</a></li>
+          <li><a href="#">Professor Stephan Peckham</a></li>
+        </ul>
+      </nav>
+      <nav>
+        <h3>In the media</h3>
+        <ul>
+          <li>
+            <a href="#">Squeek! Dolphins deciphered</a>
+            <span>Guardian</span>
+          </li>
+          <li>
+            <a href="#">Dolphin Sandwiches</a>
+            <span>Sydney Morning Herald</span>
+          </li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Follow us</h3>
+        <a title="twitter" href="https://twitter.com/unikentnews" class="social-link"><i class="kf-twitter"></i> @unikentnews</a>
+
+      </div>
+    </aside>
 
 ## In-page Vavigation (Jumplinks)
 
