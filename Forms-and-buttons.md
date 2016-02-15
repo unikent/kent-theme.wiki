@@ -22,7 +22,7 @@ Adding a `.btn` class to a `<button>` or `<a>` tag will apply the default button
 
 `.btn-info`, `.btn-success`, `.btn-warning` and `.btn-danger` classes can also be used as semantically necessary.
 
-**Note:** these are build using the `kent-button-variant` mixin in [buttons.scss](https://github.com/unikent/kent-theme/blob/develop/scss/components/buttons.scss) this is a slight variation on bootstraps own `button-variant` mixin.
+**Note:** these are built using the `kent-button-variant` mixin in [buttons.scss](https://github.com/unikent/kent-theme/blob/develop/scss/components/buttons.scss) this is a slight variation on bootstraps own `button-variant` mixin.
 
 ### Labels/Tags
 
