@@ -13,7 +13,7 @@ We implemented two major container types, which we use in order to define our pr
 
 * The container class `container` is used mostly for our section index pages. This is the standard bootstrap container, it provides a single column centered within the page that adjusts between fixed widths at different breakpoints becoming fluid at **xs**. Normally it is used mixed in with un-contained (full width) featured items.
 
-* Content and Article pages denoted by the presence of the `content-page` class on their `<main>` tag, use a modified container. It includes a small left sidebar (for social icons) and a right sidebar for navigation elements and associated content. The primary column has been tweaked to try and provide an optimal text width across multiple responsive breakpoints, the container is fluid at all sizes. Again this container can be broken and restarted to allow for interspersed full width content. 
+* [Content](https://github.com/unikent/kent-theme/wiki/Content-page) and Article pages denoted by the presence of the `content-page` class on their `<main>` tag, use a modified container. It includes a small left sidebar (for social icons) and a right sidebar for navigation elements and associated content. The primary column has been tweaked to try and provide an optimal text width across multiple responsive breakpoints, the container is fluid at all sizes. Again this container can be broken and restarted to allow for interspersed full width content. 
 
 ## Named Page Sections
 
