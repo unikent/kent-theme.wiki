@@ -84,7 +84,15 @@ The Kent Theme contains a PHP helper that can be used to generate breadcrumbs. I
       </div>
     </aside>
 
-## In-page Vavigation (Jumplinks)
+## In-page Navigation (Jumplinks)
+
+Jumplinks can be implemented as follows:
+
+    <nav class="jump-links">
+      <a href="#">Link 1</a>
+      <a href="#">Link 1</a>
+      <a href="#">Link 1</a>
+    </nav>
 
 ## Nav Panel Feature
 
@@ -115,6 +123,14 @@ A nav panel feature can be implemented using the following markup:
 
 ## Tabs
 
+TBA
+
 ## Link To Top
+
+A back to top link can be implemented by adding a `back-to-top` link to an `<a>` tag. For example:
+
+    <a href="#" class="back-to-top"><i class="kf-chevron-up"></i></a>
+
+
 
 ## Link Lists Feature
