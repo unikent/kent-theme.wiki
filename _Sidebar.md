@@ -7,6 +7,7 @@
   * [Navigation](https://github.com/unikent/kent-theme/wiki/Navigation)
   * [Images & Video](https://github.com/unikent/kent-theme/wiki/Images-and-video)
 * [Featured Content](https://github.com/unikent/kent-theme/wiki/Featured-content)
+  * [Cards, Card Panels & Panels](https://github.com/unikent/kent-theme/wiki/Cards,-Card-Panels-&-Panels)
   * [Feature Panels](https://github.com/unikent/kent-theme/wiki/Feature-panels)
   * [Panel layouts](https://github.com/unikent/kent-theme/wiki/Panel-layouts)
   * [Profile feature](https://github.com/unikent/kent-theme/wiki/Profile-feature)
