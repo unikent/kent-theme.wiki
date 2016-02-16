@@ -9,6 +9,10 @@ Cards have a transparent background by default you can apply the `card-backed` c
 
 You can then add a `card-backed-{colour}` class to change the background colour. All colours in the `$brand-colors` array are supported. Applying a background colour from the `$brand-colors-dark` array will resulting in text colours being inverted for contrast as if you had also added the `card-inverse` class.
 
+![card-backed](https://cloud.githubusercontent.com/assets/9929369/13083739/3cdc85d6-d4ce-11e5-87ec-d31383490d9b.png)
+![card-backed-primary](https://cloud.githubusercontent.com/assets/9929369/13083870/c0c7b988-d4ce-11e5-99e7-72c1fe019080.png)
+
+
 ### Centered Cards
 Adding the `card-centered` class to a card will center all text content within.
 
