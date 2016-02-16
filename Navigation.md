@@ -129,6 +129,8 @@ A nav panel feature can be implemented using the following markup:
       </div>
     </div>
 
+It is a full-width component and therefore should not be placed inside a contained element.
+
 ## Tabs
 
 TBA
@@ -141,3 +143,5 @@ A back to top link can be implemented by adding a `back-to-top` link to an `<a>`
 
 
 ## Link Lists Feature
+
+TBA
