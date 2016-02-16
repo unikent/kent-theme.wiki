@@ -36,7 +36,14 @@ This function takes and array of config options:
 | title            | The section title | 'Kent Theme Beta' |
 | menu             | The menu items for the Horizontal Section navigation, this should be provided as an associative array in the format `array('link text'=>'link url','link 2'=>'url 2')` | array() |
 | meta             | Meta information to be added as `<meta>` tags to the `<head>`, this should be provided as an associative array in the format `array('meta name'=>'meta content','meta 2'=>'content 2')` The values of `title`, `thumb` and `description` keys will be used to produce relevant meta for search engines and social syndication. | array('title'=> 'Kent Theme Beta', 'thumb'=>'[url to thumb](https://static.kent.ac.uk/pantheon/static/logos/logo-1200-1200.gif)') |
-| theme            | The name of a theme colour variant to use. See [Colours](https://github.com/unikent/kent-theme/wiki/Colours#theme-colour-variants) | ''
-
+| theme            | The name of a theme colour variant to use. See [Colours](https://github.com/unikent/kent-theme/wiki/Colours#theme-colour-variants) | '' |
+| head_markup      | Additional html to be appended to the `<head>` tag. | '' |
+| slim             | Whether to use the slimmer section header | false |
+| beta_bar         | Whether to show the beta bar | true |
+| home_page        | Whether to render the special homepage header | false |
 
 ### Footer
+
+The global page footer is output using the `KentThemeHelper::footer()` function.
+
+This function takes a single optional argument that is a string of additional html to appended just prior to the `</body>` tag.
