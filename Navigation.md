@@ -29,10 +29,7 @@ The Kent Theme contains a PHP helper that can be used to generate the entire hea
 			'meta' => array('title'=>'Story Demo Page - Kent Theme Beta'),
 			'slim'=>true,
 			'breadcrumb'=> false,
-			'main_class' =>'content-page',
-			'beta_bar' => array(
-				'about_url' => '/about-beta'
-			)
+			'main_class' =>'content-page'
 		)
 	);
 ?>
