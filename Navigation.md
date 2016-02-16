@@ -9,7 +9,7 @@ A section navigation appears directly beneath the section header. The markup loo
       <a role="menuitem" href="#">Science</a>
       <a role="menuitem" href="#">Society</a>
       <a role="menuitem" href="#">Kent Life</a>
-    </nav>
+    </nav>.
 
 The Kent Theme contains a PHP helper that can be used to generate the entire header section of a site, including the section navigation. It can be invoked in a PHP template as follows:
 
@@ -59,6 +59,8 @@ The Kent Theme contains a PHP helper that can be used to generate breadcrumbs. I
 
 ## Sidebar Navigation
 
+The sidebar navigation can be implemented using the following markup:
+
     <aside class="content-sidebar">
       <nav>
         <h3>See also</h3>
@@ -87,6 +89,8 @@ The Kent Theme contains a PHP helper that can be used to generate breadcrumbs. I
 
       </div>
     </aside>
+
+The sidebar should be a descendant of a `.content-page` class.
 
 ## In-page Navigation (Jumplinks)
 
