@@ -1,5 +1,7 @@
 ## Section Navigation
 
+A section navigation appears directly beneath the section header. The markup looks like so:
+
     <nav class="navbar-menu" id="navbar-menu" role="menu">
       <a role="menuitem" href="#">Home</a>
       <a role="menuitem" href="#">Culture</a>
@@ -8,6 +10,8 @@
       <a role="menuitem" href="#">Society</a>
       <a role="menuitem" href="#">Kent Life</a>
     </nav>
+
+The Kent Theme contains a PHP helper that can be used to generate the entire header section of a site, including the section navigation. It can be invoked in a PHP template as follows:
 
 ```
 <?php
@@ -33,6 +37,9 @@
 	);
 ?>
 ```
+
+The `menu` array item specifies an array of links to be added to the section nav.
+
 ## Breadcrumbs
 
 Breadcrumbs can be implemented using the following markup:
@@ -42,7 +49,7 @@ Breadcrumbs can be implemented using the following markup:
       <a href="/news" rel="up">News Centre</a>
     </nav>
 
-The Kent Theme contains a PHP helper that can be used to generate breadcrumbs. It can be invoked as follows in a PHP template as follows:
+The Kent Theme contains a PHP helper that can be used to generate breadcrumbs. It can be invoked in a PHP template as follows:
 
 ```
 <?php
@@ -130,7 +137,6 @@ TBA
 A back to top link can be implemented by adding a `back-to-top` link to an `<a>` tag. For example:
 
     <a href="#" class="back-to-top"><i class="kf-chevron-up"></i></a>
-
 
 
 ## Link Lists Feature
