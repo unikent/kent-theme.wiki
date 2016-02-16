@@ -1,9 +1,5 @@
-# Featured content
-
-## Feature panels
-
-## Panel layouts
-
-## Profile feature
-
-## Impact statement
+* [Feature Panels](https://github.com/unikent/kent-theme/wiki/Feature-panels)
+* [Panel layouts](https://github.com/unikent/kent-theme/wiki/Panel-layouts)
+* [Profile feature](https://github.com/unikent/kent-theme/wiki/Profile-feature)
+* [Impact statement](https://github.com/unikent/kent-theme/wiki/Impact-statement)
+* [Summary listings](https://github.com/unikent/kent-theme/wiki/Summary-listings)
