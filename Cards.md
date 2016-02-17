@@ -1,6 +1,9 @@
 Cards are an extension of the Bootstrap4 concept of cards. [Docs here](http://v4-alpha.getbootstrap.com/components/card/). The majority of Bootstraps's features of Cards are available though not all combinations are necessarily supported or tested.
 There are a number of notable additions which are key to creating theme components, these are documented below.
 
+
+***
+
 ## Card Types
 
 ### Backed Cards
@@ -51,6 +54,12 @@ Note the front side dictates the size of the card.
 
 ## Card Elements
 
+### Card Meta
+
+Adding the `card-meta` class to to an element will apply some text styles making text smaller and grey, appropriate for supplementary/meta information such as a publishing/event date or category or such. 
+
+![card-meta](https://cloud.githubusercontent.com/assets/9929369/13108782/283cb9da-d56d-11e5-8556-36ed69d92a01.png)
+
 ### Card Image Overlays
 
 Bootstrap provides a `card-img-overlay` class for overlaying content on top of an image. We have extended this with some additional modifier classes.
@@ -58,3 +67,4 @@ Bootstrap provides a `card-img-overlay` class for overlaying content on top of a
 Adding `card-overlay-inline-{breakpoint}` where breakpoint is a defined breakpoint in the `$breakpoints` array will result in a overlay that responds at this breakpoint and below by moving to an inline block below the image, a dark grey background and padding are also added. To prevent this padding add `card-overlay-inline-nopad`.
 
 To align content to the bottom of the image use `card-img-overlay-bottom` instead of `card-img-overlay`. Optionaly you can add a background gradient to this type of overlay by adding `card-img-overlay-bottom-shaded`.
+
