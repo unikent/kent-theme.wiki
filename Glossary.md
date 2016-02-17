@@ -106,13 +106,12 @@
  * Overlay feature with list
 
 
-###Summary listings
- * News listing
- * Events listing
- * Profile listing
- * Course listing
- * Project listing
-
+### [Summary listings](https://github.com/unikent/kent-theme/wiki/Summary-listings)
+  * [News listing](https://github.com/unikent/kent-theme/wiki/Summary-listings#news-listing)
+  * [Events listing](https://github.com/unikent/kent-theme/wiki/Summary-listings#events-listing)
+  * [Profile listing](https://github.com/unikent/kent-theme/wiki/Summary-listings#profile-listing)
+  * [Course listing](https://github.com/unikent/kent-theme/wiki/Summary-listings#course-listing)
+  * [Project listing](https://github.com/unikent/kent-theme/wiki/Summary-listings#project-listing)
 
 ##[Page types](https://github.com/unikent/kent-theme/wiki/Page-Types)
  * [Article page](https://github.com/unikent/kent-theme/wiki/Article-page)
