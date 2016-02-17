@@ -11,31 +11,8 @@ A section navigation appears directly beneath the section header. The markup loo
       <a role="menuitem" href="#">Kent Life</a>
     </nav>.
 
-The Kent Theme contains a PHP helper that can be used to generate the entire header section of a site, including the section navigation. It can be invoked in a PHP template as follows:
+The Kent Theme contains a PHP helper that should (wherever possible) be used to generate the entire header section of a site, including the section navigation. See the [KentThemeHelper](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#using-the-kentthemehelper) section for instructions on how to use it.
 
-```
-<?php
-	KentThemeHelper::header(
-		array(
-			'title' => "Kent Theme Demo - Story",
-			'menu' => array(
-				'Home' => '#',
-				'Culture' => '#',
-				'Environment' => '#',
-				'Science' => '#',
-				'Society' => '#',
-				'Kent Life' => '#'
-			),
-			'meta' => array('title'=>'Story Demo Page - Kent Theme Beta'),
-			'slim'=>true,
-			'breadcrumb'=> false,
-			'main_class' =>'content-page'
-		)
-	);
-?>
-```
-
-The `menu` array item specifies an array of links to be added to the section nav.
 
 ## Breadcrumbs
 
