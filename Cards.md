@@ -6,6 +6,7 @@
   * [Flipping Cards](#flipping-cards)
 * [Card Elements](#card-elements)
   * [Card Meta](#card-meta)
+  * [Card Badges](#card-badges) 
   * [Card Image Overlays](#card-image-overlays)
 
 Cards are an extension of the Bootstrap4 concept of cards. [Docs here](http://v4-alpha.getbootstrap.com/components/card/). The majority of Bootstraps's features of Cards are available though not all combinations are necessarily supported or tested.
