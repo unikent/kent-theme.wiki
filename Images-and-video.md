@@ -1,11 +1,11 @@
 # Images and video
   * [Images](#images)
     * [Responsive images](#responsive-images)
+    * [Alignment](#alignment)
+    * [Title](#title)
     * [Copyright credit and license](#copyright-credit-and-license)
     * [Letterboxing](#letterboxing)
     * [Parallax](#parallax)
-    * [Alignment](#alignment)
-    * [Title](#title)
   * [Video](#video)
     * [Feature panel modal](#feature-panel-modal)
     * [Feature panel with looping video](#feature-panel-with-looping-video)
@@ -17,6 +17,10 @@
 ### Responsive images
 
 An image can be made responsive by adding an `.img-fluid` class (from Bootstrap) to the `<img>` tag or by wrapping it with a `.media-wrap` class.
+
+### Alignment
+
+### Title
 
 ### Copyright credit and license
 
@@ -41,12 +45,6 @@ An `<img>` can be letterboxed by wrapping wrapping it with a `.media-wrap-letter
 ### Parallax
 
 An `<img>` can also be parallaxed by wrapping wrapping it with a `.media-wrap-paralax` class.
-
-### Alignment
-
-
-### Title
-
 
 
 ## Video
