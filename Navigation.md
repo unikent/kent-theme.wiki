@@ -23,6 +23,13 @@ Breadcrumbs can be implemented using the following markup:
       <a href="/news" rel="up">News Centre</a>
     </nav>
 
+Alternatively, the last link could made an unclickable lable by using a `<span>` instead of a `<a>`.
+
+    <nav class="breadcrumb">
+      <a href="http://beta.kent.local" rel="index">University of Kent</a>
+      <span>News Centre</span>
+    </nav>
+
 The Kent Theme contains a PHP helper that can be used to generate breadcrumbs. It can be invoked in a PHP template as follows:
 
 ```
