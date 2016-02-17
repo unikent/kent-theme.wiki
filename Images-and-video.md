@@ -16,24 +16,16 @@
 
 ## Images
 ### Responsive images
+
 An image can be made responsive by adding an `.img-fluid` class (from Bootstrap) to the `<img>` tag or by wrapping it with a `.media-wrap` class.
 
-### Letterboxing
-An `<img>` can be letterboxed by wrapping wrapping it with a `.media-wrap-letterbox` class. This crops the image into a letterbox at larger breakpoints with a fixed height.
-
-### Parallax
-An `<img>` can also be parallaxed by wrapping wrapping it with a `.media-wrap-paralax` class.
-
-### Content page images
-
-### Alignment
-
-### Title
-
 ### Copyright credit and license
+
+Copyright attribution can be added to an image using a `<figure>` tag as follows: 
+
     <figure>
-      <div class="media-wrap-letterbox">
-        <img src="../media/images/story-swimmers.jpg">
+      <div class="media-wrap">
+        <img src="images/story-swimmers.jpg">
         <div class="attribution">
           <i class="kf-camera"></i>
           <span>Political Studies Association: Picture by <a href="#">Someone</a>. <a href="#">Attribution License</a></span>
@@ -41,6 +33,23 @@ An `<img>` can also be parallaxed by wrapping wrapping it with a `.media-wrap-pa
       </div>
       <figcaption>Students enjoying diving course</figcaption>
     </figure>
+
+
+### Letterboxing
+
+An `<img>` can be letterboxed by wrapping wrapping it with a `.media-wrap-letterbox` class. This crops the image into a letterbox at larger breakpoints with a fixed height.
+
+### Parallax
+
+An `<img>` can also be parallaxed by wrapping wrapping it with a `.media-wrap-paralax` class.
+
+### Alignment
+
+
+### Title
+
+
+
 ## Video
 ### Feature panel modal
 ### Feature panel with looping video
