@@ -80,21 +80,21 @@
 ##[Featured content](https://github.com/unikent/kent-theme/wiki/Featured-content)
 
 ### [Feature panels](https://github.com/unikent/kent-theme/wiki/Feature-panels)
-  * Standard feature panel
-  * Modal video feature panel
-  * Looping video feature panel
-  * Search feature panel
-  * Map feature panel 
-  * Split media feature panel 
-  * Parallax feature panel
-  * Slider feature panel 
-  * Hero feature panel
-  * Half-width image feature
-  * Social media feature
-  * Individual profile feature
-  * Editorial feature panel
-  * Profile feature panel
-  * Impact statement
+  * [Standard feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#standard-feature-panel)
+  * [Modal video feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#modal-video-feature-panel)
+  * [Looping video feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#looping-video-feature-panel)
+  * [Search feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#search-feature-panel)
+  * [Map feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#map-feature-panel)
+  * [Split media feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#split-panel-feature-panel)
+  * [Parallax feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#parallax-feature-panel)
+  * [Slider feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#slider-feature-panel)
+  * [Hero feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#hero-feature-panel)
+  * [Half-width image feature](https://github.com/unikent/kent-theme/wiki/Feature-panels#half-width-image-feature)
+  * [Social media feature](https://github.com/unikent/kent-theme/wiki/Feature-panels#social-media-feature)
+  * [Individual profile feature](https://github.com/unikent/kent-theme/wiki/Feature-panels#individual-profile-feature)
+  * [Editorial feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#editorial-feature-panel)
+  * [Profile feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#profile-feature-panel)
+  * [Impact statement](https://github.com/unikent/kent-theme/wiki/Feature-panels#impact-statement)
 
 ### [Feature layouts](https://github.com/unikent/kent-theme/wiki/Panel-layouts)
   * [Standard feature layout](https://github.com/unikent/kent-theme/wiki/Panel-layouts#standard-feature-layout)
