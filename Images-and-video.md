@@ -1,12 +1,11 @@
 # Images and video
   * [Images](#images)
     * [Responsive images](#responsive-images)
+    * [Copyright credit and license](#copyright-credit-and-license)
     * [Letterboxing](#letterboxing)
     * [Parallax](#parallax)
-    * [Content page images](#content-page-images)
     * [Alignment](#alignment)
     * [Title](#title)
-    * [Copyright credit and license](#copyright-credit-and-license)
   * [Video](#video)
     * [Feature panel modal](#feature-panel-modal)
     * [Feature panel with looping video](#feature-panel-with-looping-video)
