@@ -1,3 +1,13 @@
+#Cards
+* [Card Types](#card-types)
+  * [Backed Cards](#backed-cards)
+  * [Centered Cards](#centered-cards)
+  * [Split Cards](#split-cards)
+  * [Flipping Cards](#flipping-cards)
+* [Card Elements](#card-elements)
+  * [Card Meta](#card-meta)
+  * [Card Image Overlays](#card-image-overlays)
+
 Cards are an extension of the Bootstrap4 concept of cards. [Docs here](http://v4-alpha.getbootstrap.com/components/card/). The majority of Bootstraps's features of Cards are available though not all combinations are necessarily supported or tested.
 There are a number of notable additions which are key to creating theme components, these are documented below.
 
@@ -21,7 +31,6 @@ You can instead add `card-backed-{colour}` class to apply the appropriate backgr
 Adding the `card-centered` class to a card will center all text content within.
 
 ### Split Cards
-
 To split a card into two equal halves horizontally, that will not collapse at smaller breakpoints you can use. `card-split` and `card-half` classes as below:
 ```
 <div class="card">
@@ -55,13 +64,11 @@ Note the front side dictates the size of the card.
 ## Card Elements
 
 ### Card Meta
-
 Adding the `card-meta` class to to an element will apply some text styles making text smaller and grey, appropriate for supplementary/meta information such as a publishing/event date or category or such. 
 
 ![card-meta](https://cloud.githubusercontent.com/assets/9929369/13108782/283cb9da-d56d-11e5-8556-36ed69d92a01.png)
 
 ### Card Image Overlays
-
 Bootstrap provides a `card-img-overlay` class for overlaying content on top of an image. We have extended this with some additional modifier classes.
 
 Adding `card-overlay-inline-{breakpoint}` where breakpoint is a defined breakpoint in the `$breakpoints` array will result in a overlay that responds at this breakpoint and below by moving to an inline block below the image, a dark grey background and padding are also added. To prevent this padding add `card-overlay-inline-nopad`.

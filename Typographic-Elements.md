@@ -1,5 +1,16 @@
-## Fonts + KentFont icons
+# Typographic Elements
+* [Fonts \+ KentFont icons](#fonts--kentfont-icons)
+* [Headings \+ Paragraphs](#headings--paragraphs)
+* [Block quote](#block-quote)
+* [Pull quote](#pull-quote)
+* [List](#list)
+* [Links](#links)
+* [Tables](#tables)
+* [Social Media Links](#social-media-links)
+* [Social quote](#social-quote)
+* [Labels/Tags](#labelstags)
 
+## Fonts + KentFont icons
 Font families are defined in [_variables.scss](https://github.com/unikent/kent-theme/blob/develop/scss/_variables.scss).
 
 Font faces for web fonts are in [_fonts.scss](https://github.com/unikent/kent-theme/blob/develop/scss/_fonts.scss).
@@ -10,11 +21,9 @@ Arial light is used as the predominant body font. Note that the bold and italic 
 
 
 ## Headings + Paragraphs
-
 We're following Bootstrap4's standards, i.e. use of bottom margins only, etc.
 
 ## Block quote
-
 A block quote is implemented using the `<blockquote>` tag. Here is an example:
 ```
     <blockquote>
@@ -34,7 +43,6 @@ Optionally, you can also add in image and/or citation (footer) as follows:
 ```
 
 ## Pull quote
-
 A pull quote is implemented as a `<blockquote>` tag with a `pull-quote` class. For example...
 ```
     <blockquote class="pull-quote">
@@ -45,21 +53,17 @@ A pull quote is implemented as a `<blockquote>` tag with a `pull-quote` class. F
 Also, adding the `pull-quote-accent` class, will change the colour of the pull quote to the [brand accent](http://link-to-colours-doc) colour.
 
 ## List
-
 We're following Bootstrap4's standards for `ul`, `ol`, and `dl` lists.
 
 ## Links
-
 Normal links using the `<a>` tag will be styled according to the brand style, and therefore will look and behave differently depending on where in a page it appears.
 
 A chevron can also be added to the end of the link by adding a `chevron-link` class to an `<a>` tag. 
 
 ## Tables
-
 We're following Bootstrap4's standards for tables.
 
 ## Social Media Links
-
 Social media links can be added as follows:
 ```
     <nav class="content-social">
@@ -84,7 +88,6 @@ The following social networks are currently supported and can be use by using th
 By default, these will appear in grey scale, but will be animated into a coloured version on hover. Adding the class `content-social-colored` to the `nav` tag will mean that they always appear coloured.
 
 ## Social quote
-
 A social quote is implemented as a `<blockquote>` tag with a `social-quote` class. For example...
 ```
     <blockquote class="social-quote social-quote-twitter">
@@ -111,5 +114,4 @@ A class of `social-quote-{network}` should be used to denote which social networ
 * google-plus
 
 ## Labels/Tags
-
-See the [buttons section](https://github.com/unikent/kent-theme/wiki/Forms-and-buttons#labelstags) for more information about lable/tag buttons.
+See the [buttons section](https://github.com/unikent/kent-theme/wiki/Forms-and-buttons#labelstags) for more information about label/tag buttons.

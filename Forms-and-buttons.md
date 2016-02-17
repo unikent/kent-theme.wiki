@@ -1,9 +1,13 @@
-## Forms
+# Forms and buttons
+* [Forms](#forms)
+  * [Search](#search)
+* [Buttons](#buttons)
+  * [Labels/Tags](#labelstags)
 
+## Forms
 We're following Bootstrap4's standards for forms. See the Bootstrap4 documentation of how to implement the different elements.
 
 ### Search
-
 A standard search widget can be implemented using a bootstrap `form-group` as follows:
 
     <div class="form-group">
@@ -17,7 +21,6 @@ A standard search widget can be implemented using a bootstrap `form-group` as fo
     </div>
 
 ## Buttons
-
 Adding a `.btn` class to a `<button>` or `<a>` tag will apply the default button style. For brand-themed buttons, use `.btn-primary`, `.btn-secondary`, `.btn-tertiary` and `.btn-accent`classes as appropriate.
 
 `.btn-info`, `.btn-success`, `.btn-warning` and `.btn-danger` classes can also be used as semantically necessary.
@@ -25,5 +28,4 @@ Adding a `.btn` class to a `<button>` or `<a>` tag will apply the default button
 **Note:** these are built using the `kent-button-variant` mixin in [buttons.scss](https://github.com/unikent/kent-theme/blob/develop/scss/components/buttons.scss) this is a slight variation on bootstraps own `button-variant` mixin.
 
 ### Labels/Tags
-
 Adding a `.btn .btn-label` classes to a `<button>` or `<a>` tag style it as a label/tag.

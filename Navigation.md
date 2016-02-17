@@ -1,5 +1,14 @@
-## Section Navigation
+# Navigation
+* [Section Navigation](#section-navigation)
+* [Breadcrumbs](#breadcrumbs)
+* [Sidebar Navigation](#sidebar-navigation)
+* [In\-page Navigation (Jumplinks)](#in-page-navigation-jumplinks)
+* [Nav Panel Feature](#nav-panel-feature)
+* [Tabs](#tabs)
+* [Link To Top](#link-to-top)
+* [Link Lists Feature](#link-lists-feature)
 
+## Section Navigation
 A section navigation appears directly beneath the section header. The markup looks like so:
 
     <nav class="navbar-menu" id="navbar-menu" role="menu">
@@ -15,7 +24,6 @@ The Kent Theme contains a PHP helper that should (wherever possible) be used to 
 
 
 ## Breadcrumbs
-
 Breadcrumbs can be implemented using the following markup:
 
     <nav class="breadcrumb">
@@ -42,7 +50,6 @@ The Kent Theme contains a PHP helper that can be used to generate breadcrumbs. I
 ```
 
 ## Sidebar Navigation
-
 The sidebar navigation can be implemented using the following markup:
 
     <aside class="content-sidebar">
@@ -77,7 +84,6 @@ The sidebar navigation can be implemented using the following markup:
 The sidebar should be a descendant of a `.content-page` class.
 
 ## In-page Navigation (Jumplinks)
-
 Jumplinks can be implemented as follows:
 
     <nav class="jump-links">
@@ -87,7 +93,6 @@ Jumplinks can be implemented as follows:
     </nav>
 
 ## Nav Panel Feature
-
 A nav panel feature can be implemented using the following markup:
 
     <div class="card-panel  card-panel-tertiary nav-links-panel">
@@ -116,11 +121,9 @@ A nav panel feature can be implemented using the following markup:
 It is a full-width component and therefore should not be placed inside a contained element.
 
 ## Tabs
-
 TBA
 
 ## Link To Top
-
 A back to top link can be implemented by adding a `back-to-top` link to an `<a>` tag. For example:
 
     <a href="#" class="back-to-top"><i class="kf-chevron-up"></i></a>
@@ -128,5 +131,4 @@ A back to top link can be implemented by adding a `back-to-top` link to an `<a>`
 **Note**: This is not yet supported.
 
 ## Link Lists Feature
-
 TBA
