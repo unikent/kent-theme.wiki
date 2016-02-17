@@ -20,28 +20,32 @@ An image can be made responsive by adding an `.img-fluid` class (from Bootstrap)
 
 ### Content page images
 
-Images in content pages should ideally be put in a `<figure>` tag. This allows for captions and attribution information to be added for the image. It also allows for more flexibility in aligning an image with the content area.
+Images in content pages should ideally be put in a `<figure>` tag. This allows for captions and attribution information to be added for the image. It also allows for more options in aligning an image within the content area. For example:
 
-#### Alignment
-
-
-
-    <figure class="figure-right">
+    <figure>
       <div class="media-wrap">
         <img src="../media/images/story-starfish.jpg">
-        <div class="attribution">
-          <i class="kf-camera"></i>
-          <span>Political Studies Association: Picture by <a href="#">Someone</a>. <a href="#">Attribution License</a></span>
-        </div>
       </div>
       <figcaption>Patrick</figcaption>
     </figure>
 
-#### Title
+**Note**: The caption of the image should be added in the `<figcaption>` tag.
+
+#### Alignment
+
+A figure can be aligned right by adding a `.figure-right` to the `<figure>` tag as follows:
+
+    <figure class="figure-right">
+      <div class="media-wrap">
+        <img src="../media/images/story-starfish.jpg">
+      </div>
+      <figcaption>Patrick</figcaption>
+    </figure>
+
 
 #### Copyright credit and license
 
-Copyright attribution can be added to an image using a `<figure>` tag as follows: 
+Copyright attribution should be added to an image wherever possible. This can be done using the `.attribution` class in the `<figure>` tag as shown below: 
 
     <figure>
       <div class="media-wrap">
