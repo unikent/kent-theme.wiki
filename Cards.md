@@ -1,6 +1,8 @@
 Cards are an extension of the Bootstrap4 concept of cards. [Docs here](http://v4-alpha.getbootstrap.com/components/card/). The majority of Bootstraps's features of Cards are available though not all combinations are necessarily supported or tested.
 There are a number of notable additions which are key to creating theme components, these are documented below.
 
+## Card Types
+
 ### Backed Cards
 Cards have a transparent background by default you can apply the `card-backed` class to a card to give it a **white** background. This will add necessary padding to the card with the exception of the first/top `card-img` within the card which will remain flush.
 
@@ -14,14 +16,6 @@ You can instead add `card-backed-{colour}` class to apply the appropriate backgr
 
 ### Centered Cards
 Adding the `card-centered` class to a card will center all text content within.
-
-### Card Image Overlays
-
-Bootstrap provides a `card-img-overlay` class for overlaying content on top of an image. We have extended this with some additional modifier classes.
-
-Adding `card-overlay-inline-{breakpoint}` where breakpoint is a defined breakpoint in the `$breakpoints` array will result in a overlay that responds at this breakpoint and below by moving to an inline block below the image, a dark grey background and padding are also added. To prevent this padding add `card-overlay-inline-nopad`.
-
-To align content to the bottom of the image use `card-img-overlay-bottom` instead of `card-img-overlay`. Optionaly you can add a background gradient to this type of overlay by adding `card-img-overlay-bottom-shaded`.
 
 ### Split Cards
 
@@ -52,3 +46,14 @@ To create a card that "flips" on hover use the following structure:
 </div>
 ```
 Note the front side dictates the size of the card.
+
+
+## Card Elements
+
+### Card Image Overlays
+
+Bootstrap provides a `card-img-overlay` class for overlaying content on top of an image. We have extended this with some additional modifier classes.
+
+Adding `card-overlay-inline-{breakpoint}` where breakpoint is a defined breakpoint in the `$breakpoints` array will result in a overlay that responds at this breakpoint and below by moving to an inline block below the image, a dark grey background and padding are also added. To prevent this padding add `card-overlay-inline-nopad`.
+
+To align content to the bottom of the image use `card-img-overlay-bottom` instead of `card-img-overlay`. Optionaly you can add a background gradient to this type of overlay by adding `card-img-overlay-bottom-shaded`.
