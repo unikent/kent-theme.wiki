@@ -7,13 +7,14 @@
 ## [Core elements](https://github.com/unikent/kent-theme/wiki/Core-Elements)
 
 ### [Grid and Global page elements](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements)
-  * Grid
+  * [Grid](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#bootstrap-grid)
   * Page structure
-   * Kent bar (audience links)
-   * Global navigation
-   * Global search
-   * Global footer
-   * Screen reader skip links
+    * Global header(https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#header)
+      * Kent bar (audience links)
+      * Global navigation
+      * Global search
+    * Global footer(https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#footer)
+    * Screen reader skip links
 
 ### [Colours](https://github.com/unikent/kent-theme/wiki/Colours)
   * [Theme Brand colours](https://github.com/unikent/kent-theme/wiki/Colours#theme-brand-colours)
