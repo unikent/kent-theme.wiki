@@ -65,8 +65,17 @@ Note the front side dictates the size of the card.
 
 ### Card Meta
 Adding the `card-meta` class to to an element will apply some text styles making text smaller and grey, appropriate for supplementary/meta information such as a publishing/event date or category or such. 
-
+```
+<p class="card-meta">28th March 2015</p>
+```
 ![card-meta](https://cloud.githubusercontent.com/assets/9929369/13108782/283cb9da-d56d-11e5-8556-36ed69d92a01.png)
+
+### Card Badges
+Card badges are designed to show small notification like data such as comment/share counts by pairing an icon with a little textual data. Add the `card-badge` class along with a [KentFont icon](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#fonts--kentfont-icons) class.
+```
+<a href="#" class="card-badge kf-comment">7</a>
+```
+![card-badge](https://cloud.githubusercontent.com/assets/9929369/13111486/f1d3aeec-d57d-11e5-9e93-f4df35e3b497.png)
 
 ### Card Image Overlays
 Bootstrap provides a `card-img-overlay` class for overlaying content on top of an image. We have extended this with some additional modifier classes.
