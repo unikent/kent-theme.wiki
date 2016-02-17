@@ -20,6 +20,17 @@ An image can be made responsive by adding an `.img-fluid` class (from Bootstrap)
 
 ### Alignment
 
+    <figure class="figure-right">
+      <div class="media-wrap">
+        <img src="../media/images/story-starfish.jpg">
+        <div class="attribution">
+          <i class="kf-camera"></i>
+          <span>Political Studies Association: Picture by <a href="#">Someone</a>. <a href="#">Attribution License</a></span>
+        </div>
+      </div>
+      <figcaption>Patrick</figcaption>
+    </figure>
+
 ### Title
 
 ### Copyright credit and license
