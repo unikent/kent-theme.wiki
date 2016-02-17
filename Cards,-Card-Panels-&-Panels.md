@@ -12,6 +12,8 @@ You can instead add `card-backed-{colour}` class to apply the appropriate backgr
 ![card-backed](https://cloud.githubusercontent.com/assets/9929369/13083739/3cdc85d6-d4ce-11e5-87ec-d31383490d9b.png)
 ![card-backed-primary](https://cloud.githubusercontent.com/assets/9929369/13105574/c7567d74-d55b-11e5-860a-c260f37aa416.png)
 
+**Note:** whilst the default boostrap `card-{colour}` classes still exist they do not have the padding and automatic inverting of text etc. that you will get using our `card-backed-{colour}` classes.
+
 
 ### Centered Cards
 Adding the `card-centered` class to a card will center all text content within.
