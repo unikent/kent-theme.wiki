@@ -26,5 +26,31 @@ To align content to the bottom of the image use `card-img-overlay-bottom` instea
 
 ### Split Cards
 
+To split a card into two equal halves horizontally, that will not collapse at smaller breakpoints you can use. `card-split` and `card-half` classes as below:
+```
+<div class="card">
+  <div class="card-split">
+    <div class="card-half">
+      Left half
+    </div>
+    <div class="card-half">
+      Right half
+    </div>
+  </div>
+</div>
+```
 
+### Flipping Cards
+To create a card that "flips" on hover use the following structure:
+```
+<div class="card card-flip">
+  <div class="front">
+    Front side
+  </div>
+  <div class="back">
+    Back Side
+  </div>
+</div>
+```
+Note the front side dictates the size of the card.
 
