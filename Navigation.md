@@ -125,6 +125,7 @@ A back to top link can be implemented by adding a `back-to-top` link to an `<a>`
 
     <a href="#" class="back-to-top"><i class="kf-chevron-up"></i></a>
 
+*Note*: This is not yet supported.
 
 ## Link Lists Feature
 
