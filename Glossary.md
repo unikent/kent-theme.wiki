@@ -9,11 +9,11 @@
 ### [Grid and Global page elements](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements)
   * [Grid](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#bootstrap-grid)
   * Page structure
-    * Global header(https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#header)
+    * [Global header](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#header)
       * Kent bar (audience links)
       * Global navigation
       * Global search
-    * Global footer(https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#footer)
+    * [Global footer](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#footer)
     * Screen reader skip links
 
 ### [Colours](https://github.com/unikent/kent-theme/wiki/Colours)
