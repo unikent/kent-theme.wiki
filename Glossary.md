@@ -4,10 +4,9 @@
 * [Featured content](#featured)
 * [Page types](#pages)
 
-##<a name="core"></a>Core elements
+##[Core elements](https://github.com/unikent/kent-theme/wiki/Core-Elements)
 
-
-###Grid and page structure
+###[Grid and Global page elements](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements)
 * Grid
 * Page structure
  * Kent bar (audience links)
@@ -16,23 +15,24 @@
  * Global footer
  * Screen reader skip links
 
-###Colours
-* Primary generic corporate
-* Postgraduate
-* Panel backgrounds
+###[Colours](https://github.com/unikent/kent-theme/wiki/Colours)
+* [Theme Brand colours](https://github.com/unikent/kent-theme/wiki/Colours#theme-brand-colours)
+* [Theme Colour Variants](https://github.com/unikent/kent-theme/wiki/Colours#theme-colour-variants)
 
 ###[Typographic elements](https://github.com/unikent/kent-theme/wiki/Typographic-Elements)
-* Fonts (Reference icons/Kent font)
-* Headings and paragraphs (including font styles, bold, italic, pre, code)
-* Quotation
-* Blockquote
-* Links (standard, chevron and body text)
-* Tables (standard, shaded)
-* Icons (Kent font)
-* Social media links (Reference social media feature)
-* Tags
+* [Block quote](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#block-quote)
+* [Fonts](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#fonts--kentfont-icons)
+* [Headings \+ Paragraphs](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#headings--paragraphs)
+* [Icons](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#fonts--kentfont-icons)
+* [List](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#list)
+* [Links](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#links)
+* [Pull quote](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#pull-quote)
+* [Tables](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#tables)
+* [Social Media Links](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-media-links)
+* [Social quote](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-quote)
+* [Labels/Tags](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#labelstags)
 
-###Forms and buttons
+###[Forms and buttons](https://github.com/unikent/kent-theme/wiki/Forms-and-buttons)
 * Text input
 * Select
 * Radio
@@ -42,47 +42,45 @@
 * Help text
 * Tooltips
 * Address/postcode search
-* Search
+* [Search](https://github.com/unikent/kent-theme/wiki/Forms-and-buttons#search)
 * Quickspot search
 * Autocomplete results
 * Search filter
-* Buttons
+* [Buttons](https://github.com/unikent/kent-theme/wiki/Forms-and-buttons#buttons)
  * Standard buttons (Primary, secondary, tertiary, accent)
  * Play, Right/Left buttons, Search (Reference icons)
 
 
-###Sectional and local navigation
-* Horizontal section navigation 
-* Breadcrumb
-* Side navigation 
-* On-this-page jump links 
-* Priority link feature
-* Tabs
-* Categorised list of links
-* See search and quickspot search
+###[Navigation](https://github.com/unikent/kent-theme/wiki/Navigation)
+* [Section Navigation](https://github.com/unikent/kent-theme/wiki/Navigation#section-navigation)
+* [Breadcrumbs](https://github.com/unikent/kent-theme/wiki/Navigation#breadcrumbs)
+* [Sidebar Navigation](https://github.com/unikent/kent-theme/wiki/Navigation#sidebar-navigation)
+* [In\-page Navigation (Jumplinks)](https://github.com/unikent/kent-theme/wiki/Navigation#in-page-navigation-jumplinks)
+* [Nav Panel Feature](https://github.com/unikent/kent-theme/wiki/Navigation#nav-panel-feature)
+* [Tabs](https://github.com/unikent/kent-theme/wiki/Navigation#tabs)
+* [Link To Top](https://github.com/unikent/kent-theme/wiki/Navigation#link-to-top)
+* [Link Lists Feature](https://github.com/unikent/kent-theme/wiki/Navigation#link-lists-feature)
+*See also: search and quickspot search*
 
-###Images and video
-* Images
- * Subject focus, aspect ratio
- * Features
- * Feature panels
- * Parallax feature panel
- * Content page images
-  * Alignment
-  * Title
-  * Copyright credit and license
-* Video
- * Feature panel modal
- * Feature panel with looping video
- * Content page video
- * Closed captioning/transcripts
-* Creating impact with videos and images - selection and quality
+###[Images and video](https://github.com/unikent/kent-theme/wiki/Images-and-video)
+ * [Images](https://github.com/unikent/kent-theme/wiki/Images-and-video#images)
+    * [Responsive images](https://github.com/unikent/kent-theme/wiki/Images-and-video#responsive-images)
+    * [Letterboxing](https://github.com/unikent/kent-theme/wiki/Images-and-video#letterboxing)
+    * [Parallax](https://github.com/unikent/kent-theme/wiki/Images-and-video#parallax)
+    * [Content page images](https://github.com/unikent/kent-theme/wiki/Images-and-video#content-page-images)
+    * [Alignment](https://github.com/unikent/kent-theme/wiki/Images-and-video#alignment)
+    * [Title](https://github.com/unikent/kent-theme/wiki/Images-and-video#title)
+    * [Copyright credit and license](https://github.com/unikent/kent-theme/wiki/Images-and-video#copyright-credit-and-license)
+  * [Video](https://github.com/unikent/kent-theme/wiki/Images-and-video#video)
+    * [Feature panel modal](https://github.com/unikent/kent-theme/wiki/Images-and-video#feature-panel-modal)
+    * [Feature panel with looping video](https://github.com/unikent/kent-theme/wiki/Images-and-video#feature-panel-with-looping-video)
+    * [Content page video](https://github.com/unikent/kent-theme/wiki/Images-and-video#content-page-video)
+    * [Closed captioning/transcripts](https://github.com/unikent/kent-theme/wiki/Images-and-video#closed-captioningtranscripts)
+  * [Creating impact with videos and images \- selection and quality](https://github.com/unikent/kent-theme/wiki/Images-and-video#creating-impact-with-videos-and-images---selection-and-quality)
 
+##[Featured content](https://github.com/unikent/kent-theme/wiki/Featured-content)
 
-
-##<a name="featured"></a>Featured content
-
-###Feature panels
+###[Feature panels](https://github.com/unikent/kent-theme/wiki/Feature-panels)
 * Standard feature panel
 * Modal video feature panel
 * Looping video feature panel
@@ -116,6 +114,8 @@
  * Project listing
 
 
-##<a name="pages"></a>Page types
- * Landing page
- * Content page
+##[Page types](https://github.com/unikent/kent-theme/wiki/Page-Types)
+ * [Article page](https://github.com/unikent/kent-theme/wiki/Article-page)
+ * [Content page](https://github.com/unikent/kent-theme/wiki/Content-page)
+ * [Course page](https://github.com/unikent/kent-theme/wiki/Course-page)
+ * [Landing page](https://github.com/unikent/kent-theme/wiki/Landing-page)
