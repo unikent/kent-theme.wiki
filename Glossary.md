@@ -60,7 +60,7 @@
 * [Tabs](https://github.com/unikent/kent-theme/wiki/Navigation#tabs)
 * [Link To Top](https://github.com/unikent/kent-theme/wiki/Navigation#link-to-top)
 * [Link Lists Feature](https://github.com/unikent/kent-theme/wiki/Navigation#link-lists-feature)
-*See also: search and quickspot search*
+* *See also: search and quickspot search*
 
 ###[Images and video](https://github.com/unikent/kent-theme/wiki/Images-and-video)
  * [Images](https://github.com/unikent/kent-theme/wiki/Images-and-video#images)
