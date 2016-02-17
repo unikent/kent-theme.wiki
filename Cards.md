@@ -31,7 +31,7 @@ You can instead add `card-backed-{colour}` class to apply the appropriate backgr
 
 
 ### Centered Cards
-Adding the `card-centered` class to a card will center all text content within.
+Adding the `card-centered` class to a card will center all text content within. This is equivalent to adding the `text-xs-center` class.
 
 ### Split Cards
 To split a card into two equal halves horizontally, that will not collapse at smaller breakpoints you can use. `card-split` and `card-half` classes as below:
