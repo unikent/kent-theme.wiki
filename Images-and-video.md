@@ -1,12 +1,15 @@
 ## Images
 ### Responsive images
 
-AN image can be made responsive by adding an `.img-fluid` class (from Bootstrap) to the `<img>` tag or by wrapping it with a `.media-wrap` class.
+An image can be made responsive by adding an `.img-fluid` class (from Bootstrap) to the `<img>` tag or by wrapping it with a `.media-wrap` class.
 
 #### Letterboxing
 
-An `<img>` can also be letterboxed by wrapping wrapping it with a `.media-wrap-letterbox` class. This ensures its height doesn't exceed a defined value whiles the aspect ratio is still preserved.
+An `<img>` can be letterboxed by wrapping wrapping it with a `.media-wrap-letterbox` class. This crops the image into a letterbox at larger breakpoints with a fixed height.
 
+### Paralax
+
+An `<img>` can also be paralaxed by wrapping wrapping it with a `.media-wrap-paralax` class.
 
 ### Subject focus, aspect ratio
 ### Features
