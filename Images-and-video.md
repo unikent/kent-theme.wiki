@@ -1,9 +1,9 @@
 # Images and video
   * [Images](#images)
     * [Responsive images](#responsive-images)
-    * [Alignment](#alignment)
-    * [Title](#title)
-    * [Copyright credit and license](#copyright-credit-and-license)
+    * [Content page images](#content-page-images)
+      * [Alignment](#alignment)
+      * [Copyright credit and license](#copyright-credit-and-license)
     * [Letterboxing](#letterboxing)
     * [Parallax](#parallax)
   * [Video](#video)
