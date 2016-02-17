@@ -6,7 +6,9 @@
   * [Flipping Cards](#flipping-cards)
 * [Card Elements](#card-elements)
   * [Card Meta](#card-meta)
-  * [Card Badges](#card-badges) 
+  * [Card Badges](#card-badges)
+  * [Card Authors](#card-author) 
+  * [Card Bordered Item](#card-bordered-item) 
   * [Card Image Overlays](#card-image-overlays)
 
 Cards are an extension of the Bootstrap4 concept of cards. [Docs here](http://v4-alpha.getbootstrap.com/components/card/). The majority of Bootstraps's features of Cards are available though not all combinations are necessarily supported or tested.
@@ -78,10 +80,29 @@ Card badges are designed to show small notification like data such as comment/sh
 ```
 ![card-badge](https://cloud.githubusercontent.com/assets/9929369/13111486/f1d3aeec-d57d-11e5-9e93-f4df35e3b497.png)
 
+### Card Authors
+To add an author link with an accompanying avatar you can use the `card-author` class, on a element containing an `<img>` tag.
+```
+<a class="card-author" href="#">
+  <img src="../media/images/profile-academic.jpg">
+  Dr Bob Smithington
+</a>
+```
+![card-author](https://cloud.githubusercontent.com/assets/9929369/13111631/c40cb73c-d57e-11e5-906f-05f5564100f0.png)
+
+### Card Bordered Item
+To add border above and below an item in a card you can add the `card-bordered-item` class.
+```
+<a class="card-bordered-item card-author" href="#">
+  <img src="../media/images/profile-academic.jpg">
+  Dr Bob Smithington
+</a>
+```
+![card-bordered-item](https://cloud.githubusercontent.com/assets/9929369/13111632/c76d3988-d57e-11e5-898c-891f2bba117f.png)
+
 ### Card Image Overlays
 Bootstrap provides a `card-img-overlay` class for overlaying content on top of an image. We have extended this with some additional modifier classes.
 
 Adding `card-overlay-inline-{breakpoint}` where breakpoint is a defined breakpoint in the `$breakpoints` array will result in a overlay that responds at this breakpoint and below by moving to an inline block below the image, a dark grey background and padding are also added. To prevent this padding add `card-overlay-inline-nopad`.
 
 To align content to the bottom of the image use `card-img-overlay-bottom` instead of `card-img-overlay`. Optionaly you can add a background gradient to this type of overlay by adding `card-img-overlay-bottom-shaded`.
-
