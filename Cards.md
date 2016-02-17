@@ -105,9 +105,12 @@ Bootstrap provides a `card-img-overlay` class for overlaying content on top of a
 
 Adding `card-overlay-inline-{breakpoint}` where breakpoint is a defined breakpoint in the `$breakpoints` array will result in a overlay that responds at this breakpoint and below by moving to an inline block below the image, a dark grey background and padding are also added. To prevent this padding add `card-overlay-inline-nopad`.
 
-standard card overlay
+a standard `card-img-overlay`
+
 ![](https://cloud.githubusercontent.com/assets/9929369/13112246/e243c08a-d581-11e5-899b-766855d2e552.png)
+
 when combined with `card-overlay-inline-{breakpoint}` below this breakpoint becomes:
+
 ![](https://cloud.githubusercontent.com/assets/9929369/13112367/42d60a2a-d582-11e5-9ebf-ff4972d187b0.png)
 
 To align content to the bottom of the image use `card-img-overlay-bottom` instead of `card-img-overlay`. Optionaly you can add a background gradient to this type of overlay by adding `card-img-overlay-bottom-shaded`.
