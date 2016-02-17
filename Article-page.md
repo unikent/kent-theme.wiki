@@ -11,7 +11,7 @@ The heading of an article uses a custom structure in order to include the social
 The full markup for the header looks like:
 
 ```html
-<header class="content-header">
+	<header class="content-header">
 		<h1 class="article-title" itemprop="name"> Article title </h1>
 		<div class="byline">
 			<img class="author-avatar" src="url">
@@ -26,6 +26,8 @@ The full markup for the header looks like:
 	</header>
 ```
 
+The [Social links](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-media-links) section of the header works identically to the inline version, although is formatted slightly differently.
+
+The entire article element (which the header sits within) is marked up using the `http://schema.org/Article` schema, which requires a number of additional attributes in the header to allow easier parsing of the information by search engines and other bots.
 
 
-Article pages use the mini column on the left of the content-page grid for a set of [social sharing](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-media-links) link's. The links work in the same way as the standard links, exept
