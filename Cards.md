@@ -1,0 +1,54 @@
+Cards are an extension of the Bootstrap4 concept of cards. [Docs here](http://v4-alpha.getbootstrap.com/components/card/). The majority of Bootstraps's features of Cards are available though not all combinations are necessarily supported or tested.
+There are a number of notable additions which are key to creating theme components, these are documented below.
+
+### Backed Cards
+Cards have a transparent background by default you can apply the `card-backed` class to a card to give it a **white** background. This will add necessary padding to the card with the exception of the first/top `card-img` within the card which will remain flush.
+
+You can instead add `card-backed-{colour}` class to apply the appropriate background colour. All colours in the `$brand-colors` array are supported. Applying a background colour from the `$brand-colors-dark` array will resulting in text colours being inverted for contrast as if you had also added the `card-inverse` class.
+
+![card-backed](https://cloud.githubusercontent.com/assets/9929369/13083739/3cdc85d6-d4ce-11e5-87ec-d31383490d9b.png)
+![card-backed-primary](https://cloud.githubusercontent.com/assets/9929369/13105574/c7567d74-d55b-11e5-860a-c260f37aa416.png)
+
+**Note:** whilst the default boostrap `card-{colour}` classes still exist they do not have the padding and automatic inverting of text etc. that you will get using our `card-backed-{colour}` classes.
+
+
+### Centered Cards
+Adding the `card-centered` class to a card will center all text content within.
+
+### Card Image Overlays
+
+Bootstrap provides a `card-img-overlay` class for overlaying content on top of an image. We have extended this with some additional modifier classes.
+
+Adding `card-overlay-inline-{breakpoint}` where breakpoint is a defined breakpoint in the `$breakpoints` array will result in a overlay that responds at this breakpoint and below by moving to an inline block below the image, a dark grey background and padding are also added. To prevent this padding add `card-overlay-inline-nopad`.
+
+To align content to the bottom of the image use `card-img-overlay-bottom` instead of `card-img-overlay`. Optionaly you can add a background gradient to this type of overlay by adding `card-img-overlay-bottom-shaded`.
+
+### Split Cards
+
+To split a card into two equal halves horizontally, that will not collapse at smaller breakpoints you can use. `card-split` and `card-half` classes as below:
+```
+<div class="card">
+  <div class="card-split">
+    <div class="card-half">
+      Left half
+    </div>
+    <div class="card-half">
+      Right half
+    </div>
+  </div>
+</div>
+```
+
+### Flipping Cards
+To create a card that "flips" on hover use the following structure:
+```
+<div class="card card-flip">
+  <div class="front">
+    Front side
+  </div>
+  <div class="back">
+    Back Side
+  </div>
+</div>
+```
+Note the front side dictates the size of the card.
