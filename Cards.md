@@ -48,6 +48,8 @@ To create a card that "flips" on hover use the following structure:
 Note the front side dictates the size of the card.
 
 
+
+
 ## Card Elements
 
 ### Card Image Overlays
