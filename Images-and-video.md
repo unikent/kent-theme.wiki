@@ -18,7 +18,13 @@
 
 An image can be made responsive by adding an `.img-fluid` class (from Bootstrap) to the `<img>` tag or by wrapping it with a `.media-wrap` class.
 
-### Alignment
+### Content page images
+
+Images in content pages should ideally be put in a `<figure>` tag. This allows for captions and attribution information to be added for the image. It also allows for more flexibility in aligning an image with the content area.
+
+#### Alignment
+
+
 
     <figure class="figure-right">
       <div class="media-wrap">
@@ -31,9 +37,9 @@ An image can be made responsive by adding an `.img-fluid` class (from Bootstrap)
       <figcaption>Patrick</figcaption>
     </figure>
 
-### Title
+#### Title
 
-### Copyright credit and license
+#### Copyright credit and license
 
 Copyright attribution can be added to an image using a `<figure>` tag as follows: 
 
