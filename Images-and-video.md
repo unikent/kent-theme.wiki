@@ -3,22 +3,13 @@
 
 An image can be made responsive by adding an `.img-fluid` class (from Bootstrap) to the `<img>` tag or by wrapping it with a `.media-wrap` class.
 
-#### Letterboxing
+### Letterboxing
 
 An `<img>` can be letterboxed by wrapping wrapping it with a `.media-wrap-letterbox` class. This crops the image into a letterbox at larger breakpoints with a fixed height.
 
-#### Paralax
+### Parallax
 
-An `<img>` can also be paralaxed by wrapping wrapping it with a `.media-wrap-paralax` class.
-
-### Features
-
-
-### Feature panels
-
-
-### Parallax feature panel
-
+An `<img>` can also be parallaxed by wrapping wrapping it with a `.media-wrap-paralax` class.
 
 ### Content page images
 
