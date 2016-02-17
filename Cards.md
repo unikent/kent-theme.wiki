@@ -10,6 +10,7 @@
   * [Card Authors](#card-author) 
   * [Card Bordered Item](#card-bordered-item) 
   * [Card Image Overlays](#card-image-overlays)
+  * [Card Media Wrap, Card Embed Wrap](#card-media-wrap-card-embed-wrap)
 
 Cards are an extension of the Bootstrap4 concept of cards. [Docs here](http://v4-alpha.getbootstrap.com/components/card/). The majority of Bootstraps's features of Cards are available though not all combinations are necessarily supported or tested.
 There are a number of notable additions which are key to creating theme components, these are documented below.
@@ -122,3 +123,11 @@ To align content to the bottom of the image use `card-img-overlay-bottom` instea
 `card-img-overlay-bottom-shaded`:
 
 ![card-img-overlay-bottom-shaded](https://cloud.githubusercontent.com/assets/9929369/13112573/337d4e98-d583-11e5-80f6-0dfbf98b8f94.png)
+
+
+### Card Media Wrap, Card Embed Wrap
+
+Images or Video within a card should be wrapped with a `card-media-wrap` class.
+Embeds and Iframes within a card should be wrapped with a `card-embed-wrap` class.
+This will enforce [letterboxing](https://github.com/unikent/kent-theme/wiki/Images-and-video#letterboxing) at larger screen sizes.
+
