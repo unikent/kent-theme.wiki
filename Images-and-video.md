@@ -11,14 +11,36 @@ An `<img>` can be letterboxed by wrapping wrapping it with a `.media-wrap-letter
 
 An `<img>` can also be paralaxed by wrapping wrapping it with a `.media-wrap-paralax` class.
 
-### Subject focus, aspect ratio
 ### Features
+
+
 ### Feature panels
+
+
 ### Parallax feature panel
+
+
 ### Content page images
+
+
 ### Alignment
+
+
 ### Title
+
+
 ### Copyright credit and license
+
+    <figure>
+      <div class="media-wrap-letterbox">
+        <img src="../media/images/story-swimmers.jpg">
+        <div class="attribution">
+          <i class="kf-camera"></i>
+          <span>Political Studies Association: Picture by <a href="#">Someone</a>. <a href="#">Attribution License</a></span>
+        </div>
+      </div>
+      <figcaption>Students enjoying diving course</figcaption>
+    </figure>
 ## Video
 ### Feature panel modal
 ### Feature panel with looping video
