@@ -113,4 +113,12 @@ when combined with `card-overlay-inline-{breakpoint}` below this breakpoint beco
 
 ![](https://cloud.githubusercontent.com/assets/9929369/13112367/42d60a2a-d582-11e5-9ebf-ff4972d187b0.png)
 
-To align content to the bottom of the image use `card-img-overlay-bottom` instead of `card-img-overlay`. Optionaly you can add a background gradient to this type of overlay by adding `card-img-overlay-bottom-shaded`.
+To align content to the bottom of the image use `card-img-overlay-bottom` instead of `card-img-overlay`. Optionally you can add a background gradient to this type of overlay by using `card-img-overlay-bottom-shaded`.
+
+`card-img-overlay-bottom`:
+
+![card-img-overlay-bottom](https://cloud.githubusercontent.com/assets/9929369/13112498/d0d58b0c-d582-11e5-8207-31436b0b5486.png)
+
+`card-img-overlay-bottom-shaded`:
+
+![card-img-overlay-bottom-shaded](https://cloud.githubusercontent.com/assets/9929369/13112573/337d4e98-d583-11e5-80f6-0dfbf98b8f94.png)
