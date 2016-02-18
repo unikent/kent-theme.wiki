@@ -4,6 +4,7 @@
   * [Centered Cards](#centered-cards)
   * [Split Cards](#split-cards)
   * [Flipping Cards](#flipping-cards)
+  * [Split Header Cards]()
 * [Card Elements](#card-elements)
   * [Card Meta](#card-meta)
   * [Card Badges](#card-badges)
@@ -63,6 +64,19 @@ To create a card that "flips" on hover use the following structure:
 ```
 Note the front side dictates the size of the card.
 
+### Split Header Cards
+
+To create a card with content that appears to extend above its background, a "split header" you can add the `card-header-split` class to the card. **Note** this will only have an obvious effect on [backed cards](#backed-cards).
+```
+<div class="card card-backed card-backed-tertiary card-header-split card-centered">
+  <div class="card-header">
+    <img class="card-img img-circle" src="../media/images/profile-1.jpg">
+  </div>
+  <h3 class="card-title">Dr Ursular Fish</h3>
+  <p class="card-subtitle">Lecturer in Marine Biology</p>
+</div>
+```
+![card-header-split](https://cloud.githubusercontent.com/assets/9929369/13140800/0a2f6af4-d62c-11e5-98cf-6971509b31f1.png)
 ***
 
 ## Card Elements
@@ -130,4 +144,3 @@ To align content to the bottom of the image use `card-img-overlay-bottom` instea
 Images or Video within a card should be wrapped with a `card-media-wrap` class.
 Embeds and Iframes within a card should be wrapped with a `card-embed-wrap` class.
 This will enforce [letterboxing](https://github.com/unikent/kent-theme/wiki/Images-and-video#letterboxing) at larger screen sizes.
-
