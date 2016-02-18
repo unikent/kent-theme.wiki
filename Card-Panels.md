@@ -34,3 +34,4 @@ Card Panels are the foundation of most of the more complex patterns they are ess
   </div>
 </div>
 ```
+![card-panel](https://cloud.githubusercontent.com/assets/9929369/13145060/1b7cd91c-d646-11e5-9bf3-7ab3eb294521.png)
