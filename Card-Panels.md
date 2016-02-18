@@ -1,1 +1,36 @@
-meh
+Card Panels are the foundation of most of the more complex patterns they are essentially wrappers for one or more cards.
+
+```
+<div class="card-panel">
+  <div class="card-panel-body">
+    <div class="card">
+      <img class="card-img" src="../media/images/promo-1.jpg">
+      <h3 class="card-title">Academic excellence</h3>
+      <p class="card-meta">1st September 2015</p>
+      <p class="card-text">We rank amongst the best in the UK. Find out why we're more prestigious than many in the Russel Group.</p>
+      <a href="#" class="card-badge kf-comment">5</a>
+    </div>
+    <div class="card">
+      <img class="card-img" src="../media/images/promo-2.jpg">
+      <h3 class="card-title">Undergraduates</h3>
+      <p class="card-meta">28th March 2015</p>
+      <p class="card-text">We have a renowned personal teaching style supported by our accessible and passionate academics.</p>
+      <a href="#" class="card-badge kf-comment">7</a>
+    </div>
+    <div class="card">
+      <img class="card-img" src="../media/images/promo-3.jpg">
+      <h3 class="card-title">Postgraduates</h3>
+      <p class="card-meta">5th November 2015</p>
+      <p class="card-text">We'll equip you with essential skills to give you a competitive advantage when it comes to your career.</p>
+      <a href="#" class="card-badge kf-comment">1</a>
+    </div>
+    <div class="card">
+      <img class="card-img" src="../media/images/promo-4.jpg">
+      <h3 class="card-title">Visit Kent</h3>
+      <p class="card-meta">17th May 2015</p>
+      <p class="card-text">We're ranked one of the best universities for student satisfaction. Learn more why our students love Kent.</p>
+      <a href="#" class="card-badge kf-comment">23</a>
+    </div>
+  </div>
+</div>
+```
