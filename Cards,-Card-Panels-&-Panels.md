@@ -2,7 +2,7 @@ The majority or the more complex components in the theme are constructed from Ca
 
 ## [Cards](https://github.com/unikent/kent-theme/wiki/Cards)
 
-## [Card Panels]()
+## [Card Panels](https://github.com/unikent/kent-theme/wiki/Card-Panels)
 
 ## Panels
 
