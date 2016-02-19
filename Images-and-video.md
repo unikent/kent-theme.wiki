@@ -77,7 +77,7 @@ You can turn an image (or any block element for that matter) into a video launch
       <img class="card-img-bottom" src="../media/images/sea-turtle.jpg">
     </div>
 
-See the [Video](https://github.com/unikent/kent-theme/wiki/Javascript#video) section of the javascript components page for more on how to use the `.video-launcher`.
+See the [Video](https://github.com/unikent/kent-theme/wiki/Javascript#video-launcher) section of the javascript components page for more on how to use the `.video-launcher`.
 
 
 ### Feature panel with looping video
