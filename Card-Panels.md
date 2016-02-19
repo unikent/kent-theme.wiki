@@ -43,4 +43,26 @@ A basic panel will contain a multiple of four cards, these will be arranged in f
 
 ### Panel Header
 
-To add a header
+To add a header simply add a `card-panel-header` class to a block element at the top of your `card-panel`.
+
+```
+<div class="card-panel-header">
+  <h2 class="card-panel-title">Card Panel Header</h2>
+  <div class="card-panel-filter">
+    <select class="form-control">
+      <option>All news</option>
+      <option>Student news</option>
+      <option>Staff news</option>
+    </select>
+    <input placeholder="Filter">
+  </div>
+  <nav class="card-panel-social ">
+    <a title="twitter" href="#" class="kf-twitter"></a>
+    <a title="facebook" href="#" class="kf-facebook"></a>
+    <a title="instagram" href="#" class="kf-instagram"></a>
+    <a title="pinterest" href="#" class="kf-pinterest"></a>
+  </nav>
+</div>
+
+```
+![card-panel-header](https://cloud.githubusercontent.com/assets/9929369/13172754/a98d9e98-d6f1-11e5-85e6-73b7bd9a6b3c.png)
