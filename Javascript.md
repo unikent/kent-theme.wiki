@@ -16,19 +16,37 @@ KAT is a utility method designed to make working with multiple Google analytics 
 
 It provides the following methods;
 
-### Page
+#### Page
 
 Causes all trackers to register a pageview at the provided url.
 
-Example: `window.KENT.kat.page(page_url)`
+```javascript
+window.KENT.kat.page(page_url);
+```
 
-### Event
+#### Event
  Tracks an event. Category will be prefixed with w3beta, although this may be changed to the current site section once this moves to the CMS.
 
 Event Category, action, label and value are as described in the [Google documentation](https://developers.google.com/analytics/devguides/collection/analyticsjs/events).
 
-Example: `window.KENT.kat.event(category, action, label, value)`
-*
+```javascript
+window.KENT.kat.event(category, action, label, value);
+```
+
+#### Social
+Registers a social action. Parameters match those in the [Google documentation](https://developers.google.com/analytics/devguides/collection/analyticsjs/social-interactions).
+
+If target is not provided, KAT will use the current page href.
+
+```javascript
+window.KENT.kat.event(network, action, target);
+```
+
+#### g_event
+The same as event, but without auto namespacing. This may be used for events that need to be tracked site wide.
+
+
+
 ## Social sharing icons
 
 ## Quickspot
