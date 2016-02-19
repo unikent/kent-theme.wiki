@@ -69,7 +69,17 @@ An `<img>` can also be parallaxed by wrapping wrapping it with a `.media-wrap-pa
 
 
 ## Video
-### Feature panel modal
+### Video launcher
+
+You can turn an image (or any block element for that matter) into a video launcher by adding the `.video-launcher` class. Here is an example of how to use it:
+
+  <div class="media-wrap video-launcher">
+    <img class="card-img-bottom" src="../media/images/sea-turtle.jpg">
+  </div>
+
+See the [Video](https://github.com/unikent/kent-theme/wiki/Javascript#video) section of the javascript components page for more on how to use the `.video-launcher`.
+
+
 ### Feature panel with looping video
 ### Content page video
 ### Closed captioning/transcripts
