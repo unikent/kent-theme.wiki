@@ -45,6 +45,11 @@ A basic panel will contain a multiple of four cards, these will be arranged in f
 
 To add a header simply add a `card-panel-header` class to a block element at the top of your `card-panel`.
 
+Panel headers support a variety of elements including:
+ * headings these should have the `card-panel-title` class.
+ * form elements these should be contained in a wrapper with `card-panel-filter`.
+ * navs
+ * social icons
 ```
 <div class="card-panel-header">
   <h2 class="card-panel-title">Card Panel Header</h2>
