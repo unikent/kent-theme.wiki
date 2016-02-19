@@ -69,6 +69,9 @@ An `<img>` can also be parallaxed by wrapping wrapping it with a `.media-wrap-pa
 
 
 ## Video
+
+There are a number of bootstrap utilities handy for embedding videos. See the [Components/Utilities/Responsive embeds](http://v4-alpha.getbootstrap.com/components/utilities/#responsive-embeds) section of the bootstrap documentation for more details. 
+
 ### Video launcher
 
 You can turn an image (or any block element for that matter) into a video launcher by adding the `.video-launcher` class. This simply places a branded play icon on top of the block. Here is an example of how to use it:
@@ -80,7 +83,6 @@ You can turn an image (or any block element for that matter) into a video launch
 See the [Video](https://github.com/unikent/kent-theme/wiki/Javascript#video-launcher) section of the javascript components page for more on how to use the `.video-launcher`.
 
 
-### Feature panel with looping video
 ### Content page video
 ### Closed captioning/transcripts
 ## Creating impact with videos and images - selection and quality
