@@ -39,7 +39,7 @@ Registers a social action. Parameters match those in the [Google documentation](
 If target is not provided, KAT will use the current page href.
 
 ```javascript
-window.KENT.kat.event(network, action, target);
+window.KENT.kat.social(network, action, target);
 ```
 
 #### g_event
