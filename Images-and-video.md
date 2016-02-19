@@ -71,7 +71,7 @@ An `<img>` can also be parallaxed by wrapping wrapping it with a `.media-wrap-pa
 ## Video
 ### Video launcher
 
-You can turn an image (or any block element for that matter) into a video launcher by adding the `.video-launcher` class. Here is an example of how to use it:
+You can turn an image (or any block element for that matter) into a video launcher by adding the `.video-launcher` class. This simply places a branded play icon on top of the block. Here is an example of how to use it:
 
     <div class="media-wrap video-launcher">
       <img class="card-img-bottom" src="../media/images/sea-turtle.jpg">
