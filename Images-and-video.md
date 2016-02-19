@@ -81,8 +81,3 @@ You can turn an image (or any block element for that matter) into a video launch
     </div>
 
 See the [Video](https://github.com/unikent/kent-theme/wiki/Javascript#video-launcher) section of the javascript components page for more on how to use the `.video-launcher`.
-
-
-### Content page video
-### Closed captioning/transcripts
-## Creating impact with videos and images - selection and quality
