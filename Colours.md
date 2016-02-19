@@ -1,6 +1,8 @@
 ## Theme Brand colours
 All brand colours are defined in the [_variables.scss](https://github.com/unikent/kent-theme/blob/develop/scss/_variables.scss). 
 
+For example's of the key colours please see the [pattern library](http://beta.kent.ac.uk/patterns/sections/core_elements/colours.html).
+
 Brand colours are added to the `$brand-colours` array (to be easily iterated over) and one of `$brand-colors-light` or `$brand-colors-dark` arrays depending on whether it is a light or dark colour. The light/dark separation is used to work out the colour in which text will be displayed when placed atop each brand colour.
 
 ## Theme Colour Variants
