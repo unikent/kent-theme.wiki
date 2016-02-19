@@ -45,9 +45,19 @@ window.KENT.kat.event(network, action, target);
 #### g_event
 The same as event, but without auto namespacing. This may be used for events that need to be tracked site wide.
 
-
-
 ## Social sharing icons
+
+To change [standard socialmedia icons](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-media-links) in to a social share icons, just add the class `content-social-share`.
+
+All icons must have the `name` attribute set to the social network the icon is for, as well as a classname of the same. 
+
+The social share system currently only supports the following networks;
+
+* Twitter
+* Facebook
+* linkedin (added by us)
+* Google+,
+* Pinterest
 
 ## Quickspot
 
