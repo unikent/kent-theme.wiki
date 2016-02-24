@@ -9,6 +9,7 @@
    * [Centered Cards](#centered-cards)
    * [Flipping Cards](#flipping-cards)
    * [Split Header Cards](#split-header-cards)
+ * [Card Containers](#card-containers)
 
 Card Panels are the foundation of most of the more complex patterns they are essentially wrappers for one or more cards.
 
@@ -114,3 +115,12 @@ Add `cards-flip` to allow all cards to "flip" on hover. Note cards still need th
 #### Split Header Cards
 Add `cards-header-split` to enable a "split header" on all cards. Note cards still require a `card-header` and a background colour to have any obvious effect.
 See [Cards -> Split Header Cards](https://github.com/unikent/kent-theme/wiki/Cards#split-header-cards) 
+
+## Card Containers
+To achieve alternate layouts of cards within a card panel you can combine pairs of "card containers" these are simple wrappers around one or more card elements which alter the display of the cards contained within.
+All card containers will display in a two column grid that collapses inline at smaller breakpoints, further responsive behaviour will differ based on the container used.
+
+### Single Card
+Used to display a single card more prominently.
+Wrap a single card element in a block element with the `card-panel-single` class.
+
