@@ -103,17 +103,22 @@ By adding any of the following classes to a card panel you can alter the appeara
 #### Backed Cards
 
 Add `cards-backed` with an optional `cards-backed-{colour}` with any of the colours from the `$brand-colors` to give each card a background colour and appropriate padding.
+
 See [Cards -> Backed Cards](https://github.com/unikent/kent-theme/wiki/Cards#backed-cards)
 
 #### Centered Cards
 Add `cards-centered` to center all content within each card.
+
 See [Cards -> Centered Cards]()https://github.com/unikent/kent-theme/wiki/Cards#centered-cards)
 
 #### Flipping Cards
-Add `cards-flip` to allow all cards to "flip" on hover. Note cards still need the necesary "front" and "back" children. See [Cards -> Flipping Cards](https://github.com/unikent/kent-theme/wiki/Cards#flipping-cards) 
+Add `cards-flip` to allow all cards to "flip" on hover. Note cards still need the necesary "front" and "back" children. 
+
+See [Cards -> Flipping Cards](https://github.com/unikent/kent-theme/wiki/Cards#flipping-cards) 
 
 #### Split Header Cards
 Add `cards-header-split` to enable a "split header" on all cards. Note cards still require a `card-header` and a background colour to have any obvious effect.
+
 See [Cards -> Split Header Cards](https://github.com/unikent/kent-theme/wiki/Cards#split-header-cards) 
 
 ## Card Containers
