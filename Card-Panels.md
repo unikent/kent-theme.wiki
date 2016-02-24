@@ -61,7 +61,7 @@ Panel headers support a variety of elements including:
     </select>
     <input placeholder="Filter">
   </div>
-  <nav class="card-panel-social ">
+  <nav class="content-social">
     <a title="twitter" href="#" class="kf-twitter"></a>
     <a title="facebook" href="#" class="kf-facebook"></a>
     <a title="instagram" href="#" class="kf-instagram"></a>
