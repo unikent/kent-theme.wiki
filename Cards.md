@@ -21,7 +21,7 @@ There are a number of notable additions which are key to creating theme componen
 
 ## Card Types
 
-### Backed Cards
+#### Backed Cards
 Cards have a transparent background by default you can apply the `card-backed` class to a card to give it a **white** background. This will add necessary padding to the card with the exception of the first/top `card-img` within the card which will remain flush.
 
 You can instead add `card-backed-{colour}` class to apply the appropriate background colour. All colours in the `$brand-colors` array are supported. Applying a background colour from the `$brand-colors-dark` array will resulting in text colours being inverted for contrast as if you had also added the `card-inverse` class.
@@ -32,10 +32,10 @@ You can instead add `card-backed-{colour}` class to apply the appropriate backgr
 **Note:** whilst the default boostrap `card-{colour}` classes still exist they do not have the padding and automatic inverting of text etc. that you will get using our `card-backed-{colour}` classes.
 
 
-### Centered Cards
+#### Centered Cards
 Adding the `card-centered` class to a card will center all text content within. This is equivalent to adding the `text-xs-center` class.
 
-### Split Cards
+#### Split Cards
 To split a card into two equal halves horizontally, that will not collapse at smaller breakpoints you can use. `card-split` and `card-half` classes as below:
 ```
 <div class="card">
@@ -50,7 +50,7 @@ To split a card into two equal halves horizontally, that will not collapse at sm
 </div>
 ```
 
-### Flipping Cards
+#### Flipping Cards
 To create a card that "flips" on hover use the following structure:
 ```
 <div class="card card-flip">
@@ -64,7 +64,7 @@ To create a card that "flips" on hover use the following structure:
 ```
 Note the front side dictates the size of the card.
 
-### Split Header Cards
+#### Split Header Cards
 
 To create a card with content that appears to extend above its background, a "split header" you can add the `card-header-split` class to the card. **Note** this will only have an obvious effect on [backed cards](#backed-cards).
 ```
@@ -81,21 +81,21 @@ To create a card with content that appears to extend above its background, a "sp
 
 ## Card Elements
 
-### Card Meta
+#### Card Meta
 Adding the `card-meta` class to to an element will apply some text styles making text smaller and grey, appropriate for supplementary/meta information such as a publishing/event date or category or such. 
 ```
 <p class="card-meta">28th March 2015</p>
 ```
 ![card-meta](https://cloud.githubusercontent.com/assets/9929369/13108782/283cb9da-d56d-11e5-8556-36ed69d92a01.png)
 
-### Card Badges
+#### Card Badges
 Card badges are designed to show small notification like data such as comment/share counts by pairing an icon with a little textual data. Add the `card-badge` class along with a [KentFont icon](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#fonts--kentfont-icons) class.
 ```
 <a href="#" class="card-badge kf-comment">7</a>
 ```
 ![card-badge](https://cloud.githubusercontent.com/assets/9929369/13111486/f1d3aeec-d57d-11e5-9e93-f4df35e3b497.png)
 
-### Card Authors
+#### Card Authors
 To add an author link with an accompanying avatar you can use the `card-author` class, on a element containing an `<img>` tag.
 ```
 <a class="card-author" href="#">
@@ -105,7 +105,7 @@ To add an author link with an accompanying avatar you can use the `card-author` 
 ```
 ![card-author](https://cloud.githubusercontent.com/assets/9929369/13111631/c40cb73c-d57e-11e5-906f-05f5564100f0.png)
 
-### Card Bordered Item
+#### Card Bordered Item
 To add border above and below an item in a card you can add the `card-bordered-item` class.
 ```
 <a class="card-bordered-item card-author" href="#">
@@ -115,7 +115,7 @@ To add border above and below an item in a card you can add the `card-bordered-i
 ```
 ![card-bordered-item](https://cloud.githubusercontent.com/assets/9929369/13111632/c76d3988-d57e-11e5-898c-891f2bba117f.png)
 
-### Card Image Overlays
+#### Card Image Overlays
 Bootstrap provides a `card-img-overlay` class for overlaying content on top of an image. We have extended this with some additional modifier classes.
 
 Adding `card-overlay-inline-{breakpoint}` where breakpoint is a defined breakpoint in the `$breakpoints` array will result in a overlay that responds at this breakpoint and below by moving to an inline block below the image, a dark grey background and padding are also added. To prevent this padding add `card-overlay-inline-nopad`.
@@ -139,7 +139,7 @@ To align content to the bottom of the image use `card-img-overlay-bottom` instea
 ![card-img-overlay-bottom-shaded](https://cloud.githubusercontent.com/assets/9929369/13112573/337d4e98-d583-11e5-80f6-0dfbf98b8f94.png)
 
 
-### Card Media Wrap, Card Embed Wrap
+#### Card Media Wrap, Card Embed Wrap
 
 Images or Video within a card should be wrapped with a `card-media-wrap` class.
 Embeds and Iframes within a card should be wrapped with a `card-embed-wrap` class.
