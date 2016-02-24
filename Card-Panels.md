@@ -75,3 +75,17 @@ Panel headers support a variety of elements including:
 ### Panel Footer
 
 To add a footer simply add a `card-panel-footer` class to a block element at the bottom of your `card-panel`.
+
+### Panel Background Colours
+
+To add a background colour to a Card Panel add the appropriate `card-panel-{color}` class. All colours in the `$brand-colors` array are supported. Applying a background colour from the `$brand-colors-dark` array will resulting in text colours being inverted for contrast.
+
+## Card Modifiers
+
+By adding any of the following classes to a card panel you can alter the appearance of all cards contained within rather than having to specify/repeat these options on each of the cards individually.
+
+### Backed Cards
+
+Add `cards-backed` with an optional `cards-backed-{colour}` with any of the colours from the `$brand-colors` to give each card a background colour and appropriate padding. See [Cards -> Backed Cards](https://github.com/unikent/kent-theme/wiki/Cards#backed-cards)
+
+
