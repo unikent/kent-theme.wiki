@@ -109,7 +109,7 @@ See [Cards -> Backed Cards](https://github.com/unikent/kent-theme/wiki/Cards#bac
 #### Centered Cards
 Add `cards-centered` to center all content within each card.
 
-See [Cards -> Centered Cards]()https://github.com/unikent/kent-theme/wiki/Cards#centered-cards)
+See [Cards -> Centered Cards](https://github.com/unikent/kent-theme/wiki/Cards#centered-cards)
 
 #### Flipping Cards
 Add `cards-flip` to allow all cards to "flip" on hover. Note cards still need the necesary "front" and "back" children. 
