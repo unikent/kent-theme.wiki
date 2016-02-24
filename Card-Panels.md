@@ -1,7 +1,7 @@
 Card Panels are the foundation of most of the more complex patterns they are essentially wrappers for one or more cards.
 
 ## Basic Panel
-A basic panel will contain a multiple of four cards, these will be arranged in four columnns at will collapse to two and ultimately one at smaller breakpoints.
+A basic panel will contain a multiple of four cards, these will be arranged in four columnns at will collapse to two and ultimately one at smaller breakpoints. `card-panel-body` acts as a [container](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#container-variants).
 
 ```
 <div class="card-panel">
