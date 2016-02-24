@@ -49,7 +49,7 @@ Panel headers support a variety of elements including:
  * headings these should have the `card-panel-title` class.
  * form elements these should be contained in a wrapper with `card-panel-filter`.
  * navs
- * social icons
+ * [Social Media links](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-media-links)
 ```
 <div class="card-panel-header">
   <h2 class="card-panel-title">Card Panel Header</h2>
@@ -71,3 +71,7 @@ Panel headers support a variety of elements including:
 
 ```
 ![card-panel-header](https://cloud.githubusercontent.com/assets/9929369/13172754/a98d9e98-d6f1-11e5-85e6-73b7bd9a6b3c.png)
+
+### Panel Footer
+
+To add a footer simply add a `card-panel-footer` class to a block element at the bottom of your `card-panel`.
