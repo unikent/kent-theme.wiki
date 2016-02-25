@@ -249,4 +249,10 @@ By adding a `fixed` class to the `card-panel-full` element its height will be fi
 
 ![card-panel-full](https://cloud.githubusercontent.com/assets/9929369/13316122/6930f8fe-dba6-11e5-9401-24c0903102e8.jpg)
 
-By adding a `expanded` class to the `card-panel-full` element it will be expanded to the edges of the card panel.
+By adding a `expanded` class to the child div in the `card-panel-full` element it will be expanded to the edges of the card panel.
+
+![expanded-card-panel-full](https://cloud.githubusercontent.com/assets/9929369/13317025/f4f174d2-dbaa-11e5-9ea5-2fedced0cea9.png)
+
+Both of these modifiers can be combined.
+![expanded-fixed-card-panel-full](https://cloud.githubusercontent.com/assets/9929369/13317072/2b537af2-dbab-11e5-9cb3-45a85925f3e8.png)
+
