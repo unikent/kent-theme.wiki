@@ -10,6 +10,10 @@
    * [Flipping Cards](#flipping-cards)
    * [Split Header Cards](#split-header-cards)
  * [Card Containers](#card-containers)
+   * [Single Card](#single-card)
+   * [Card List](#card-list)
+   * [Card Grid](#card-grid)
+   * [Full Card](#full-card)
 
 Card Panels are the foundation of most of the more complex patterns they are essentially wrappers for one or more cards.
 
@@ -216,3 +220,33 @@ Wrap one or more card elements in a block element with the `card-panel-grid` cla
 </div>
 ```
 ![card-panel-grid](https://cloud.githubusercontent.com/assets/9929369/13314793/e3cf1116-db9e-11e5-9910-dab7da82c043.jpg)
+
+#### Full Card
+Full Card containers are a special use case designed to make its card fill the full 50% width of its parent panel.
+Due to some margin removal it is not suitable for all card components.
+
+```
+
+```
+
+
+To display just an image a simple div can be used with the image set as a background image using an inline style. This allows the use of some further modifier classes to tweak the display. 
+```
+<div class="card-panel card-panel-contained card-panel-primary-tint">
+  <div class="card-panel-body">
+    ...
+    <div class="card-panel-full">
+      <div class="video-launcher" data-src="../media/video/video-research-student.mp4" data-controls="false" style="background-image:url('../media/images/sea-turtle.jpg');">
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+![card-panel-full-standard](https://cloud.githubusercontent.com/assets/9929369/13316352/95df89aa-dba7-11e5-9315-141539fb8da4.jpg)
+
+By adding a `fixed` class to the `card-panel-full` element its height will be fixed to match its width and the image background adjusted to cover.
+
+![card-panel-full](https://cloud.githubusercontent.com/assets/9929369/13316122/6930f8fe-dba6-11e5-9401-24c0903102e8.jpg)
+
+By adding a `expanded` class to the `card-panel-full` element it will be expanded to the edges of the card panel.
