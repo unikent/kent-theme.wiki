@@ -146,3 +146,37 @@ Wrap a single card element in a block element with the `card-panel-single` class
 </div>
 ```
 ![card-panel-single](https://cloud.githubusercontent.com/assets/9929369/13314385/d2d9ebda-db9c-11e5-833b-0863e7ded260.jpg)
+
+#### Card List
+
+To display a number of cards in a list with thumbnails positioned to the left.
+Wrap one or more card elements in a block element with the `card-panel-list` class.
+```
+<div class="card-panel card-panel-tertiary">
+  <div class="card-panel-header">
+    <h2 class="card-panel-title">Card Panel Single + List</h2>
+  </div>
+  <div class="card-panel-body">
+    ...
+    <div class="card-panel-list">
+      <div class="card">
+        <img class="card-img" src="../media/images/promo-2.jpg">
+        <h3 class="card-title">Undergraduates</h3>
+        <p class="card-text">We have a renowned personal teaching style supported by our accessible and passionate academics.</p>
+      </div>
+      <div class="card">
+        <img class="card-img" src="../media/images/promo-3.jpg">
+        <h3 class="card-title">Postgraduates</h3>
+        <p class="card-text">We'll equip you with essential skills to give you a competitive advantage when it comes to your career.</p>
+      </div>
+      <div class="card">
+        <img class="card-img" src="../media/images/promo-4.jpg">
+        <h3 class="card-title">Visit Kent</h3>
+        <p class="card-text">We're ranked one of the best universities for student satisfaction. Learn more why our students love Kent.</p>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+![card-panel-list](https://cloud.githubusercontent.com/assets/9929369/13314386/d2d9fcd8-db9c-11e5-9faf-260db6af5895.jpg)
