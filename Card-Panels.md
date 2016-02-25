@@ -148,7 +148,6 @@ Wrap a single card element in a block element with the `card-panel-single` class
 ![card-panel-single](https://cloud.githubusercontent.com/assets/9929369/13314385/d2d9ebda-db9c-11e5-833b-0863e7ded260.jpg)
 
 #### Card List
-
 To display a number of cards in a list with thumbnails positioned to the left.
 Wrap one or more card elements in a block element with the `card-panel-list` class.
 ```
@@ -180,3 +179,40 @@ Wrap one or more card elements in a block element with the `card-panel-list` cla
 ```
 
 ![card-panel-list](https://cloud.githubusercontent.com/assets/9929369/13314386/d2d9fcd8-db9c-11e5-9faf-260db6af5895.jpg)
+
+#### Card Grid
+To display a number of cards in a two column grid.
+Wrap one or more card elements in a block element with the `card-panel-grid` class.
+```
+<div class="card-panel card-panel-primary-tint">
+  <div class="card-panel-header">
+    <h2 class="card-panel-title">Card Panel Single + Grid</h2>
+  </div>
+  <div class="card-panel-body">
+    ...
+    <div class="card-panel-grid">
+      <div class="card">
+        <img class="card-img" src="../media/images/promo-2.jpg">
+        <h3 class="card-title">Undergraduates</h3>
+        <p class="card-text">We have a renowned personal teaching style.</p>
+      </div>
+      <div class="card">
+        <img class="card-img" src="../media/images/promo-3.jpg">
+        <h3 class="card-title">Postgraduates</h3>
+        <p class="card-text">We'll equip you with essential skills.</p>
+      </div>
+      <div class="card">
+        <img class="card-img" src="../media/images/promo-4.jpg">
+        <h3 class="card-title">Visit Kent</h3>
+        <p class="card-text">Learn more why our students love Kent.</p>
+      </div>
+      <div class="card">
+        <img class="card-img" src="../media/images/promo-1.jpg">
+        <h3 class="card-title">More stuff</h3>
+        <p class="card-text">We rank amongst the best in the UK.</p>
+      </div>
+    </div>
+  </div>
+</div>
+```
+![card-panel-grid](https://cloud.githubusercontent.com/assets/9929369/13314793/e3cf1116-db9e-11e5-9910-dab7da82c043.jpg)
