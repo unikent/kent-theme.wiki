@@ -243,11 +243,11 @@ To display just an image a simple div can be used with the image set as a backgr
 </div>
 ```
 
-![card-panel-full-standard](https://cloud.githubusercontent.com/assets/9929369/13316352/95df89aa-dba7-11e5-9315-141539fb8da4.jpg)
+![card-panel-full](https://cloud.githubusercontent.com/assets/9929369/13317104/7920c2c6-dbab-11e5-9f1b-27b049d4b9e5.png)
 
 By adding a `fixed` class to the `card-panel-full` element its height will be fixed to match its width and the image background adjusted to cover.
 
-![card-panel-full](https://cloud.githubusercontent.com/assets/9929369/13316122/6930f8fe-dba6-11e5-9401-24c0903102e8.jpg)
+![fixed-card-panel-full](https://cloud.githubusercontent.com/assets/9929369/13317089/551e4bfa-dbab-11e5-88c7-7a7da5c1ebaa.png))
 
 By adding a `expanded` class to the child div in the `card-panel-full` element it will be expanded to the edges of the card panel.
 
