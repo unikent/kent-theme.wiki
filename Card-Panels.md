@@ -128,4 +128,21 @@ All card containers will display in a two column grid that collapses inline at s
 ### Single Card
 Used to display a single card more prominently.
 Wrap a single card element in a block element with the `card-panel-single` class.
-
+```
+<div class="card-panel card-panel-tertiary">
+  <div class="card-panel-header">
+    <h2 class="card-panel-title">Card Panel Single + List</h2>
+  </div>
+  <div class="card-panel-body">
+    <div class="card-panel-single">
+      <div class="card">
+        <img class="card-img" src="../media/images/sea-turtle.jpg">
+        <h3 class="card-title">Academic excellence</h3>
+        <p class="card-text">We rank amongst the best in the UK. Find out why we're more prestigious than many in the Russel Group.</p>
+      </div>
+    </div>
+    ...
+  </div>
+</div>
+```
+![card-panel-single](https://cloud.githubusercontent.com/assets/9929369/13314385/d2d9ebda-db9c-11e5-833b-0863e7ded260.jpg)
