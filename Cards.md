@@ -6,7 +6,7 @@
   * [Flipping Cards](#flipping-cards)
   * [Split Header Cards](#split-header-cards)
   * [Overlay Cards](#overlay-cards)
-    * [Header/Hero Overlay Card](#headerhero-overlay-card)
+    * [Header/Hero Overlay Cards](#headerhero-overlay-card)
 * [Card Elements](#card-elements)
   * [Card Meta](#card-meta)
   * [Card Badges](#card-badges)
@@ -92,10 +92,10 @@ Overlay cards should have the below structure as a minimum, with [a sufficiently
   </div>
 </div>
 ```
-##### Optional Components
 
+##### Header/Hero Overlay Cards
+Header Overlay Cards or Hero Cards are a variant of an Overlay Card for use immediately following the departmental/section navigation. Denoted by the addition of a `header-card-overlay` class. [Card Title Wrap]() elements are styled differently, and the whole card if offset upward underneath the departmental/section navigation.
 
-##### Header/Hero Overlay Card
 
 ***
 
@@ -162,5 +162,16 @@ To align content to the bottom of the image use `card-img-overlay-bottom` instea
 #### Card Media Wrap, Card Embed Wrap
 
 Images or Video within a card should be wrapped with a `card-media-wrap` class.
-Embeds and Iframes within a card should be wrapped with a `card-embed-wrap` class.
 This will enforce [letterboxing](https://github.com/unikent/kent-theme/wiki/Images-and-video#letterboxing) at larger screen sizes.
+
+Embeds and Iframes within a card should be wrapped with a `card-embed-wrap` class. If you also require letterboxing, wrap in a `card-media-wrap` too.
+
+#### Card Title Wrap
+This element is unique to [Overlay Cards](#overlay-cards) or their [Header/Hero Variants](#header-overlay-cards).
+Use the following markup to add title blocks to these elements.
+```
+<div class="card-title-wrap">
+  <h2 class="card-title">Local thinking, global impact</h2>
+  <p class="card-text">Through our European centres and partnerships with universities around the world, we are engaged in collaborative research - empowering the community, changing the world.</p>
+</div>
+```
