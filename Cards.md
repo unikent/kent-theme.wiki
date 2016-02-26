@@ -183,5 +183,5 @@ The `card-title-wrap` element can be a link in which case you should add the `ca
 <a href="#" class="card-title-wrap card-title-wrap-link">
   <h2 class="card-title">Local thinking, global impact</h2>
   <p class="card-text">Through our European centres and partnerships with universities around the world, we are engaged in collaborative research - empowering the community, changing the world.</p>
-</div>
+</a>
 ```
