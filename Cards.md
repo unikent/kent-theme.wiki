@@ -80,13 +80,13 @@ To create a card with content that appears to extend above its background, a "sp
 ![card-header-split](https://cloud.githubusercontent.com/assets/9929369/13140800/0a2f6af4-d62c-11e5-98cf-6971509b31f1.png)
 
 #### Overlay Cards
-Overlay cards are the basis of the majority of [Feature Panels](). They are designed for use as **full-width** cards and so should not be placed within a Card Panel or otherwise "contained".
+Overlay cards are the basis of the majority of [Feature Panels](https://github.com/unikent/kent-theme/wiki/Feature-panels). They are designed for use as **full-width** cards and so should not be placed within a Card Panel or otherwise "contained".
 Overlay cards should have the below structure as a minimum, with [a sufficiently large image](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#panel-image).
 ```
 <div class="card card-overlay">
   <div class="card-body">
     <div class="card-media-wrap">
-      <img class="card-img-bottom" src="/media/images/students.jpg">
+      <img class="card-img" src="/media/images/students.jpg">
     </div>
   </div>
 </div>
