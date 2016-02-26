@@ -3,14 +3,14 @@
 <div class="card card-overlay">
   <div class="card-body">
     <a href="#" class="card-title-wrap card-title-wrap-link pull-right">
-      <h4 class="card-title">Block heading</h4>
+      <h2 class="card-title">Block heading</h2>
       <p class="card-text">Block description text</p>
     </a>
     <div class="card-media-wrap">
       <img class="card-img-bottom" src="/media/images/students.jpg">
     </div>
     <a href="#" class="card-img-overlay-bottom">
-      <h5 class="card-subtitle chevron-link">Overlay subtitle</h5>
+      <h3 class="card-subtitle chevron-link">Overlay subtitle</h3>
       <p class="card-text">Overlay description.</p>
     </a>
   </div>
@@ -22,6 +22,11 @@
   </div>
 </div>
 ```
+
+This feature is created with a [Overlay Card](https://github.com/unikent/kent-theme/wiki/Cards#overlay-cards) containing a [Card Title Wrap](https://github.com/unikent/kent-theme/wiki/Cards#card-title-wrap).
+A [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) is used for a subtitle and as a secondary link. Note the use of `card-subtitle` on an `<h3>` to remain semantically separate from the `card-title` on the `<h2>`.
+The footer links must be `chevron-link`'s inside a `card-footer` element. These will be distributed evenly as a single row on desktop and collapse into a list with a more button like styling on smaller breakpoints.
+
 ## Modal video feature panel
 ## Looping video feature panel
 ## Search feature panel
