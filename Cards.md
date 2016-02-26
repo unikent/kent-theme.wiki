@@ -6,6 +6,8 @@
   * [Flipping Cards](#flipping-cards)
   * [Split Header Cards](#split-header-cards)
   * [Overlay Cards](#overlay-cards)
+    * [Optional Components](#optional-components)
+    * [Header/Hero Overlay Card]
 * [Card Elements](#card-elements)
   * [Card Meta](#card-meta)
   * [Card Badges](#card-badges)
@@ -91,6 +93,10 @@ Overlay cards should have the below structure as a minimum, with [a sufficiently
   </div>
 </div>
 ```
+##### Optional Components
+
+
+##### Header/Hero Overlay Card
 
 ***
 
