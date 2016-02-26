@@ -1,6 +1,27 @@
-# Feature panels
-
-## Standard feature panel
+## [Standard feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#standard-feature-panel)
+```
+<div class="card card-overlay">
+  <div class="card-body">
+    <a href="#" class="card-title-wrap card-title-wrap-link pull-right">
+      <h4 class="card-title">Block heading</h4>
+      <p class="card-text">Block description text</p>
+    </a>
+    <div class="card-media-wrap">
+      <img class="card-img-bottom" src="/media/images/students.jpg">
+    </div>
+    <a href="#" class="card-img-overlay-bottom">
+      <h5 class="card-subtitle chevron-link">Overlay subtitle</h5>
+      <p class="card-text">Overlay description.</p>
+    </a>
+  </div>
+  <div class="card-footer">
+    <a href="#" class="chevron-link">Related link</a>
+    <a href="#" class="chevron-link">Related link</a>
+    <a href="#" class="chevron-link">Related link</a>
+    <a href="#" class="chevron-link">Related link</a>
+  </div>
+</div>
+```
 ## Modal video feature panel
 ## Looping video feature panel
 ## Search feature panel
