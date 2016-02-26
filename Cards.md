@@ -6,7 +6,7 @@
   * [Flipping Cards](#flipping-cards)
   * [Split Header Cards](#split-header-cards)
   * [Overlay Cards](#overlay-cards)
-    * [Header/Hero Overlay Cards](#headerhero-overlay-card)
+    * [Header/Hero Overlay Cards](#headerhero-overlay-cards)
 * [Card Elements](#card-elements)
   * [Card Meta](#card-meta)
   * [Card Badges](#card-badges)
