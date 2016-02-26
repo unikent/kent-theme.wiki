@@ -14,6 +14,7 @@
   * [Card Bordered Item](#card-bordered-item) 
   * [Card Image Overlays](#card-image-overlays)
   * [Card Media Wrap, Card Embed Wrap](#card-media-wrap-card-embed-wrap)
+  * [Card Title Wrap](#card-title-wrap)
 
 Cards are an extension of the Bootstrap4 concept of cards. [Docs here](http://v4-alpha.getbootstrap.com/components/card/). The majority of Bootstraps's features of Cards are available though not all combinations are necessarily supported or tested.
 There are a number of notable additions which are key to creating theme components, these are documented below.
@@ -82,7 +83,7 @@ To create a card with content that appears to extend above its background, a "sp
 
 #### Overlay Cards
 Overlay cards are the basis of the majority of [Feature Panels](https://github.com/unikent/kent-theme/wiki/Feature-panels). They are designed for use as **full-width** cards and so should not be placed within a Card Panel or otherwise "contained".
-Overlay cards should have the below structure as a minimum, with [a sufficiently large image](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#panel-image).
+Overlay cards should have the below structure as a minimum, with [a sufficiently large image](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#panel-image), and will usually also have a [Card Title Wrap](#card-title-wrap) element.
 ```
 <div class="card card-overlay">
   <div class="card-body">
@@ -94,7 +95,7 @@ Overlay cards should have the below structure as a minimum, with [a sufficiently
 ```
 
 ##### Header/Hero Overlay Cards
-Header Overlay Cards or Hero Cards are a variant of an Overlay Card for use immediately following the departmental/section navigation. Denoted by the addition of a `header-card-overlay` class. [Card Title Wrap]() elements are styled differently, and the whole card if offset upward underneath the departmental/section navigation.
+Header Overlay Cards or Hero Cards are a variant of an Overlay Card for use immediately following the departmental/section navigation. Denoted by the addition of a `header-card-overlay` class. [Card Title Wrap](#card-title-wrap) elements are styled differently, and the whole card if offset upward underneath the departmental/section navigation.
 
 
 ***
@@ -169,8 +170,17 @@ Embeds and Iframes within a card should be wrapped with a `card-embed-wrap` clas
 #### Card Title Wrap
 This element is unique to [Overlay Cards](#overlay-cards) or their [Header/Hero Variants](#header-overlay-cards).
 Use the following markup to add title blocks to these elements.
+To move the title to the right add the `pull-right` class to the `card-title-wrap` element.
 ```
 <div class="card-title-wrap">
+  <h2 class="card-title">Local thinking, global impact</h2>
+  <p class="card-text">Through our European centres and partnerships with universities around the world, we are engaged in collaborative research - empowering the community, changing the world.</p>
+</div>
+```
+
+The `card-title-wrap` element can be a link in which case you should add the `card-title-wrap-link` class. This will add a chevron and hover transition to the element.
+```
+<a href="#" class="card-title-wrap card-title-wrap-link">
   <h2 class="card-title">Local thinking, global impact</h2>
   <p class="card-text">Through our European centres and partnerships with universities around the world, we are engaged in collaborative research - empowering the community, changing the world.</p>
 </div>
