@@ -7,6 +7,7 @@
   * [Split Header Cards](#split-header-cards)
   * [Overlay Cards](#overlay-cards)
     * [Header/Hero Overlay Cards](#headerhero-overlay-cards)
+    * [Editorial Cards](#editorial-cards)
 * [Card Elements](#card-elements)
   * [Card Meta](#card-meta)
   * [Card Badges](#card-badges)
@@ -97,6 +98,9 @@ Overlay cards should have the below structure as a minimum, with [a sufficiently
 ##### Header/Hero Overlay Cards
 Header Overlay Cards or Hero Cards are a variant of an Overlay Card for use immediately following the departmental/section navigation. Denoted by the addition of a `header-card-overlay` class. [Card Title Wrap](#card-title-wrap) elements are styled differently, and the whole card if offset upward underneath the departmental/section navigation.
 
+##### Editorial Cards
+Editorial Cards are a variant of an Overlay Card used where a little more test is required.
+Denoted by the addition of a `editorial` class. [Card Title Wrap](#card-title-wrap) elements are styled differently, and will fill a whole half of the card. The background colour of the Card Title Wrap can be changed using an appropriate additional `editorial-{color}` class all `$brand-colors` are supported.
 
 ***
 
