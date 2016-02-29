@@ -68,10 +68,10 @@ The attribution helper is a simple bit of logic used to show/hide attribution in
 Attribution classes should be placed within the `media-wrap` element of an image or video and must contain both the camera icon and a span containing any attribution information that needs to be toggled.
 
 ```html
- <div class="attribution">
-      <i class="kf-camera"></i>
-      <span>Political Studies Association: Picture by <a href="#">Someone</a>. <a href="#">Attribution License</a></span>
-    </div>
+<div class="attribution">
+     <i class="kf-camera"></i>
+     <span>Political Studies Association: Picture by <a href="#">Someone</a>. <a href="#">Attribution License</a></span>
+</div>
 ```
 
 Please see: https://github.com/unikent/kent-theme/wiki/Images-and-video#copyright-credit-and-license 
@@ -85,7 +85,7 @@ Please see: https://github.com/unikent/kent-theme/wiki/Images-and-video#copyrigh
 Disable pointer events (scrolling/zooming) on iframes within a container using the `.click-to-interact` class. Clicking the element will re-enable these features, while loss of focus will disable them again.
 
 ```html
-    <div class="click-to-interact"> <iframe src="google maps"></iframe> </div>
+<div class="click-to-interact"> <iframe src="google maps"></iframe> </div>
 ```
 
 ## Menu's
