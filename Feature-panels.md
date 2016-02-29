@@ -32,6 +32,28 @@ The footer links must be `chevron-link`'s inside a `card-footer` element. These 
 ## Looping video feature panel
 
 ## Search feature panel
+A feature panel can easily include a search form by using a [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) with a form inside.
+```
+<div class="card card-overlay">
+  <div class="card-media-wrap">
+    <img class="card-img-bottom" src="/media/images/scientist-16x9.jpg">
+  </div>
+  <div class="card-img-overlay-bottom">
+    <form>
+      <div class="form-group">
+        <label for="search" class="sr-only">Search</label>
+        <div class="input-group input-group-lg">
+          <input type="search" class="form-control" id="search" name=""search" placeholder="Search undergraduate courses">
+          <span class="input-group-btn">
+            <button type="submit" class="btn btn-accent btn-icon"><span class="kf-fw kf-search"></span></button>
+          </span>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+```
+![search-panel](https://cloud.githubusercontent.com/assets/9929369/13392632/d68a933a-ded3-11e5-807d-e7ccca0edab9.png)
 
 ## Map feature panel
 
