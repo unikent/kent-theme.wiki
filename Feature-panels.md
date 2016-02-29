@@ -131,5 +131,6 @@ An Editorial Feature panel is implemented as a [Editorial Card](https://github.c
 ```
 
 ## Profile feature panel
+See [Profile Feature])(https://github.com/unikent/kent-theme/wiki/Profile-feature)
 
 ## Impact statement
