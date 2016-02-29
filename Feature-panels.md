@@ -77,6 +77,21 @@ Social media features are implemented by simply using [social quote](https://git
 ## Individual profile feature
 
 ## Editorial feature panel
+An Editorial Feature panel is implemented as a [Editorial Card](https://github.com/unikent/kent-theme/wiki/Cards#editorial-cards)
+```
+<div class="card card-overlay editorial editorial-primary">
+  <div class="card-body">
+    <div class="card-title-wrap">
+      <h2 class="card-title">Roman culture in Canterbury</h4>
+      <p class="card-text">When plans were announced to close Canterbury Roman Museum, Ray Laurence drew on research at Kent to offer an alternavtive. He domonstrated the potential for reserach related to the museum's collection, as well as nover ways to engage with its visitors.</p>
+      <p class="card-text">Laurence's academic work includes the study or Roman children in public spaces.</p>
+    </div>
+    <div class="card-media-wrap">
+      <img class="card-img-bottom" src="/media/images/roman-16x9.jpg">
+    </div>
+  </div>
+</div>
+```
 
 ## Profile feature panel
 
