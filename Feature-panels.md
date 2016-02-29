@@ -1,4 +1,9 @@
 ## [Standard feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#standard-feature-panel)
+
+A standard feature panel is created with a [Overlay Card](https://github.com/unikent/kent-theme/wiki/Cards#overlay-cards) containing a [Card Title Wrap](https://github.com/unikent/kent-theme/wiki/Cards#card-title-wrap).
+A [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) is used for a subtitle and as a secondary link. Note the use of `card-subtitle` on an `<h3>` to remain semantically separate from the `card-title` on the `<h2>`.
+The footer links must be `chevron-link`'s inside a `card-footer` element. These will be distributed evenly as a single row on desktop and collapse into a list with a more button like styling on smaller breakpoints.
+
 ```
 <div class="card card-overlay">
   <div class="card-body">
@@ -22,10 +27,7 @@
   </div>
 </div>
 ```
-
-This feature is created with a [Overlay Card](https://github.com/unikent/kent-theme/wiki/Cards#overlay-cards) containing a [Card Title Wrap](https://github.com/unikent/kent-theme/wiki/Cards#card-title-wrap).
-A [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) is used for a subtitle and as a secondary link. Note the use of `card-subtitle` on an `<h3>` to remain semantically separate from the `card-title` on the `<h2>`.
-The footer links must be `chevron-link`'s inside a `card-footer` element. These will be distributed evenly as a single row on desktop and collapse into a list with a more button like styling on smaller breakpoints.
+![](https://cloud.githubusercontent.com/assets/9929369/13391170/bc774c94-deca-11e5-98d6-6dfe80fb086e.png)
 
 ## Video feature panel
 
