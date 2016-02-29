@@ -133,4 +133,10 @@ An Editorial Feature panel is implemented as a [Editorial Card](https://github.c
 ## Profile feature panel
 See [Profile Feature](https://github.com/unikent/kent-theme/wiki/Profile-feature)
 
-## Impact statement
+## [Impact statement](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#impact-statement)
+
+An impact statement is simply a `<p>` tag with the `impact-statement` class. This should be used within a [container](https://github.com/unikent/kent-theme/wiki/Grid-and-Global-Page-Elements#container-variants).
+```
+<p class="impact-statement">Our programmes are informed by a commitment to research excellence. We are ranked 17th in the UK for Research Intensity.</p>
+```
+![impact-statement](https://cloud.githubusercontent.com/assets/9929369/13393143/6fff1272-ded7-11e5-9be3-ff7c6084e4a1.png)
