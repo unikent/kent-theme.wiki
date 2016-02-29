@@ -63,11 +63,21 @@ The social share system currently only supports the following networks;
 
 ## Attribution helper
 
+The attribution helper is a simple bit of logic used to show/hide attribution information on the camera icons on images. The logic is automatically added on any element with the `attribution` class.
+
+Please see: https://github.com/unikent/kent-theme/wiki/Images-and-video#copyright-credit-and-license 
+
 ## Slider
 
 ## Parallax
 
 ## Click to Interact
+
+Disable pointer events (scrolling/zooming) on iframes within a container using the `.click-to-interact` class. Clicking the element will re-enable these features, while loss of focus will disable them again.
+
+```html
+    <div class="click-to-interact"> <iframe src="google maps"></iframe> </div>
+```
 
 ## Menu's
 
