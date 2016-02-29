@@ -101,6 +101,17 @@ Disable pointer events (scrolling/zooming) on iframes within a container using t
 ```html
 <div class="click-to-interact"> <iframe src="google maps"></iframe> </div>
 ```
+## Responsive Collapse
+
+Mirrors the behaviour of [Bootstrap Collapse](http://v4-alpha.getbootstrap.com/components/collapse/) in a breakpoint aware way.
+
+Uses the `data-toggle="collapse_responsive"` attribute to enable behavior, plus one of the following classes which tell it at which breakpoints to take effect
+
+* collapse-xl-down
+* collapse-lg-down
+* collapse-md-down
+* collapse-sm-down
+* collapse-xs-down
 
 ## Menu's
 
