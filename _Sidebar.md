@@ -18,5 +18,5 @@
   * [Content page](https://github.com/unikent/kent-theme/wiki/Content-page)
   * [Article page](https://github.com/unikent/kent-theme/wiki/Article-page)
   * [Course page](https://github.com/unikent/kent-theme/wiki/Course-page)
-* [Glossary of Terms](https://github.com/unikent/kent-theme/wiki/Glossary)
 * [Javascript Components](https://github.com/unikent/kent-theme/wiki/Javascript)
+* [Glossary of Terms](https://github.com/unikent/kent-theme/wiki/Glossary)
