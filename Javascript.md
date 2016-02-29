@@ -102,6 +102,10 @@ Please see: https://github.com/unikent/kent-theme/wiki/Images-and-video#copyrigh
 
 ## Parallax
 
+Parallax on the kent theme is handled via the [Stellar.js](http://markdalgleish.com/projects/stellar.js/docs/) library.
+
+We use an additional [parallax](https://github.com/unikent/kent-theme/blob/develop/js/components/paralax.js) helper class in order to enhance the parallax's responsive behavior - including deactivating it completely at certain breakpoints.
+
 ## Click to Interact
 
 Disable pointer events (scrolling/zooming) on iframes within a container using the `.click-to-interact` class. Clicking the element will re-enable these features, while loss of focus will disable them again.
