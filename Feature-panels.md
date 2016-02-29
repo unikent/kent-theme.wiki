@@ -231,6 +231,31 @@ A Hero or Header feature panel is implemented as a [Header/Hero overlay Card](ht
 ```
 
 ## Half-width image feature
+A Half width image feature is implemented using a [Card Panel](https://github.com/unikent/kent-theme/wiki/Card-Panels#basic-panel) containing a [Single Card](https://github.com/unikent/kent-theme/wiki/Card-Panels#single-card) and [Full Card](https://github.com/unikent/kent-theme/wiki/Card-Panels#full-card) container with appropriate class modifiers.
+```
+<div class="card-panel card-panel-contained card-panel-secondary">
+  <div class="card-panel-body">
+    <div class="card-panel-single">
+      <div class="card">
+        <h2 class="card-title">Half-width Image Feature</h2>
+        <p class="card-text">Use when more text is needed.</p>
+        <p>Text should still be short - combined with the links, text shouldn’t flow beneath the accompanying image.</p>
+        <ul>
+          <li><a href="#">Card link</a></li>
+          <li><a href="#">Another link</a></li>
+          <li><a href="#">More linkage</a></li>
+          <li><a href="#">Another link</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="card-panel-full fixed">
+      <div class="expanded" style="background-image:url('/media/images/sea-turtle.jpg');">
+      </div>
+    </div>
+  </div>
+</div>
+```
+![half-width-image-feature](https://cloud.githubusercontent.com/assets/9929369/13397954/10632f2a-def4-11e5-8fca-7c0e9ef73bc1.png)
 
 ## [Social media feature](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#social-media-feature)
 Social media features are implemented by simply using [social quote](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-quote) as a full width element i.e. outside of a container.
