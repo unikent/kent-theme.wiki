@@ -61,6 +61,20 @@ The social share system currently only supports the following networks;
 
 ## Quickspot
 
+Please see the [Quickspot documentation](https://github.com/thybag/quick-spot) for information on the options provided by the library.
+
+Common quickspot configuration options are grouped together in the [Kent-theme quickspot helper class](https://github.com/unikent/kent-theme/blob/develop/js/components/quickspot.js). This allows Quickspot instances to be set up just by adding the `data-quickspot-config` attribute to an input. The configurtion to use is then specified by a `data-quickspot-config` option.
+
+The currently supported configs are;
+
+* modules
+* defaults
+* scholarships 
+* ug_courses 
+* pg_courses 
+
+The `data-quickspot-target` attribute can be used to specify the id of a container class for the quickspot results element.
+
 ## Attribution helper
 
 The attribution helper is a simple bit of logic used to show/hide attribution information on the camera icons on images. The logic is automatically added on any element with the `attribution` class.
