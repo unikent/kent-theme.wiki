@@ -129,7 +129,8 @@ Note that the [Card image overlay](https://github.com/unikent/kent-theme/wiki/Ca
 </div>
 ```
 ![split-media-feature](https://cloud.githubusercontent.com/assets/9929369/13395908/8feb8a40-dee9-11e5-86e9-d278c462ccdb.png)
-## Parallax feature panel
+## [Parallax feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#parallax-feature-panel)
+A [Standard feature panel](#standard-feature-panel) can easily add a parallax effect to its image by replacing the `card-media-wrap` class with `media-wrap-paralax` and appropriate attributes on this element and the contained image. See [Parallax](https://github.com/unikent/kent-theme/wiki/Javascript#parallax)
 
 ## [Slider feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#slider-feature-panel)
 A slider feature is a modification of a [Standard feature panel](#standard-feature-panel). The single `card-media-wrap` is replaced with a series of `kent-slide`'s contained in a `kent-slider`. Note each slide can have a separate [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) to enable a heading on each slide.
