@@ -23,7 +23,7 @@ Messages are output via the `window.KENT.log` method which will honour the `wind
 ## Responsive Utilities
 The kent-theme uses the [responsive Bootstrap Toolkit](https://github.com/maciej-gurban/responsive-bootstrap-toolkit) to help make it easier for JavaScript to work with the theme's breakpoints.
 
-The theme currently supports the xs, sm, md, lg, xl, xxl and xxxl breakpoints.
+The theme currently supports the `xs`, `sm`, `md`, `lg`, `xl`, `xxl` and `xxxl` breakpoints.
 
 In addition to the default methods added by the tool-kit, the following events have also been added:
 
@@ -43,7 +43,7 @@ window.KENT.kat.page(page_url);
 ```
 
 #### Event
-Tracks an event. Category will be prefixed with w3beta, although this may be changed to the current site section once this moves to the CMS.
+Tracks an event. Category will be prefixed with `w3beta`, although this will need to be changed to the current site section once this moves to the CMS.
 
 Event Category, action, label and value are as described in the [Google documentation](https://developers.google.com/analytics/devguides/collection/analyticsjs/events).
 
@@ -54,7 +54,7 @@ window.KENT.kat.event(category, action, label, value);
 #### Social
 Registers a social action. Parameters match those in the [Google documentation](https://developers.google.com/analytics/devguides/collection/analyticsjs/social-interactions).
 
-If target is not provided, KAT will use the current page href.
+If target is not provided, `KAT` will use the current page `href`.
 
 ```javascript
 window.KENT.kat.social(network, action, target);
@@ -79,7 +79,7 @@ The social share system currently only supports the following networks:
 ## Quickspot
 Please see the [Quickspot documentation](https://github.com/thybag/quick-spot) for information on the options provided by the library.
 
-Common quickspot configuration options are grouped together in the [Kent-theme quickspot helper class](https://github.com/unikent/kent-theme/blob/develop/js/components/quickspot.js). This allows Quickspot instances to be set up just by adding the `data-quickspot-config` attribute to an input. The configuration to be used is specified by a `data-quickspot-config` option.
+Common Quickspot configuration options are grouped together in the [Kent-theme quickspot helper class](https://github.com/unikent/kent-theme/blob/develop/js/components/quickspot.js). This allows Quickspot instances to be set up just by adding the `data-quickspot-config` attribute to an input. The configuration to be used is specified by a `data-quickspot-config` option.
 
 The currently supported configs are:
 
@@ -89,7 +89,7 @@ The currently supported configs are:
 * ug_courses 
 * pg_courses 
 
-The `data-quickspot-target` attribute can be used to specify the id of a container class for the quickspot results element.
+The `data-quickspot-target` attribute can be used to specify the id of a container class for the Quickspot results element.
 
 ## Attribution helper
 The attribution helper is a simple bit of logic used to show/hide attribution information on the camera icons on images. The logic is automatically added on any element with the `attribution` class.
@@ -106,7 +106,7 @@ Attribution classes should be placed within the `media-wrap` element of an image
 Please see: https://github.com/unikent/kent-theme/wiki/Images-and-video#copyright-credit-and-license 
 
 ## Slider
-Sliders in the kent-theme utilise the [Slick Carousel library](https://github.com/kenwheeler/slick/). Sliders are automatically created on any elements with the class `kent-slider` and can load additional configuration via the data attribute `data-slider-config`.
+Sliders in the kent theme utilise the [Slick Carousel library](https://github.com/kenwheeler/slick/). Sliders are automatically created on any elements with the class `kent-slider` and can load additional configuration via the data attribute `data-slider-config`.
 
 The current pre-set configs are:
 
@@ -144,14 +144,14 @@ Mirrors the behaviour of [Bootstrap Collapse](http://v4-alpha.getbootstrap.com/c
 
 Uses the `data-toggle="collapse_responsive"` attribute to enable behaviour, plus one of the following classes which tell it at which breakpoints to take effect
 
-* collapse-xl-down
-* collapse-lg-down
-* collapse-md-down
-* collapse-sm-down
-* collapse-xs-down
+* `collapse-xl-down`
+* `collapse-lg-down`
+* `collapse-md-down`
+* `collapse-sm-down`
+* `collapse-xs-down`
 
 ## Menus
-The kent-theme menu chrome contains 4 primary navigation elements:
+The kent theme menu chrome contains 4 primary navigation elements:
 
 #### 1. The Audience bar
 This is maintained in an external library. It is planned to provide user & context aware navigation for students and staff.
@@ -163,20 +163,21 @@ Each menu will fire a `globalmenu:open` event when opened, and a `globalmenu:clo
 
 Additionally the following options are available via the `window.KENT.global_nav` object.
 
-* openMainMenu
-* closeMainMenu
-* toggleMainMenu
-* openSearchMenu
-* closeSearchMenu
-* toggleSearchMenu
+* `openMainMenu`
+* `closeMainMenu`
+* `toggleMainMenu`
+* `openSearchMenu`
+* `closeSearchMenu`
+* `toggleSearchMenu`
 
 #### 3. Primary Navigation 
 This menu provides the 3 top level links & the drop-downs found on every page of the site. On mobile, this menu is contained within the global navigation's hamburger menu, while on desktop it is always displayed.
 
 #### 4. Sectional Navigation
-This provides local navigation for the current section of the site. On desktop, menu items are displayed horizontally - if these options overflow to a new line, they are automatically hidden behind a toggle-able "more" menu item.
+This provides local navigation for the current section of the site. 
 
-On mobile, these are contained within a dropdown.
+- On desktop, menu items are displayed horizontally - if these options overflow to a new line, they are automatically hidden behind a toggle-able "more" menu item.
+- On mobile, these are contained within a dropdown.
 
 ## Video launcher
 The video launcher can be used to launch a video in a modal popup by simple providing a link to the video source. Here is an example of the markup needed to generate video launcher:
