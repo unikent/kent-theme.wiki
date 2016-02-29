@@ -1,5 +1,18 @@
 # Javascript Components
 
+* [Debugging](https://github.com/unikent/kent-theme/wiki/Javascript#debugging)
+* [Responsive utilities](https://github.com/unikent/kent-theme/wiki/Javascript#responsive-utilities)
+* [KAT - Kent Analytics tracker](https://github.com/unikent/kent-theme/wiki/Javascript#kat---kent-analytics-tracker)
+* [Social sharing icons](https://github.com/unikent/kent-theme/wiki/Javascript#social-sharing-icons)
+* [Quickspot](https://github.com/unikent/kent-theme/wiki/Javascript#quickspot)
+* [Attribution helper](https://github.com/unikent/kent-theme/wiki/Javascript#attribution-helper)
+* [Sliders](https://github.com/unikent/kent-theme/wiki/Javascript#slider)
+* [Parallax](https://github.com/unikent/kent-theme/wiki/Javascript#parallax)
+* [Click-to-interact](https://github.com/unikent/kent-theme/wiki/Javascript#click-to-interact)
+* [Responsive Collapse](https://github.com/unikent/kent-theme/wiki/Javascript#responsive-collapse)
+* [Menu's](https://github.com/unikent/kent-theme/wiki/Javascript#menus)
+* [Video Launchers](https://github.com/unikent/kent-theme/wiki/Javascript#video-launcher)
+
 ## Debugging
 
 Setting `DEBUG` to true within the kent-theme `.env` or manually setting `window.KENT.settings.debug` to true in JavaScript or via a browser console, will enable debugging behavior in the majority of the kent-theme JavaScript component's. 
