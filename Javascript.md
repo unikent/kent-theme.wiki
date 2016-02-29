@@ -119,7 +119,7 @@ Please see https://github.com/unikent/kent-theme/wiki/Feature-panels#slider-feat
 ## Parallax
 Parallax on the kent theme is handled via the [Stellar.js](http://markdalgleish.com/projects/stellar.js/docs/) library.
 
-We use an additional [parallax](https://github.com/unikent/kent-theme/blob/develop/js/components/paralax.js) helper class in order to enhance the parallax's responsive behaviour - including deactivating it completely at certain breakpoints.
+We use an additional [parallax helper class](https://github.com/unikent/kent-theme/blob/develop/js/components/paralax.js) in order to enhance the parallax's responsive behaviour - including deactivating it completely at certain breakpoints.
 
 In order to create a parallax image, the following mark-up should be used:
 
@@ -151,12 +151,12 @@ Uses the `data-toggle="collapse_responsive"` attribute to enable behaviour, plus
 * collapse-xs-down
 
 ## Menus
-The kent-theme chrome contains 4 primary navigation elements.
+The kent-theme menu chrome contains 4 primary navigation elements:
 
-#### The Audience bar
-This is maintained in an external library. It is planned to provider user & context aware navigation for students and staff.
+#### 1. The Audience bar
+This is maintained in an external library. It is planned to provide user & context aware navigation for students and staff.
 
-#### The Global nav
+#### 2. The Global nav
 This primarily only features on mobile, controlling both the primary search and menu tabs. On desktop it is still used in order to switch the main menu in to search mode.
 
 Each menu will fire a `globalmenu:open` event when opened, and a `globalmenu:close` when closed. Each of this is passed with the toggled menu as its parameter.
@@ -170,10 +170,10 @@ Additionally the following options are available via the `window.KENT.global_nav
 * closeSearchMenu
 * toggleSearchMenu
 
-#### Primary Navigation 
+#### 3. Primary Navigation 
 This menu provides the 3 top level links & the drop-downs found on every page of the site. On mobile, this menu is contained within the global navigation's hamburger menu, while on desktop it is always displayed.
 
-##### Sectional Navigation
+#### 4. Sectional Navigation
 This provides local navigation for the current section of the site. On desktop, menu items are displayed horizontally - if these options overflow to a new line, they are automatically hidden behind a toggle-able "more" menu item.
 
 On mobile, these are contained within a dropdown.
