@@ -53,7 +53,7 @@ A [Standard feature panel](#standard-feature-panel) can easily include a search 
 ```
 ![search-panel](https://cloud.githubusercontent.com/assets/9929369/13392632/d68a933a-ded3-11e5-807d-e7ccca0edab9.png)
 
-## Map feature panel
+## [Map feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#map-feature-panel)
 A [Standard feature panel](#standard-feature-panel) can easily replace its image with an interactive map by simply using an `iframe` within the [appropriate wrapping elements](https://github.com/unikent/kent-theme/wiki/Cards#card-media-wrap-card-embed-wrap). Note the use of [click-to-interact](https://github.com/unikent/kent-theme/wiki/Javascript#click-to-interact) to preserve page scrolling, and appropriate [embed classes](http://v4-alpha.getbootstrap.com/components/utilities/#responsive-embeds) to ensure the iframe is responsive.
 ```
 <div class="card card-overlay">
