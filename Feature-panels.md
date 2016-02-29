@@ -6,7 +6,7 @@
  * [Parallax feature panel](#parallax-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#parallax-feature-panel)
  * [Slider feature panel](#slider-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#slider-feature-panel)
  * [Hero feature panel](#hero-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#hero-feature-panel)
-
+ * [Half width image feature](#half-width-image-feature) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#half-width-image-feature)
 
 ## [Standard feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#standard-feature-panel)
 
