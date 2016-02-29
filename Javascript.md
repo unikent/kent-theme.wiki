@@ -100,6 +100,16 @@ Please see: https://github.com/unikent/kent-theme/wiki/Images-and-video#copyrigh
 
 ## Slider
 
+Sliders in the kent-theme utilise the [Slick Carousel library](https://github.com/kenwheeler/slick/). Sliders are automatically created on any elements with the class `kent-slider` and can load additional configuration via the data attribute `data-slider-config`.
+
+The current pre-set configs are;
+
+* Default
+* profile_feature
+
+
+Please see https://github.com/unikent/kent-theme/wiki/Feature-panels#slider-feature-panel for examples of its use.
+
 ## Parallax
 
 Parallax on the kent theme is handled via the [Stellar.js](http://markdalgleish.com/projects/stellar.js/docs/) library.
