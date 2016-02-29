@@ -88,7 +88,7 @@ A [Standard feature panel](#standard-feature-panel) can easily replace its image
 ```
 ![map-feature](https://cloud.githubusercontent.com/assets/9929369/13392809/3b5aa63c-ded5-11e5-8307-d9006d2f6505.png)
 
-## Split media feature panel
+## [Split media feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#split-media-feature-panel)
 A feature panel including two side-by-side media items can easily be created using an [Overlay Card](https://github.com/unikent/kent-theme/wiki/Cards#overlay-cards) combined with a [Split Card](https://github.com/unikent/kent-theme/wiki/Cards#split-cards).
 Note that the [Card image overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) in this example is outside of the `card-split` element meaning it overlays both elements.
 ```
