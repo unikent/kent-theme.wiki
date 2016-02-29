@@ -43,6 +43,19 @@ The footer links must be `chevron-link`'s inside a `card-footer` element. These 
 
 ## [Hero feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#hero-feature-panel)
 A Hero or Header feature panel is implemented as a [Header/Hero overlay Card](https://github.com/unikent/kent-theme/wiki/Cards#headerhero-overlay-cards).
+```
+<div class="card card-overlay header-card-overlay">
+  <div class="card-body">
+    <div class="card-media-wrap">
+      <img class="card-img-bottom" src="/media/images/frog-16x9.jpg" alt="">
+    </div>
+    <a href="/news/science/8723/you-scratch-my-back-and-i-might-scratch-yours-chimpanzees" class="card-title-wrap card-title-wrap-link card-transparent">
+      <h2>Surveys of amphibians and reptiles</h2>
+      <p class="card-text">Innovative new survey protocol demonstrates the impact of the University's research.</p>
+    </a>
+  </div>
+</div>
+```
 
 ## Half-width image feature
 
