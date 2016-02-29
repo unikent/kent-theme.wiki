@@ -76,7 +76,7 @@ Social media features are implemented by simply using [social quote](https://git
 
 ## Individual profile feature
 
-## Editorial feature panel
+## [Editorial feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#editorial-feature-panel)
 An Editorial Feature panel is implemented as a [Editorial Card](https://github.com/unikent/kent-theme/wiki/Cards#editorial-cards)
 ```
 <div class="card card-overlay editorial editorial-primary">
