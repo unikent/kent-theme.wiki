@@ -135,7 +135,9 @@ The `data-stellar-ratio` attribute can be a tweaked in order to provide a better
 Disable pointer events (scrolling/zooming) on iframes within a container using the `.click-to-interact` class. Clicking the element will re-enable these features, while loss of focus will disable them again.
 
 ```html
-<div class="click-to-interact"> <iframe src="google maps"></iframe> </div>
+<div class="click-to-interact"> 
+    <iframe src="google maps"></iframe> 
+</div>
 ```
 ## Responsive Collapse
 Mirrors the behaviour of [Bootstrap Collapse](http://v4-alpha.getbootstrap.com/components/collapse/) in a breakpoint aware way.
