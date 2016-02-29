@@ -1,5 +1,13 @@
 # Javascript Components
 
+## Debugging
+
+Setting `DEBUG` to true within the kent-theme `.env` or manually setting `window.KENT.settings.debug` to true in JavaScript, will enable debugging behavior in the majority of the kent-theme JavaScript component's. 
+
+Enabling this feature will cause components to output initialization data, as well logging key actions (Such as breakpoint changes).
+
+Events are logged via the `window.KENT.log` method.
+
 ## Responsive Utilities
 
 The kent theme uses the [responsive Bootstrap Toolkit](https://github.com/maciej-gurban/responsive-bootstrap-toolkit) to help make it easier for javascript to work with the themes breakpoints.
