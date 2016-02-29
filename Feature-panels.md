@@ -230,7 +230,7 @@ A Hero or Header feature panel is implemented as a [Header/Hero overlay Card](ht
 </div>
 ```
 
-## Half-width image feature
+## [Half-width image feature](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#half-width-image-feature)
 A Half width image feature is implemented using a [Card Panel](https://github.com/unikent/kent-theme/wiki/Card-Panels#basic-panel) containing a [Single Card](https://github.com/unikent/kent-theme/wiki/Card-Panels#single-card) and [Full Card](https://github.com/unikent/kent-theme/wiki/Card-Panels#full-card) container with appropriate class modifiers.
 ```
 <div class="card-panel card-panel-contained card-panel-secondary">
