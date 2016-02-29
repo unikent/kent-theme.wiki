@@ -8,6 +8,11 @@
  * [Hero feature panel](#hero-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#hero-feature-panel)
  * [Half width image feature](#half-width-image-feature) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#half-width-image-feature)
  * [Social media feature](#social-media-feature) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#social-media-feature)
+ * [Individual profile feature](#individual-profile-feature) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#individual-profile-feature)
+ * [Editorial feature panel](#editorial-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#editorial-feature-panel)
+ * [Profile feature panel](https://github.com/unikent/kent-theme/wiki/Profile-feature) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#profile-feature-panel) 
+ * [Impact statement](#impact-statement) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#impact-statement)
+
 
 ## [Standard feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#standard-feature-panel)
 
