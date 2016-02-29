@@ -174,7 +174,7 @@ Additionally the following options are available via the `window.KENT.global_nav
 This menu provides the 3 top level links & the drop-downs found on every page of the site. On mobile, this menu is contained within the global navigation's hamburger menu, while on desktop it is always displayed.
 
 ##### Sectional Navigation
-This provide local navigation for the current section of the site. On desktop menu items are displayed horizontally, if these options overflow to a new line, the are automatically hidden behind a toggle-able "more" menu item.
+This provides local navigation for the current section of the site. On desktop, menu items are displayed horizontally - if these options overflow to a new line, they are automatically hidden behind a toggle-able "more" menu item.
 
 On mobile, these are contained within a dropdown.
 
