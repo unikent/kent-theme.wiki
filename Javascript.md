@@ -64,7 +64,7 @@ The social share system currently only supports the following networks;
 * Twitter
 * Facebook
 * linkedin (added by us)
-* Google+,
+* Google+
 * Pinterest
 
 ## Quickspot
