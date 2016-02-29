@@ -65,6 +65,15 @@ The social share system currently only supports the following networks;
 
 The attribution helper is a simple bit of logic used to show/hide attribution information on the camera icons on images. The logic is automatically added on any element with the `attribution` class.
 
+Attribution classes should be placed within the `media-wrap` element of an image or video and must contain both the camera icon and a span containing any attribution information that needs to be toggled.
+
+```html
+ <div class="attribution">
+      <i class="kf-camera"></i>
+      <span>Political Studies Association: Picture by <a href="#">Someone</a>. <a href="#">Attribution License</a></span>
+    </div>
+```
+
 Please see: https://github.com/unikent/kent-theme/wiki/Images-and-video#copyright-credit-and-license 
 
 ## Slider
