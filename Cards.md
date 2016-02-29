@@ -94,6 +94,7 @@ Overlay cards should have the below structure as a minimum, with [a sufficiently
   </div>
 </div>
 ```
+![card-overlay](https://cloud.githubusercontent.com/assets/9929369/13391170/bc774c94-deca-11e5-98d6-6dfe80fb086e.png)
 
 ##### Header/Hero Overlay Cards
 Header Overlay Cards or Hero Cards are a variant of an Overlay Card for use immediately following the departmental/section navigation. Denoted by the addition of a `header-card-overlay` class. [Card Title Wrap](#card-title-wrap) elements are styled differently, and the whole card if offset upward underneath the departmental/section navigation.
