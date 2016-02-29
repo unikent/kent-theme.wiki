@@ -34,10 +34,16 @@ The footer links must be `chevron-link`'s inside a `card-footer` element. These 
 ## Split media feature panel
 ## Parallax feature panel
 ## Slider feature panel
-## Hero feature panel
+
+## [Hero feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#hero-feature-panel)
+A Hero or Header feature panel is implemented as a [Header/Hero overlay Card](https://github.com/unikent/kent-theme/wiki/Cards#headerhero-overlay-cards).
+
 ## Half-width image feature
-## Social media feature
+
+## [Social media feature](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#social-media-feature)
+Social media features are implemented by simply using [social quote](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-quote) as a full width element i.e. outside of a container.
 ## Individual profile feature
+
 ## Editorial feature panel
 ## Profile feature panel
 ## Impact statement
