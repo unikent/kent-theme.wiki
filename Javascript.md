@@ -160,6 +160,37 @@ Uses the `data-toggle="collapse_responsive"` attribute to enable behavior, plus 
 
 ## Menu's
 
+The kent-theme chrome contains 4 primary navigation elements.
+
+#### The Audience bar
+
+This is maintained in an external library. It is planned to provider user & context aware navigation for students and staff.
+
+#### The Global nav.
+
+This primarily only features on mobile, controlling both the primary search and menu tabs. On desktop it is still used in order to switch the main menu in to search mode.
+
+Each menu will fire a `globalmenu:open` event when opened, and a `globalmenu:close` when closed. Each of this is passed with the toggled menu as its parameter.
+
+Additionally the following options are available via the `window.KENT.global_nav` object.
+
+* openMainhMenu
+* closeMainMenu
+* toggleMainMenu
+* openSearchMenu
+* closeSearchMenu
+* toggleSearchMenu
+
+#### Primary Navigation 
+
+This menu provides the 3 top level links & the dropdowns found on every page of the site. On mobile, this menu contained within the global navigation's hamburger menu, while on desktop it is always displayed.
+
+##### Sectional Navigation
+
+This providers local navigation for the current section of the site. On desktop menu items are displayed horizontally, if these options overflow to a new line, the are automatically hidden behind a toggleable "more" menu item.
+
+On menu, these are contained within a dropdown.
+
 ## Video launcher
 
 The video launcher can be used to launch a video in a modal popup by simple providing a link to the video source. Here is an example of the markup needed to generate video launcher:
