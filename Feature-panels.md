@@ -29,7 +29,7 @@ The footer links must be `chevron-link`'s inside a `card-footer` element. These 
 
 ## Video feature panel
 
-## Search feature panel
+## [Search feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#search-feature-panel)
 A [Standard feature panel](#standard-feature-panel) can easily include a search form by using a [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) with a form inside.
 ```
 <div class="card card-overlay">
