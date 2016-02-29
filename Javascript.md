@@ -10,24 +10,22 @@
 * [Parallax](https://github.com/unikent/kent-theme/wiki/Javascript#parallax)
 * [Click-to-interact](https://github.com/unikent/kent-theme/wiki/Javascript#click-to-interact)
 * [Responsive Collapse](https://github.com/unikent/kent-theme/wiki/Javascript#responsive-collapse)
-* [Menu's](https://github.com/unikent/kent-theme/wiki/Javascript#menus)
+* [Menus](https://github.com/unikent/kent-theme/wiki/Javascript#menus)
 * [Video Launchers](https://github.com/unikent/kent-theme/wiki/Javascript#video-launcher)
 
 ## Debugging
+Setting `DEBUG` to true within the kent-theme's `.env` or manually setting `window.KENT.settings.debug` to true in JavaScript or via a browser console, will enable debugging behaviour in the majority of the kent-theme JavaScript components. 
 
-Setting `DEBUG` to true within the kent-theme `.env` or manually setting `window.KENT.settings.debug` to true in JavaScript or via a browser console, will enable debugging behavior in the majority of the kent-theme JavaScript component's. 
-
-Enabling this feature will cause components to output initialization data, as well logging key actions (Such as breakpoint changes) to the browsers console.
+Enabling this feature will cause components to output initialization data, as well logging key actions (such as breakpoint changes) to the browser's console.
 
 Messages are output via the `window.KENT.log` method which will honour the `window.KENT.settings.debug` state.
 
 ## Responsive Utilities
-
-The kent theme uses the [responsive Bootstrap Toolkit](https://github.com/maciej-gurban/responsive-bootstrap-toolkit) to help make it easier for javascript to work with the themes breakpoints.
+The kent-theme uses the [responsive Bootstrap Toolkit](https://github.com/maciej-gurban/responsive-bootstrap-toolkit) to help make it easier for JavaScript to work with the theme's breakpoints.
 
 The theme currently supports the xs, sm, md, lg, xl, xxl and xxxl breakpoints.
 
-In addition to the default methods added by the toolkit, the following events have also been added;
+In addition to the default methods added by the tool-kit, the following events have also been added;
 
 * `viewport:resize` - Fired whenever a resize takes place
 * `viewport:change` - Fired whenever a resize moves between a breakpoint
@@ -35,18 +33,17 @@ In addition to the default methods added by the toolkit, the following events ha
 ## KAT - Kent Analytics Tracker
 KAT is a utility method designed to make working with multiple Google analytics trackers a little easier. It can be accessed via `window.KENT.kat`.
 
-It provides the following methods;
+It provides the following methods:
 
 #### Page
-
-Causes all trackers to register a pageview at the provided url.
+Causes all trackers to register a page view at the provided URL.
 
 ```javascript
 window.KENT.kat.page(page_url);
 ```
 
 #### Event
- Tracks an event. Category will be prefixed with w3beta, although this may be changed to the current site section once this moves to the CMS.
+Tracks an event. Category will be prefixed with w3beta, although this may be changed to the current site section once this moves to the CMS.
 
 Event Category, action, label and value are as described in the [Google documentation](https://developers.google.com/analytics/devguides/collection/analyticsjs/events).
 
@@ -67,24 +64,22 @@ window.KENT.kat.social(network, action, target);
 The same as event, but without auto namespacing. This may be used for events that need to be tracked site wide.
 
 ## Social sharing icons
+To change [standard social media icons](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-media-links) in to a social share icons, just add the class `content-social-share`.
 
-To change [standard socialmedia icons](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-media-links) in to a social share icons, just add the class `content-social-share`.
-
-All icons must have the `name` attribute set to the social network the icon is for, as well as a classname of the same. 
+All icons must have the `name` attribute set to the social network the icon is for, as well as a class name of the same. 
 
 The social share system currently only supports the following networks;
 
 * Twitter
 * Facebook
-* linkedin (added by us)
+* LinkedIn (added by us)
 * Google+
 * Pinterest
 
 ## Quickspot
-
 Please see the [Quickspot documentation](https://github.com/thybag/quick-spot) for information on the options provided by the library.
 
-Common quickspot configuration options are grouped together in the [Kent-theme quickspot helper class](https://github.com/unikent/kent-theme/blob/develop/js/components/quickspot.js). This allows Quickspot instances to be set up just by adding the `data-quickspot-config` attribute to an input. The configurtion to use is then specified by a `data-quickspot-config` option.
+Common quickspot configuration options are grouped together in the [Kent-theme quickspot helper class](https://github.com/unikent/kent-theme/blob/develop/js/components/quickspot.js). This allows Quickspot instances to be set up just by adding the `data-quickspot-config` attribute to an input. The configuration to use is then specified by a `data-quickspot-config` option.
 
 The currently supported configs are;
 
@@ -97,7 +92,6 @@ The currently supported configs are;
 The `data-quickspot-target` attribute can be used to specify the id of a container class for the quickspot results element.
 
 ## Attribution helper
-
 The attribution helper is a simple bit of logic used to show/hide attribution information on the camera icons on images. The logic is automatically added on any element with the `attribution` class.
 
 Attribution classes should be placed within the `media-wrap` element of an image or video and must contain both the camera icon and a span containing any attribution information that needs to be toggled.
@@ -112,7 +106,6 @@ Attribution classes should be placed within the `media-wrap` element of an image
 Please see: https://github.com/unikent/kent-theme/wiki/Images-and-video#copyright-credit-and-license 
 
 ## Slider
-
 Sliders in the kent-theme utilise the [Slick Carousel library](https://github.com/kenwheeler/slick/). Sliders are automatically created on any elements with the class `kent-slider` and can load additional configuration via the data attribute `data-slider-config`.
 
 The current pre-set configs are;
@@ -124,12 +117,11 @@ The current pre-set configs are;
 Please see https://github.com/unikent/kent-theme/wiki/Feature-panels#slider-feature-panel for examples of its use.
 
 ## Parallax
-
 Parallax on the kent theme is handled via the [Stellar.js](http://markdalgleish.com/projects/stellar.js/docs/) library.
 
-We use an additional [parallax](https://github.com/unikent/kent-theme/blob/develop/js/components/paralax.js) helper class in order to enhance the parallax's responsive behavior - including deactivating it completely at certain breakpoints.
+We use an additional [parallax](https://github.com/unikent/kent-theme/blob/develop/js/components/paralax.js) helper class in order to enhance the parallax's responsive behaviour - including deactivating it completely at certain breakpoints.
 
-In order to create a parallax image, the following markup should be used.
+In order to create a parallax image, the following mark-up should be used:
 
 ```html
 <div class="media-wrap-parallax" data-stellar-offset-parent="true">
@@ -140,17 +132,15 @@ In order to create a parallax image, the following markup should be used.
 The `data-stellar-ratio` attribute can be a tweaked in order to provide a better effect on a given image, although the 0.7 is the standard default.
 
 ## Click to Interact
-
 Disable pointer events (scrolling/zooming) on iframes within a container using the `.click-to-interact` class. Clicking the element will re-enable these features, while loss of focus will disable them again.
 
 ```html
 <div class="click-to-interact"> <iframe src="google maps"></iframe> </div>
 ```
 ## Responsive Collapse
-
 Mirrors the behaviour of [Bootstrap Collapse](http://v4-alpha.getbootstrap.com/components/collapse/) in a breakpoint aware way.
 
-Uses the `data-toggle="collapse_responsive"` attribute to enable behavior, plus one of the following classes which tell it at which breakpoints to take effect
+Uses the `data-toggle="collapse_responsive"` attribute to enable behaviour, plus one of the following classes which tell it at which breakpoints to take effect
 
 * collapse-xl-down
 * collapse-lg-down
@@ -158,23 +148,20 @@ Uses the `data-toggle="collapse_responsive"` attribute to enable behavior, plus 
 * collapse-sm-down
 * collapse-xs-down
 
-## Menu's
-
+## Menus
 The kent-theme chrome contains 4 primary navigation elements.
 
 #### The Audience bar
-
 This is maintained in an external library. It is planned to provider user & context aware navigation for students and staff.
 
 #### The Global nav.
-
 This primarily only features on mobile, controlling both the primary search and menu tabs. On desktop it is still used in order to switch the main menu in to search mode.
 
 Each menu will fire a `globalmenu:open` event when opened, and a `globalmenu:close` when closed. Each of this is passed with the toggled menu as its parameter.
 
 Additionally the following options are available via the `window.KENT.global_nav` object.
 
-* openMainhMenu
+* openMainMenu
 * closeMainMenu
 * toggleMainMenu
 * openSearchMenu
@@ -182,17 +169,14 @@ Additionally the following options are available via the `window.KENT.global_nav
 * toggleSearchMenu
 
 #### Primary Navigation 
-
-This menu provides the 3 top level links & the dropdowns found on every page of the site. On mobile, this menu contained within the global navigation's hamburger menu, while on desktop it is always displayed.
+This menu provides the 3 top level links & the drop-downs found on every page of the site. On mobile, this menu is contained within the global navigation's hamburger menu, while on desktop it is always displayed.
 
 ##### Sectional Navigation
-
-This providers local navigation for the current section of the site. On desktop menu items are displayed horizontally, if these options overflow to a new line, the are automatically hidden behind a toggleable "more" menu item.
+This provide local navigation for the current section of the site. On desktop menu items are displayed horizontally, if these options overflow to a new line, the are automatically hidden behind a toggle-able "more" menu item.
 
 On mobile, these are contained within a dropdown.
 
 ## Video launcher
-
 The video launcher can be used to launch a video in a modal popup by simple providing a link to the video source. Here is an example of the markup needed to generate video launcher:
 
 		<div class="media-wrap video-launcher" data-src="../media/video/video-research-student.mp4" data-transcript="transcript.txt">
