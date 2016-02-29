@@ -106,6 +106,16 @@ Parallax on the kent theme is handled via the [Stellar.js](http://markdalgleish.
 
 We use an additional [parallax](https://github.com/unikent/kent-theme/blob/develop/js/components/paralax.js) helper class in order to enhance the parallax's responsive behavior - including deactivating it completely at certain breakpoints.
 
+In order to create a parallax image, the following markup should be used.
+
+```html
+<div class="media-wrap-parallax" data-stellar-offset-parent="true">
+	<img  data-stellar-ratio="0.7" class="card-img-bottom" src="path_to_image.jpg">
+</div>
+```
+
+The `data-stellar-ratio` attribute can be a tweaked in order to provide a better effect on a given image, although the 0.7 is the standard default.
+
 ## Click to Interact
 
 Disable pointer events (scrolling/zooming) on iframes within a container using the `.click-to-interact` class. Clicking the element will re-enable these features, while loss of focus will disable them again.
