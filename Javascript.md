@@ -25,7 +25,7 @@ The kent-theme uses the [responsive Bootstrap Toolkit](https://github.com/maciej
 
 The theme currently supports the xs, sm, md, lg, xl, xxl and xxxl breakpoints.
 
-In addition to the default methods added by the tool-kit, the following events have also been added;
+In addition to the default methods added by the tool-kit, the following events have also been added:
 
 * `viewport:resize` - Fired whenever a resize takes place
 * `viewport:change` - Fired whenever a resize moves between a breakpoint
@@ -68,7 +68,7 @@ To change [standard social media icons](https://github.com/unikent/kent-theme/wi
 
 All icons must have the `name` attribute set to the social network the icon is for, as well as a class name of the same. 
 
-The social share system currently only supports the following networks;
+The social share system currently only supports the following networks:
 
 * Twitter
 * Facebook
@@ -108,7 +108,7 @@ Please see: https://github.com/unikent/kent-theme/wiki/Images-and-video#copyrigh
 ## Slider
 Sliders in the kent-theme utilise the [Slick Carousel library](https://github.com/kenwheeler/slick/). Sliders are automatically created on any elements with the class `kent-slider` and can load additional configuration via the data attribute `data-slider-config`.
 
-The current pre-set configs are;
+The current pre-set configs are:
 
 * Default
 * profile_feature
