@@ -30,7 +30,7 @@ The footer links must be `chevron-link`'s inside a `card-footer` element. These 
 ## Video feature panel
 
 ## Search feature panel
-A feature panel can easily include a search form by using a [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) with a form inside.
+A [Standard feature panel](#standard-feature-panel) can easily include a search form by using a [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) with a form inside.
 ```
 <div class="card card-overlay">
   <div class="card-media-wrap">
@@ -54,6 +54,21 @@ A feature panel can easily include a search form by using a [Card Image Overlay]
 ![search-panel](https://cloud.githubusercontent.com/assets/9929369/13392632/d68a933a-ded3-11e5-807d-e7ccca0edab9.png)
 
 ## Map feature panel
+A [Standard feature panel](#standard-feature-panel) can easily replace its image with an interactive map by simply using an `iframe` within the [appropriate wrapping elements](https://github.com/unikent/kent-theme/wiki/Cards#card-media-wrap-card-embed-wrap). Note the use of [click-to-interact](https://github.com/unikent/kent-theme/wiki/Javascript#click-to-interact) to preserve page scrolling, and appropriate [embed classes](http://v4-alpha.getbootstrap.com/components/utilities/#responsive-embeds) to ensure the iframe is responsive.
+```
+<div class="card card-overlay">
+  <div class="card-title-wrap card-title-wrap-link pull-left">
+    <h2 class="card-title">Local thinking, global impact</h2>
+    <p class="card-text">Through our European centres and partnerships with universities around the world, we are engaged in collaborative research - empowering the community, changing the world.</p>
+  </div>
+  <div class="card-media-wrap">
+    <div class="card-embed-wrap embed-responsive embed-responsive-16by9 click-to-interact">
+      <iframe class="embed-responsive-item" src="https://www.google.com/maps/d/embed?mid=ziomgBMrnTMA.ktkmY8mmBPqE" allowfullscreen=""></iframe>
+    </div>
+  </div>
+</div>
+```
+![map-feature](https://cloud.githubusercontent.com/assets/9929369/13392809/3b5aa63c-ded5-11e5-8307-d9006d2f6505.png)
 
 ## Split media feature panel
 
