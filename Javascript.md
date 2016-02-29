@@ -156,7 +156,7 @@ The kent-theme chrome contains 4 primary navigation elements.
 #### The Audience bar
 This is maintained in an external library. It is planned to provider user & context aware navigation for students and staff.
 
-#### The Global nav.
+#### The Global nav
 This primarily only features on mobile, controlling both the primary search and menu tabs. On desktop it is still used in order to switch the main menu in to search mode.
 
 Each menu will fire a `globalmenu:open` event when opened, and a `globalmenu:close` when closed. Each of this is passed with the toggled menu as its parameter.
