@@ -79,9 +79,9 @@ The social share system currently only supports the following networks;
 ## Quickspot
 Please see the [Quickspot documentation](https://github.com/thybag/quick-spot) for information on the options provided by the library.
 
-Common quickspot configuration options are grouped together in the [Kent-theme quickspot helper class](https://github.com/unikent/kent-theme/blob/develop/js/components/quickspot.js). This allows Quickspot instances to be set up just by adding the `data-quickspot-config` attribute to an input. The configuration to use is then specified by a `data-quickspot-config` option.
+Common quickspot configuration options are grouped together in the [Kent-theme quickspot helper class](https://github.com/unikent/kent-theme/blob/develop/js/components/quickspot.js). This allows Quickspot instances to be set up just by adding the `data-quickspot-config` attribute to an input. The configuration to be used is specified by a `data-quickspot-config` option.
 
-The currently supported configs are;
+The currently supported configs are:
 
 * modules
 * defaults
