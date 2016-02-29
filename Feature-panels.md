@@ -28,11 +28,17 @@ A [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-ima
 The footer links must be `chevron-link`'s inside a `card-footer` element. These will be distributed evenly as a single row on desktop and collapse into a list with a more button like styling on smaller breakpoints.
 
 ## Modal video feature panel
+
 ## Looping video feature panel
+
 ## Search feature panel
+
 ## Map feature panel
+
 ## Split media feature panel
+
 ## Parallax feature panel
+
 ## Slider feature panel
 
 ## [Hero feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#hero-feature-panel)
@@ -42,8 +48,23 @@ A Hero or Header feature panel is implemented as a [Header/Hero overlay Card](ht
 
 ## [Social media feature](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#social-media-feature)
 Social media features are implemented by simply using [social quote](https://github.com/unikent/kent-theme/wiki/Typographic-Elements#social-quote) as a full width element i.e. outside of a container.
+```
+<blockquote class="social-quote social-quote-twitter">
+  <a href="https://twitter.com/UniKentNews/status/676708137903214592">
+    <button></button>
+    <p>Prof Michael Smith talks to Dominic King on BBC Radio Kent about Tim Peake's landmark space mission.</p>
+  </a>
+  <cite>
+    <a href="https://twitter.com/unikentnews">@unikentnews</a>
+  </cite>
+</blockquote>
+```
+
+
 ## Individual profile feature
 
 ## Editorial feature panel
+
 ## Profile feature panel
+
 ## Impact statement
