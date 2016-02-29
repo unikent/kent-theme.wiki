@@ -76,7 +76,63 @@ A [Standard feature panel](#standard-feature-panel) can easily replace its image
 
 ## Parallax feature panel
 
-## Slider feature panel
+## [Slider feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#slider-feature-panel)
+A slider feature is a modification of a [Standard feature panel](#standard-feature-panel). The single `card-media-wrap` is replaced with a series of `kent-slide`'s contained in a `kent-slider`. Note each slide can have a separate [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) to enable a heading on each slide.
+```
+<div class="card card-overlay">
+  <div class="card-body">
+    <div class="card-title-wrap card-title-wrap-link">
+      <h2 class="card-title">Stunning locations</h2>
+      <p class="card-text">We have inspirational study locations, and in addition students can choose to study abroad as part of their degree.</p>
+    </div>
+    <div class="kent-slider">
+      <div class="kent-slide">
+        <div class="card-media-wrap">
+          <img class="card-img-bottom" src="/media/images/colyer-fergusson-16x9.jpg">
+        </div>
+        <div class="card-img-overlay-bottom card-overlay-inline-xs">
+          <h3 class="card-subtitle">A sub title</h3>
+          <p class="card-text">This content is shorter. This content is shorter. This content is shorter.</p>
+        </div>
+      </div>
+      <div class="kent-slide">
+        <div class="card-media-wrap">
+          <img class="card-img-bottom" src="/media/images/dockyard-16x9.jpg">
+        </div>
+        <div class="card-img-overlay-bottom card-overlay-inline-xs">
+          <h3 class="card-subtitle">A sub title</h3>
+          <p class="card-text">This content is shorter. This content is shorter. This content is shorter.</p>
+        </div>
+      </div>
+      <div class="kent-slide">
+        <div class="card-media-wrap">
+          <img class="card-img-bottom" src="/media/images/library-16x9.jpg">
+        </div>
+        <div class="card-img-overlay-bottom card-overlay-inline-xs">
+          <h3 class="card-subtitle">A sub title</h3>
+          <p class="card-text">This content is shorter. This content is shorter. This content is shorter.</p>
+        </div>
+      </div>
+      <div class="kent-slide">
+        <div class="card-media-wrap ">
+          <img class="card-img-bottom" src="/media/images/landscape-canterbury-16x9.jpg">
+        </div>
+        <div class="card-img-overlay-bottom card-overlay-inline-xs">
+          <h3 class="card-subtitle">A sub title</h3>
+          <p class="card-text">This content is shorter.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-footer">
+    <a href="#" class="chevron-link">Related link</a>
+    <a href="#" class="chevron-link">Related link</a>
+    <a href="#" class="chevron-link">Related link</a>
+    <a href="#" class="chevron-link">Related link</a>
+  </div>
+</div>
+```
+![slider](https://cloud.githubusercontent.com/assets/9929369/13393839/d171548a-dedb-11e5-946e-aa46e890581a.png)
 
 ## [Hero feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#hero-feature-panel)
 A Hero or Header feature panel is implemented as a [Header/Hero overlay Card](https://github.com/unikent/kent-theme/wiki/Cards#headerhero-overlay-cards).
