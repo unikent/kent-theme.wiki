@@ -27,9 +27,7 @@ This feature is created with a [Overlay Card](https://github.com/unikent/kent-th
 A [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) is used for a subtitle and as a secondary link. Note the use of `card-subtitle` on an `<h3>` to remain semantically separate from the `card-title` on the `<h2>`.
 The footer links must be `chevron-link`'s inside a `card-footer` element. These will be distributed evenly as a single row on desktop and collapse into a list with a more button like styling on smaller breakpoints.
 
-## Modal video feature panel
-
-## Looping video feature panel
+## Video feature panel
 
 ## Search feature panel
 A feature panel can easily include a search form by using a [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) with a form inside.
