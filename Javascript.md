@@ -189,7 +189,7 @@ This menu provides the 3 top level links & the dropdowns found on every page of 
 
 This providers local navigation for the current section of the site. On desktop menu items are displayed horizontally, if these options overflow to a new line, the are automatically hidden behind a toggleable "more" menu item.
 
-On menu, these are contained within a dropdown.
+On mobile, these are contained within a dropdown.
 
 ## Video launcher
 
