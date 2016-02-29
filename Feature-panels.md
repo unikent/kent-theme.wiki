@@ -89,7 +89,46 @@ A [Standard feature panel](#standard-feature-panel) can easily replace its image
 ![map-feature](https://cloud.githubusercontent.com/assets/9929369/13392809/3b5aa63c-ded5-11e5-8307-d9006d2f6505.png)
 
 ## Split media feature panel
-
+A feature panel including two side-by-side media items can easily be created using an [Overlay Card](https://github.com/unikent/kent-theme/wiki/Cards#overlay-cards) combined with a [Split Card](https://github.com/unikent/kent-theme/wiki/Cards#split-cards).
+Note that the [Card image overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) in this example is outside of the `card-split` element meaning it overlays both elements.
+```
+<div class="card card-overlay">
+  <div class="card-body">
+    <div class="card-title-wrap card-title-wrap-link pull-right">
+      <h2 class="card-title">Video and slider</h2>
+      <p class="card-text">Not happy with just a video or a slider? now you can have both!!!</p>
+    </div>
+    <div class="card-split">
+      <div class="card-half">
+        <div class="media-wrap video-launcher" data-src="/media/video/video-research-student.mp4" data-transcript="#">
+          <img class="card-img-bottom" src="/media/images/sea-turtle.jpg">
+        </div>
+      </div>
+      <div class="card-half">
+        <div class="kent-slider">
+          <div class="kent-slide">
+            <div class="card-media-wrap">
+              <img class="card-img-bottom" src="/media/images/world-4x3.jpg">
+            </div>
+          </div>
+          ...
+        </div>
+      </div>
+    </div>
+    <a href="#" class="card-img-overlay-bottom card-overlay-inline-sm">
+      <h3 class="card-subtitle">A sub title</h3>
+      <p class="card-text">This content is shorter.</p>
+    </a>
+  </div>
+  <div class="card-footer">
+    <a href="#" class="chevron-link">Card link</a>
+    <a href="#" class="chevron-link">Another link</a>
+    <a href="#" class="chevron-link">More linkage</a>
+    <a href="#" class="chevron-link">Another link</a>
+  </div>
+</div>
+```
+![split-media-feature](https://cloud.githubusercontent.com/assets/9929369/13395908/8feb8a40-dee9-11e5-86e9-d278c462ccdb.png)
 ## Parallax feature panel
 
 ## [Slider feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#slider-feature-panel)
