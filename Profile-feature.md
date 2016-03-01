@@ -7,11 +7,12 @@ See [Editorial feature panel](https://github.com/unikent/kent-theme/wiki/Card-Pa
 
 ## Profile feature panel
 - A profile feature panel is implemented using a [Flush Panel](https://github.com/unikent/kent-theme/wiki/Card-Panels#flush-panel) with a [Flip Modifier](https://github.com/unikent/kent-theme/wiki/Card-Panels#flipping-cards). 
-- An `<a>` tag with a heading and text is used within the Flush panel to give some introductory text to the profile feature panel. The `a` tag has a class of `card-double` to make it double the width of a standard card.
+- An `<a>` tag with a heading and text is used within the Flush panel to give some introductory text to the profile feature panel. 
+    - The `<a>` tag has a class of `card-double` to make it double the width of a standard card.
 - A JavaScript [Slider](https://github.com/unikent/kent-theme/wiki/Javascript#slider) is contained within the flush panel, which has a data attribute configuration of `profile_feature`.
-    - Each profile is a separate [backed card](https://github.com/unikent/kent-theme/wiki/Cards#backed-cards)
-        - The front of the card should have a profile image along with a [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) to add a heading on each slide (for the person's name). An additional subtitle can be used to give a description of the person, such as their job title or topic of research.
-        - The back of the card should contain some text relating to the profile, with an optional link to their full profile listing.
+- Each profile is a separate [backed card](https://github.com/unikent/kent-theme/wiki/Cards#backed-cards)
+    - The front of the card should have a profile image along with a [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) to add a heading on each slide (for the person's name). An additional subtitle can be used to give a description of the person, such as their job title or topic of research.
+    - The back of the card should contain some text relating to the profile, with an optional link to their full profile listing.
 
 ```
 <div class="card-panel-profiles card-panel-tertiary card-panel-flush cards-flip">
