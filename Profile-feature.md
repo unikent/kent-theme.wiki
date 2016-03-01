@@ -39,4 +39,4 @@ See [Editorial feature panel](https://github.com/unikent/kent-theme/wiki/Card-Pa
 
 At the `md`, `sm` and `xs` breakpoints, the profiles will become a carousel (2x2) as per the Slider feature panel functionality.
 
-![profile-feature-responsive](https://cloud.githubusercontent.com/assets/6604537/13433157/8b305b5e-dfc8-11e5-884e-ef39ef7bc232.PNG)
+![profile-feature-responsive](https://cloud.githubusercontent.com/assets/6604537/13433965/1860413a-dfcc-11e5-9f8b-71ebba4d9474.png)
