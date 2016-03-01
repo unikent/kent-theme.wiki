@@ -6,6 +6,17 @@
   * [Project listing](#project-listing)
 
 ## News listing
+A news listing is implemented as a [Card Panel](https://github.com/unikent/kent-theme/wiki/Card-Panels).
+Where each card is is a news item formatted as below:
+```
+<a href="{ARTICLE_URL}" class="card">
+  <img class="card-img" src="{ARTICLE_THUMBNAIL}" alt="{ARTICLE_TITLE}">
+  <h3 class="card-title">{ARTICLE_TITLE}</h3>
+  <p class="card-meta">{ARTICLE_DATE format:"j F Y"}</p>
+</a>
+```
+![news-listing](https://cloud.githubusercontent.com/assets/9929369/13432601/47e9634c-dfc6-11e5-89c7-74f07eaba97e.png)
+
 ## Events listing
 ## Profile listing
 ## Course listing
