@@ -6,7 +6,7 @@
 See [Editorial feature panel](https://github.com/unikent/kent-theme/wiki/Card-Panels#editorial-feature-panel)
 
 ## Profile feature panel
-- A profile feature panel is implemented using a Card Panel containing a [Flush Panel](https://github.com/unikent/kent-theme/wiki/Card-Panels#flush-panel) with a [Flip Modifier](https://github.com/unikent/kent-theme/wiki/Card-Panels#flipping-cards). 
+- A profile feature panel is implemented using a [Flush Panel](https://github.com/unikent/kent-theme/wiki/Card-Panels#flush-panel) with a [Flip Modifier](https://github.com/unikent/kent-theme/wiki/Card-Panels#flipping-cards). 
 - An `<a>` tag with a heading and text is used within the Flush panel to give some introductory text to the profile feature panel.
 - A [Slider feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#slider-feature-panel) is contained within the flush panel, each slide has a front and a back. 
   - The front of the card should have a profile image along with a [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) to a heading on each slide (for the person's name). 
