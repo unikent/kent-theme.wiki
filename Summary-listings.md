@@ -31,5 +31,6 @@ Where each card is is a news item formatted as below:
   <p class="card-subtitle">{PROFILE_JOB_TITLE}</p>
 </a>
 ```
+![profile-listing](https://cloud.githubusercontent.com/assets/9929369/13456252/350f1746-e05a-11e5-92e7-fa078341f011.png)
 ## Course listing
 ## Project listing
