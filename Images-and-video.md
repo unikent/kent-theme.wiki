@@ -7,6 +7,7 @@
     * [Letterboxing](#letterboxing)
     * [Parallax](#parallax)
   * [Video](#video)
+    * [Video launcher](#video-launcher)
     * [Feature panel modal](#feature-panel-modal)
     * [Feature panel with looping video](#feature-panel-with-looping-video)
     * [Content page video](#content-page-video)

@@ -97,13 +97,13 @@
   * [Profile feature panel](https://github.com/unikent/kent-theme/wiki/Feature-panels#profile-feature-panel)
   * [Impact statement](https://github.com/unikent/kent-theme/wiki/Feature-panels#impact-statement)
 
-### [Feature layouts](https://github.com/unikent/kent-theme/wiki/Panel-layouts)
+<!-- ### [Feature layouts](https://github.com/unikent/kent-theme/wiki/Panel-layouts)
   * [Standard feature layout](https://github.com/unikent/kent-theme/wiki/Panel-layouts#standard-feature-layout)
   * [Twin feature](https://github.com/unikent/kent-theme/wiki/Panel-layouts#twin-feature)
   * [Feature with list](https://github.com/unikent/kent-theme/wiki/Panel-layouts#feature-with-list)
   * [Feature with grid](https://github.com/unikent/kent-theme/wiki/Panel-layouts#feature-with-list)
   * [Overlay feature with grid](https://github.com/unikent/kent-theme/wiki/Panel-layouts#overlay-feature-with-grid)
-  * [Overlay feature with list](https://github.com/unikent/kent-theme/wiki/Panel-layouts#overlay-feature-with-list)
+  * [Overlay feature with list](https://github.com/unikent/kent-theme/wiki/Panel-layouts#overlay-feature-with-list) -->
 
 ### [Summary listings](https://github.com/unikent/kent-theme/wiki/Summary-listings)
   * [News listing](https://github.com/unikent/kent-theme/wiki/Summary-listings#news-listing)

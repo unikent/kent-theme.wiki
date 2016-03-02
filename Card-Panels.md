@@ -151,7 +151,7 @@ Wrap a single card element in a block element with the `card-panel-single` class
 ```
 ![card-panel-single](https://cloud.githubusercontent.com/assets/9929369/13314385/d2d9ebda-db9c-11e5-833b-0863e7ded260.jpg)
 
-#### Card List
+### Card List
 To display a number of cards in a list with thumbnails positioned to the left.
 Wrap one or more card elements in a block element with the `card-panel-list` class.
 ```
@@ -184,7 +184,7 @@ Wrap one or more card elements in a block element with the `card-panel-list` cla
 
 ![card-panel-list](https://cloud.githubusercontent.com/assets/9929369/13314386/d2d9fcd8-db9c-11e5-9faf-260db6af5895.jpg)
 
-#### Card Grid
+### Card Grid
 To display a number of cards in a two column grid.
 Wrap one or more card elements in a block element with the `card-panel-grid` class.
 ```
@@ -221,7 +221,7 @@ Wrap one or more card elements in a block element with the `card-panel-grid` cla
 ```
 ![card-panel-grid](https://cloud.githubusercontent.com/assets/9929369/13314793/e3cf1116-db9e-11e5-9910-dab7da82c043.jpg)
 
-#### Full Card
+### Full Card
 Full Card containers are a special use case designed to make its card fill the full 50% width of its parent panel.
 Due to some margin removal it is not suitable for all card components.
 
