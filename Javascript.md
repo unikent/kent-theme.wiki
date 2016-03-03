@@ -194,6 +194,8 @@ The video launcher can be used to launch a video in a modal popup by simple prov
 			<img class="card-img-bottom" src="../media/images/sea-turtle.jpg">
 		</div>
 
+[JW Player](https://support.jwplayer.com/) is the video player being used to play videos.
+
 As seen above, data attributed can be used to pass data to the video launcher as is required. The supported attributes are:
  * `data-src` - this specifies the source of the video. The video launcher has support for youtube videos. It can however also be a direct link to a video file.
  * `data-controls` - this specifies whether or not controls should be shown. Set to `true` (default) or `false`.
