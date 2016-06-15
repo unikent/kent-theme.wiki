@@ -86,6 +86,8 @@ In most cases an image should also be provided. For a stand alone player the mar
 		<img src="../media/images/thinkkent-16x9.jpg" class="card-img" alt="Dr Stephen Lowry holding a model of a comet">
 	</div>
 
+More details on the settings available for the [Video launcher](https://github.com/unikent/kent-theme/wiki/Javascript#video-launcher) can be found on the javascript components page.
+
 ##### HTML5 video player
 
 	<video poster="IMAGE_HERE ">
@@ -113,13 +115,3 @@ In most cases an image should also be provided. For a stand alone player the mar
 		<div data-type="youtube" data-video-id="ID_HERE"></div>
 	</div>
 
-You can turn an image (or any block element for that matter) into a video launcher by adding the `.video-launcher` class. This simply places a branded play icon on top of the block. Here is an example of how to use it:
-
-	<div class="media-wrap video-launcher">
-		<div class="video-player">
-			<div data-video-id="H4tcJUQ1USw" data-type="youtube"></div>
-		</div>
-		<img class="card-img-bottom" src="../media/images/sea-turtle.jpg">
-	</div>
-
-See the [Video](https://github.com/unikent/kent-theme/wiki/Javascript#video-launcher) section of the javascript components page for more on how to use the `.video-launcher`.
