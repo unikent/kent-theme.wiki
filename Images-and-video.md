@@ -75,10 +75,51 @@ There are a number of bootstrap utilities handy for embedding videos. See the [C
 
 ### Video launcher
 
+Video's on the kent theme use [Plyr](https://github.com/selz/plyr) and can be created by adding the `video-launcher` class to any block level element. The video launcher must contain at minimum `video-player` class with either an HTMl5 video or youtube/vimeo embed code within it.
+
+In most cases an image should also be provided. For a stand alone player the markup would look like the below.
+
+	<div class="video-launcher">
+		<div class="video-player">
+			<div data-video-id="H4tcJUQ1USw" data-type="youtube"></div>
+		</div>
+		<img src="../media/images/thinkkent-16x9.jpg" class="card-img" alt="Dr Stephen Lowry holding a model of a comet">
+	</div>
+
+##### HTML5 video player
+
+	<video poster="IMAGE_HERE ">
+		<!-- Video files -->
+		<source src="VIDEO_FILE.mp4" type="video/mp4">
+		<source src="VIDEO_FILE.webm" type="video/webm">
+
+		<!-- Text track file -->
+		<track kind="captions" label="English" srclang="en" src="VIDEO_CAPTIONS.vtt" default=""></track>
+
+		<!-- Fallback for browsers that don't support the <video> element -->
+		<a href="VIDEO_FILE.mp4" download="">Download</a>
+	</video>
+
+
+##### Vimeo video player
+
+	<div class="video-player">
+		<div data-type="vimeo" data-video-id="ID_HERE"></div>
+	</div>
+
+##### Youtube video player
+
+	<div class="video-player">
+		<div data-type="youtube" data-video-id="ID_HERE"></div>
+	</div>
+
 You can turn an image (or any block element for that matter) into a video launcher by adding the `.video-launcher` class. This simply places a branded play icon on top of the block. Here is an example of how to use it:
 
-    <div class="media-wrap video-launcher">
-      <img class="card-img-bottom" src="../media/images/sea-turtle.jpg">
-    </div>
+	<div class="media-wrap video-launcher">
+		<div class="video-player">
+			<div data-video-id="H4tcJUQ1USw" data-type="youtube"></div>
+		</div>
+		<img class="card-img-bottom" src="../media/images/sea-turtle.jpg">
+	</div>
 
 See the [Video](https://github.com/unikent/kent-theme/wiki/Javascript#video-launcher) section of the javascript components page for more on how to use the `.video-launcher`.
