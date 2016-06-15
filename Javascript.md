@@ -188,18 +188,20 @@ This provides local navigation for the current section of the site.
 - On mobile, these are contained within a dropdown.
 
 ## Video launcher
+
 The video launcher can be used to launch a video in a modal popup by simple providing a link to the video source. Here is an example of the markup needed to generate video launcher:
 
-		<div class="media-wrap video-launcher" data-src="../media/video/video-research-student.mp4">
-			<img class="card-img-bottom" src="../media/images/sea-turtle.jpg">
-		</div>
+	<div class="media-wrap video-launcher">
+		<div class="video-player">
+        		<div data-video-id="H4tcJUQ1USw" data-type="youtube"></div>
+    		</div>
+		<img class="card-img-bottom" src="../media/images/sea-turtle.jpg">
+	</div>
 
-[JW Player](https://support.jwplayer.com/) is the video player being used to play videos.
+[Plyr](https://plyr.io/) is the video player being used to play videos.
 
 As seen above, data attributed can be used to pass data to the video launcher as is required. The supported attributes are:
- * `data-src` - this specifies the source of the video. The video launcher has support for youtube videos. It can however also be a direct link to a video file.
- * `data-controls` - this specifies whether or not controls should be shown. Set to `true` (default) or `false`.
- * `data-mode` - this specifies how the launcher launches the video. Supported options are `inline` and `modal` (default).
- * `data-modal-down` - this specifies the minimam breakpoint at (and beyond) which the `mode` (above) will be forced into a `modal`. It defaults to `xs`.
- * `data-modal-up` - this specifies the maximum breakpoint at (and beyond) which the `mode` (above) will be forced into a `modal`. It defaults to `xxl`.
- * `data-image` - this specifies the image to be used at the begining of the video, which would only generally be displayed after playback is complete. It defaults to the image specified by the `<img>` element inside the `.video-launcher` element, if none is found, no image will be displayed;
+ * `data-transcript` - URL to video transcript if available
+ * `data-mode` - this specifies how the launcher launches the video. Supported options are `inline` (default) and `modal` .
+ * `data-fullscreen-down` - this specifies the minimam breakpoint at (and beyond) which the `mode` (above) will be forced into a `modal`. It defaults to `xs`.
+ * `data-fullscreen-up` - this specifies the maximum breakpoint at (and beyond) which the `mode` (above) will be forced into a `modal`. It defaults to `xxl`.
