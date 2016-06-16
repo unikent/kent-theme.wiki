@@ -1,5 +1,5 @@
  * [Standard feature panel](#standard-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#standard-feature-panel)
- * [Call to action panel](#call-to-action-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#standard-feature-panel)
+ * [Call to action panel](#call-to-action-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#call-to-action-panel)
  * [Video feature panel](#video-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#video-feature-panel)
  * [Search feature panel](#search-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#search-feature-panel)
  * [Map feature panel](#map-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#map-feature-panel)
