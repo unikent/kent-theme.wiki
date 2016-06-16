@@ -158,7 +158,7 @@ when combined with `card-overlay-inline-{breakpoint}` below this breakpoint beco
 
 ![](https://cloud.githubusercontent.com/assets/9929369/13112367/42d60a2a-d582-11e5-9ebf-ff4972d187b0.png)
 
-To align content to the bottom of the image use `card-img-overlay-bottom` instead of `card-img-overlay`. Optionally you can add a background gradient to this type of overlay by using `card-img-overlay-bottom-shaded`.
+To align content to the bottom of the image use `card-img-overlay-bottom` instead of `card-img-overlay`. Optionally you can add a background gradient to this type of overlay by using `card-img-overlay-bottom-shaded` or a tint over the entire overlay using `card-img-overlay-tinted`.
 
 `card-img-overlay-bottom`:
 
@@ -168,6 +168,10 @@ To align content to the bottom of the image use `card-img-overlay-bottom` instea
 
 ![card-img-overlay-bottom-shaded](https://cloud.githubusercontent.com/assets/9929369/13112573/337d4e98-d583-11e5-80f6-0dfbf98b8f94.png)
 
+`card-img-overlay-centered` can be used to vertically center content in an overlay, note this requires all children to be in an additional div wrapping element to ensure they are displayed correctly.
+
+`card-img-overlay-centered` combined with `card-img-overlay-tinted`:
+![card-img-overlay-centered and card-img-overlay-tinted](https://cloud.githubusercontent.com/assets/9929369/16114329/9321ff2c-33b8-11e6-8833-5622c77ad49a.png)
 
 #### Card Media Wrap, Card Embed Wrap
 
