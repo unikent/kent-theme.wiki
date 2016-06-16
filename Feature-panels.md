@@ -1,4 +1,5 @@
  * [Standard feature panel](#standard-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#standard-feature-panel)
+ * [Call to action panel](#call-to-action-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#standard-feature-panel)
  * [Video feature panel](#video-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#video-feature-panel)
  * [Search feature panel](#search-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#search-feature-panel)
  * [Map feature panel](#map-feature-panel) - [_Pattern_](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#map-feature-panel)
@@ -44,6 +45,27 @@ The footer links must be `chevron-link`'s inside a `card-footer` element. These 
 </div>
 ```
 ![](https://cloud.githubusercontent.com/assets/9929369/13391170/bc774c94-deca-11e5-98d6-6dfe80fb086e.png)
+
+## Call to action panel
+A [Standard feature panel](#standard-feature-panel) can easily add a call to action using a [Card Image Overlay Centered](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays), note the addition of the `card-img-overlay-tinted` class to ensure a good contrast.
+
+```
+<div class="card card-overlay">
+  <div class="card-body">
+    <div class="card-media-wrap">
+      <img class="card-img" src="/media/images/students.jpg">
+    </div>
+    <div class="card-img-overlay-centered card-img-overlay-tinted">
+      <div class="text-xs-center">
+        <h2 class="card-subtitle">Call to action! A catchy statement</h2>
+	<p class="card-text">more information about stuff you can do.</p>
+	<br>
+	<p><a href="#dostuff" class="btn btn-primary">Do Stuff</a></p>
+	</div>
+      </div>
+    </div>
+</div>
+```
 
 ## Video feature panel
 
