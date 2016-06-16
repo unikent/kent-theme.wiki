@@ -70,6 +70,34 @@ A [Standard feature panel](#standard-feature-panel) can easily add a call to act
 
 ## Video feature panel
 
+Video panels can be created to play inline or pop up. For inline playing a panel must also have the `card-media-inline` wrapper class.
+
+```
+<div class="card card-overlay card-media-inline">
+	<div class="card-body">
+		<div class="card-title-wrap card-title-wrap-link pull-right">
+			<a href="//www.kent.ac.uk/news/kentlife/8331/food-for-thought-over-the-holiday-season-think-kent" class="card-title-link"><h2 class="card-title">Thinkers with global impact</h2></a>
+			<p class="card-text">Think Kent is a series of short, inspiring lectures showing our world-changing research.</p>
+			<a href="//www.kent.ac.uk/news/kentlife/8331/food-for-thought-over-the-holiday-season-think-kent" class="faux-link-overlay" aria-hidden="true">Thinkers with global impact</a>
+		</div>
+
+		<div class="card-media-wrap video-launcher">
+			<div class="video-player">
+				<div data-video-id="H4tcJUQ1USw" data-type="youtube"></div>
+			</div>
+			<img src="media/images/thinkkent-16x9.jpg" class="card-img" alt="Dr Stephen Lowry holding a model of a comet">
+		</div>
+
+		<div class="card-img-overlay-bottom">
+			<h3 class="card-subtitle">Dr Stephen Lowry</h3>
+			<p class="card-text">Comet imaging during the Rosetta mission</p>
+		</div>
+	</div>
+</div>
+```
+
+For more information on using the `video-launcher` classes please see the [Standard video](https://github.com/unikent/kent-theme/wiki/Images-and-video#video) and [Javascript documention](https://github.com/unikent/kent-theme/wiki/Javascript#video-launcher)
+
 ## [Search feature panel](http://beta.kent.ac.uk/patterns/sections/featured_content/feature_panels.html#search-feature-panel)
 A [Standard feature panel](#standard-feature-panel) can easily include a search form by using a [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) with a form inside.
 ```
