@@ -123,8 +123,11 @@ Note that the [Card image overlay](https://github.com/unikent/kent-theme/wiki/Ca
     </div>
     <div class="card-split">
       <div class="card-half">
-        <div class="media-wrap video-launcher" data-src="/media/video/video-research-student.mp4" data-transcript="#">
-          <img class="card-img-bottom" src="/media/images/sea-turtle.jpg">
+        <div class="media-wrap video-launcher" data-transcript="#">
+		<div class="video-player">
+			<div data-video-id="33eohY6Rmc4" data-type="youtube"></div>
+		</div>
+        	<img class="card-img-bottom" src="/media/images/sea-turtle.jpg" alt="some text">
         </div>
       </div>
       <div class="card-half">
