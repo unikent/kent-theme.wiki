@@ -66,6 +66,7 @@ A [Standard feature panel](#standard-feature-panel) can easily add a call to act
     </div>
 </div>
 ```
+![call to action panel](https://cloud.githubusercontent.com/assets/9929369/16114329/9321ff2c-33b8-11e6-8833-5622c77ad49a.png)
 
 ## Video feature panel
 
