@@ -31,7 +31,7 @@ Breadcrumbs can be implemented using the following markup:
       <a href="/news" rel="up">News Centre</a>
     </nav>
 
-Alternatively, the last link could made an unclickable lable by using a `<span>` instead of a `<a>`.
+Alternatively, the last link could made an un-clickable label by using a `<span>` instead of a `<a>`.
 
     <nav class="breadcrumb">
       <a href="http://beta.kent.local" rel="index">University of Kent</a>
@@ -49,10 +49,10 @@ The Kent Theme contains a PHP helper that can be used to generate breadcrumbs. I
 ?>
 ```
 
-## Sidebar Navigation
-The sidebar navigation can be implemented using the following markup:
-
-    <aside class="content-sidebar">
+## Link List
+The link list can be implemented using the following markup:
+Note the optional `<span>`'s for additional information.
+```
       <nav>
         <h3>See also</h3>
         <ul>
@@ -74,14 +74,7 @@ The sidebar navigation can be implemented using the following markup:
           </li>
         </ul>
       </nav>
-      <div>
-        <h3>Follow us</h3>
-        <a title="twitter" href="https://twitter.com/unikentnews" class="social-link"><i class="kf-twitter"></i> @unikentnews</a>
-
-      </div>
-    </aside>
-
-The sidebar should be a descendant of a `.content-page` class.
+```
 
 ## In-page Navigation (Jumplinks)
 Jumplinks can be implemented as follows:
