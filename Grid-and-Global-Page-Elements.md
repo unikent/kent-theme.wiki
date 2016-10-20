@@ -10,7 +10,7 @@
 The kent-theme utilises the [Bootstrap grid system](http://v4-alpha.getbootstrap.com/layout/overview/) in order to structure its pages, as well as to layout the various components built within the theme.
 
 We have extended the grid breakpoints to include **xxl** and **xxxl** breakpoints for targeting full width content at very large resolutions, the standard container size (see below does not grow beyond **xl** however).
-(see [_variables.scss](https://github.com/unikent/kent-theme/blob/develop/scss/_variables.scss))
+(see [_variables.scss](https://github.com/unikent/kent-theme/blob/develop/scss/_variables_after.scss))
 
 ## Container Variants
 We implemented two major container types, which we use in order to define our primary page structures.
