@@ -17,7 +17,28 @@ We implemented two major container types, which we use in order to define our pr
 
 * The container class `container` is used mostly for our section index pages. This is the standard bootstrap container, it provides a single column centered within the page that adjusts between fixed widths at different breakpoints becoming fluid at **xs**. Normally it is used mixed in with un-contained (full width) featured items.
 
-* [Content](https://github.com/unikent/kent-theme/wiki/Content-page) and [Article](https://github.com/unikent/kent-theme/wiki/Article-page) pages denoted by the presence of the `content-page` class on their `<main>` tag, use a modified container. It includes a small left sidebar (for social icons) and a right sidebar for navigation elements and associated content. The primary column has been tweaked to try and provide an optimal text width across multiple responsive breakpoints, the container is fluid at all sizes. Again this container can be broken and restarted to allow for interspersed full width content. 
+* Content pages use a modified container (`content-container`) that is fluid at all sizes. This should contain a primary (`content-main`) column that has been tweaked to try and provide an optimal text width across multiple responsive breakpoints, and an optional right sidebar (`content-aside`) for navigation elements and associated content.
+To span content across both columns use `content-full`.
+Header markup should use `content-header` and should not be in a `content-container`.
+
+```
+<div class="content-header">
+  <h1>HEADER CONTENT</h1>
+</div>
+<div class="content-container">
+  <div class="content-full">FULL WIDTH</div>
+  <div class="content-main">MAIN COLUMN</div>
+  <div class="content-aside">SIDEBAR COLUMN</div>
+</div>
+```
+
+There is also an option of a centered main column, when you do not want the right sidebar. This should not be used in combination with containers with a sidebar however.
+
+```
+<div class="content-container">
+  <div class="content-main-centered">CENTERED MAIN COLUMN</div>
+</div>
+```
 
 ## Global Page Elements
 The global page elements or theme's _chrome_ can be generated using the [unikent\kent_theme\KentThemeHelper](https://github.com/unikent/kent-theme/blob/develop/lib/theme-helper.php) class provided in this repository.
@@ -46,6 +67,7 @@ This function takes and array of config options:
 | slim             | Whether to use the slimmer section header | false |
 | beta_bar         | Whether to show the beta bar | true |
 | home_page        | Whether to render the special homepage header | false |
+| section_nav      | Whether to Show the section header and navigation | true |
 
 ### Footer
 The global page footer is output using the `KentThemeHelper::footer()` function.
