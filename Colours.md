@@ -7,6 +7,7 @@ Brand colours are added to the `$brand-colours` array (to be easily iterated ove
 
 ## Theme Colour Variants
 The theme can be built with a colour variant by using a separate `_variables_{name}.scss` file. See [_variables_postgraduate.scss](https://github.com/unikent/kent-theme/blob/develop/scss/_variables_postgraduate.scss) for a Postgraduate example.
-Note these files should overload the `$brand-primary` and `$brand-primary-tint` colours only.
+Note these files should overload colours only and never alter any other variables or rules.
+
 Where content should remain blue in all variants `$kent-primary` and `$kent-primary-tint` should be used. 
 An entirely separate CSS file is generated for for each variant using a seperate `master_{name}.scss` file. See [master_postgraduate.scss](https://github.com/unikent/kent-theme/blob/develop/scss/master_postgraduate.scss)
