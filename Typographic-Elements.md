@@ -21,10 +21,10 @@ Arial light is used as the predominant body font. Note that the bold and italic 
 
 
 ## Headings + Paragraphs
-We're following Bootstrap4's standards, i.e. use of bottom margins only, etc.
+Where possible we are following Bootstrap 4's standards, i.e. use of bottom margins only, etc.
 
 ## Block quote
-A block quote is implemented using the `<blockquote>` tag. Here is an example:
+A blockquote is implemented using the `<blockquote>` tag. Here is an example:
 ```
     <blockquote>
       <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
@@ -33,7 +33,7 @@ A block quote is implemented using the `<blockquote>` tag. Here is an example:
 Optionally, you can also add in image and/or citation (footer) as follows:
 ```
     <blockquote>
-      <img class="img-circle" src="media/images/profile-academic.jpg">
+      <img class="rounded-circle" src="media/images/profile-academic.jpg">
       <p>It was I who ate all the pies! And I would have gotten away with it too, if it weren't for you meddling kids.</p>
       <cite>
         Dr David Hume,
@@ -50,10 +50,10 @@ A pull quote is implemented as a `<blockquote>` tag with a `pull-quote` class. F
     </blockquote>
 ```
 
-Also, adding the `pull-quote-accent` class, will change the colour of the pull quote to the [brand accent](http://link-to-colours-doc) colour.
+Also, adding the `pull-quote-accent` class, will change the colour of the pull quote to the [brand accent](https://github.com/unikent/moved-kent-theme/wiki/Colours#theme-colour-variants) colour.
 
 ## List
-We're following Bootstrap4's standards for `ul`, `ol`, and `dl` lists.
+We're following Bootstrap 4's standards for `ul`, `ol`, and `dl` lists.
 
 ## Links
 Normal links using the `<a>` tag will be styled according to the brand style, and therefore will look and behave differently depending on where in a page it appears.
@@ -61,7 +61,22 @@ Normal links using the `<a>` tag will be styled according to the brand style, an
 A chevron can also be added to the end of the link by adding a `chevron-link` class to an `<a>` tag. 
 
 ## Tables
-We're following Bootstrap4's standards for tables.
+We're following Bootstrap 4's standards for tables with the following additions.
+
+### Vertical Headers
+For a table with vertical headers add the `table-vertical` class to add a thicker border at the top and bottom.
+```
+<table class="table table-vertical">
+  <tr>
+    <th>header 1</th>
+    <td>cell 1</td>
+  </tr>
+  <tr>
+    <th>header 2</th>
+    <td>cell 2</td>
+  </tr>
+</table>
+```
 
 ## Social Media Links
 Social media links can be added as follows:
