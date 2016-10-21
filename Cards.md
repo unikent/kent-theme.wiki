@@ -178,7 +178,7 @@ To align content to the bottom of the image use `card-img-overlay-bottom` instea
 Images or Video within a card should be wrapped with a `card-media-wrap` class.
 This will enforce [letterboxing](https://github.com/unikent/kent-theme/wiki/Images-and-video#letterboxing) at larger screen sizes.
 
-Embeds and Iframes within a card should be wrapped with a `card-embed-wrap` class. If you also require letterboxing, wrap in a `card-media-wrap` too.
+Embeds and Iframes within a card should be wrapped with a `card-embed-wrap` class.
 
 #### Card Title Wrap
 This element is unique to [Overlay Cards](#overlay-cards) or their [Header/Hero Variants](#header-overlay-cards).
