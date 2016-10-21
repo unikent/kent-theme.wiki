@@ -1,5 +1,6 @@
 #Cards
 * [Card Types](#card-types)
+  * [Linked Cards](#linked-cards)
   * [Backed Cards](#backed-cards)
   * [Centered Cards](#centered-cards)
   * [Split Cards](#split-cards)
@@ -24,6 +25,9 @@ There are a number of notable additions which are key to creating theme componen
 ***
 
 ## Card Types
+
+#### Linked Cards
+If you want your whole card to be linked then use an `<a>` as the base tag with a `card-linked' class. Then add a `faux-link-overlay` link, see [Accessible block links](#).
 
 #### Backed Cards
 Cards have a transparent background by default you can apply the `card-backed` class to a card to give it a **white** background. This will add necessary padding to the card with the exception of the first/top `card-img` within the card which will remain flush.
