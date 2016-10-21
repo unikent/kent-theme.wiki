@@ -5,8 +5,6 @@
 * [In\-page Navigation (Jumplinks)](#in-page-navigation-jumplinks)
 * [Nav Panel Feature](#nav-panel-feature)
 * [Tabs](#tabs)
-* [Link To Top](#link-to-top)
-* [Link Lists Feature](#link-lists-feature)
 
 ## Section Navigation
 A section navigation appears directly beneath the section header. The markup looks like so:
@@ -150,12 +148,3 @@ Tabs can be configured to collapse to an accordion on smaller breakpoints by usi
 Note the use of `hidden-sm-down` to suppress the tab navigation, combined with the addition of `tab-title` elements that use `hidden-md-up' and the [Responsive Collapse](https://github.com/unikent/kent-theme/wiki/Javascript#responsive-collapse) class `collapse-md-down` on the `tab-pane`'s To provide the accordion titles and behaviour.
 These breakpounts can be adjusted to alter where this switch in behaviour occurs as desired.
 
-## Link To Top
-A back to top link can be implemented by adding a `back-to-top` link to an `<a>` tag. For example:
-
-    <a href="#" class="back-to-top"><i class="kf-chevron-up"></i></a>
-
-**Note**: This is not yet supported.
-
-## Link Lists Feature
-TBA
