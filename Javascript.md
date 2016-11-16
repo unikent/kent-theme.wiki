@@ -85,19 +85,40 @@ The social share system currently only supports the following networks:
 * Pinterest
 
 ## Quickspot
+
+#### Basic usage
+
 Please see the [Quickspot documentation](https://github.com/thybag/quick-spot) for information on the options provided by the library.
 
 Common Quickspot configuration options are grouped together in the [Kent-theme quickspot helper class](https://github.com/unikent/kent-theme/blob/develop/js/components/quickspot.js). This allows Quickspot instances to be set up just by adding the `data-quickspot-config` attribute to an input. The configuration to be used is specified by a `data-quickspot-config` option.
 
 The currently supported configs are:
 
+* default
 * modules
-* defaults
 * scholarships 
+* all_courses
 * ug_courses 
 * pg_courses 
 
 The `data-quickspot-target` attribute can be used to specify the id of a container class for the Quickspot results element.
+
+#### Advanced usage
+
+Quickspot can also be used for creating full page listings (Such as on https://beta.kent.ac.uk/courses/undergraduate/search ). 
+
+3 additional default configs exist to facilitate this;
+
+* pg_courses_inline
+* ug_courses_inline
+* modules_inline
+
+When these are used a number of additional advanced options can be specified on the quickspot element.
+
+`data-quickspot-filters` - Can be used to specified thee ID of a container, containing filters that will act on the results on this quickspot instance. Within the container all `select` elements with a `data-filter-col` will be automatically connected.
+
+A connected select element will apply its filtered to the specified `data-filter-col` (this should be the internal name of the field), and will use the options value as its filtering criteria. The column acted on can be overwritten by an individual option by specifying an additional `data-filter-col` on it.
+
 
 ## Attribution helper
 The attribution helper is a simple bit of logic used to show/hide attribution information on the camera icons on images. The logic is automatically added on any element with the `attribution` class.
