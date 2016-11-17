@@ -32,3 +32,5 @@ Where each card is is a news item formatted as below:
 </div>
 ```
 ![profile-listing](https://cloud.githubusercontent.com/assets/9929369/13456252/350f1746-e05a-11e5-92e7-fa078341f011.png)
+
+## Infographic Feature Layout
