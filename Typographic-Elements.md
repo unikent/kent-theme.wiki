@@ -42,6 +42,8 @@ Optionally, you can also add in image and/or citation (footer) as follows:
     </blockquote>
 ```
 
+The blockquote markup can be used in both standard content, and within [content layouts](https://github.com/unikent/kent-theme/wiki/Content-page) aside. When used in the side, slightly different styling will be applied to better fix this usage.
+
 ## Pull quote
 A pull quote is implemented as a `<blockquote>` tag with a `pull-quote` class. For example...
 ```
