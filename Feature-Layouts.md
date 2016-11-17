@@ -34,3 +34,27 @@ Where each card is is a news item formatted as below:
 ![profile-listing](https://cloud.githubusercontent.com/assets/9929369/13456252/350f1746-e05a-11e5-92e7-fa078341f011.png)
 
 ## Infographic Feature Layout
+A Infographic Feature Layout is implemented as a [Card Panel](https://github.com/unikent/kent-theme/wiki/Card-Panels). Using `card-backed` with different colours and `card-title-figure` such as below.
+
+```
+<div class="card-panel cards-backed cards-linked">
+  <div class="card-panel-body">
+    <div class="card card-backed-primary">
+      <h3 class="card-title card-title-figure">37%</h3>
+      <p class="card-text">37% of our academic staff are from overseas and we have students representing 148 nationalities.</p>
+    </div>
+    <div class="card card-backed-primary-light">
+      <h3 class="card-title card-title-figure">1</h3>
+      <p class="card-text">Dolphin mascot who speaks Astro French</p>
+    </div>
+    <div class="card card-backed-energy">
+      <h3 class="card-title card-title-figure">92%</h3>
+      <p class="card-text">92% of our research was found to be international quality in the Research Excellence Framework 2014 (an independent national survey of UK univercities).</p>
+    </div>
+    <div class="card card-backed-primary">
+      <h3 class="card-title card-title-figure">5<sup>th</sup></h3>
+      <p class="card-text">Kent gained the 5th highest score for overall student satisfaction in the National Student Survey 2015.</p>
+    </div>
+  </div>
+</div>
+```
