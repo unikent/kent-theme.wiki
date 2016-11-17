@@ -10,6 +10,7 @@
 * [Social sharing icons](#social-sharing-icons)
 * [Quickspot](#quickspot)
 * [Attribution helper](#attribution-helper)
+* [Load More] (#load-more)
 * [Sliders](#slider)
 * [Parallax](#parallax)
 * [Click-to-interact](#click-to-interact)
