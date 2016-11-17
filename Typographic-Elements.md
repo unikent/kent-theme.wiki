@@ -63,22 +63,8 @@ Normal links using the `<a>` tag will be styled according to the brand style, an
 A chevron can also be added to the end of the link by adding a `chevron-link` class to an `<a>` tag. 
 
 ## Tables
-We're following Bootstrap 4's standards for tables with the following additions.
 
-### Vertical Headers
-For a table with vertical headers add the `table-vertical` class to add a thicker border at the top and bottom.
-```
-<table class="table table-vertical">
-  <tr>
-    <th>header 1</th>
-    <td>cell 1</td>
-  </tr>
-  <tr>
-    <th>header 2</th>
-    <td>cell 2</td>
-  </tr>
-</table>
-```
+We're following Bootstrap 4's standards for tables. Tables with a `thead` will have a solid line underneath the tables header labels, while standard tables will simply have the line at the top of the table itself.
 
 ## Social Media Links
 Social media links can be added as follows:
