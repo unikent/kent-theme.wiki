@@ -142,13 +142,61 @@ Attribution classes should be placed within the `media-wrap` element of an image
 
 Please see: https://github.com/unikent/kent-theme/wiki/Images-and-video#copyright-credit-and-license 
 
+
+## Load More
+Load more is tool for loading additional paginated content via ajax and rendering an appropriate template. Suitable for news or events features.
+To use Load More add a `data-loadmore` attribute with an appropriate config value to a containing/wrapping element.
+To create buttons/links that will trigger a page load add a `loadmore-btn` class to any element(s) within the `data-loadmore` element.
+Results will be appended to any element(s) with a `loadmore-container` class within the `data-loadmore` element.
+To display a loading indicator add a `loadmore-loader` class to an appripraite element, this will be shown and hidden automatically as appropriate.
+
+General optional config via data attributes:
+
+|data attribute | description | example value |
+|---------|---------|-----------|
+|preload  |loads a page of results on page load, for use where an initial page is not/cannot-be rendered server-side | any truthy value (defaults to false) |
+|page     |initial page for pagination, set to a higher value if you are pre populating more than one page of results | integer, defaults to 1 (or 0 with preload enabled)|
+|page-size |the size of a page to request | integer, default 4 |
+
+Currently available configs and additional required/optional attributes are:
+
+### News
+Central News feed
+
+|data attribute | description | required/optional | example value |
+|---------|---------|-----------|---------------|
+|category |filter using a specified category slug |optional|"kentlife" or "social" |
+|tag      |fitler using a specified tag slug      |optional|"research" or "public-engagement" |
+|exclude  |comma seperated list of post id's to exclude from results|optional| "1,2,3" |
+
+### Blog
+Posts from a particular blog on blogs.kent.ac.uk
+
+|data attribute | description | required/optional | example value |
+|---------|---------|-----------|---------------|
+|blog     |the blog to select posts from |required|"webdev" or  "unseenit"|
+|category |filter using a specified category slug |optional|"kentlife" or "social" |
+|tag      |fitler using a specified tag slug      |optional|"research" or "public-engagement" |
+|exclude  |comma seperated list of post id's to exclude from results|optional| "1,2,3" |
+
+### Events
+Events from a particular calendar from webtools.kent.ac.uk/events
+
+|data attribute | description | required/optional | example value |
+|---------|---------|-----------|---------------|
+|calendar |the calendar to select events from |required|"central" or  "careers"|
+|category |filter using a specified category slug |optional|"kentlife" or "social" |
+|tag      |fitler using a specified tag slug      |optional|"research" or "public-engagement" |
+
+
 ## Slider
-Sliders in the kent theme utilise the [Slick Carousel library](https://github.com/kenwheeler/slick/). Sliders are automatically created on any elements with the class `kent-slider` and can load additional configuration via the data attribute `data-slider-config`.
+Sliders in the kent theme utilise the [Slick Carousel library](https://github.com/kenwheeler/slick/). Sliders are automatically created on any elements with the class `kent-slider` with slides having the class `kent-slide` and can load additional configuration via the data attribute `data-slider-config`.
 
 The current pre-set configs are:
 
 * Default
-* profile_feature
+* profile_feature  _(for profile feature only)_
+* card_panel _(responsive slider suitable for generic card panel with 4 cards)_
 
 
 Please see https://github.com/unikent/kent-theme/wiki/Feature-panels#slider-feature-panel for examples of its use.
