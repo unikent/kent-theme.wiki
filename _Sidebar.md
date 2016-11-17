@@ -10,7 +10,7 @@
   * [Cards, Card Panels & Panels](https://github.com/unikent/kent-theme/wiki/Cards,-Card-Panels-&-Panels)
   * [Feature Panels](https://github.com/unikent/kent-theme/wiki/Feature-panels)
   * [Profile feature](https://github.com/unikent/kent-theme/wiki/Profile-feature)
-  * [Summary listings](https://github.com/unikent/kent-theme/wiki/Summary-listings)
+  * [Feature Layouts](https://github.com/unikent/kent-theme/wiki/Feature-layouts)
 * [Page Types](https://github.com/unikent/kent-theme/wiki/Page-types)
   * [Landing page](https://github.com/unikent/kent-theme/wiki/Landing-page)
   * [Content page](https://github.com/unikent/kent-theme/wiki/Content-page)
