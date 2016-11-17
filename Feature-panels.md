@@ -21,6 +21,8 @@ A standard feature panel is created with a [Overlay Card](https://github.com/uni
 A [Card Image Overlay](https://github.com/unikent/kent-theme/wiki/Cards#card-image-overlays) is used for a subtitle and as a secondary link. Note the use of `card-subtitle` on an `<h3>` to remain semantically separate from the `card-title` on the `<h2>`.
 The footer links must be `chevron-link`'s inside a `card-footer` element. These will be distributed evenly as a single row on desktop and collapse into a list with a more button like styling on smaller breakpoints.
 
+To control which portion of the image is focused on when letter boxing is applied to the media wrap, an image alignment class can be added to the image. `card-img-top` or `card-img-bottom` to focus on the top or bottom, while the standard `card-img` will use the center.
+
 ```
 <div class="card card-overlay">
   <div class="card-body">
