@@ -74,6 +74,8 @@ Note the optional `<span>`'s for additional information.
       </nav>
 ```
 
+By default links will wrap on to multiple lines. To prevent this a `nowrap` class can be added to either the nav or ul element of the linked list.
+
 ## In-page Navigation (Jumplinks)
 Jumplinks can be implemented as follows:
 
