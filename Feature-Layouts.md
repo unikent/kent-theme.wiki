@@ -58,3 +58,5 @@ A Infographic Feature Layout is implemented as a [Card Panel](https://github.com
   </div>
 </div>
 ```
+
+![screen shot 2016-11-17 at 16 45 02](https://cloud.githubusercontent.com/assets/9929369/20398416/4a33526a-ace5-11e6-9033-6a1fca42ca32.png)
