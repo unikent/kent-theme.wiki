@@ -34,7 +34,18 @@ Images in content pages should ideally be put in a `<figure>` tag. This allows f
 
 #### Alignment
 
-A figure can be aligned right by adding a `.figure-right` to the `<figure>` tag as follows:
+A figures appearance and alignment can be controlled by setting an alignment class. The following 5 options are possible.
+
+* *figure-left* - Figure will be aligned to the left
+* *figure-right* - Figure will be aligned to the right
+* *figure-pull-left* - Figure will pop out of the left side of the content-container
+* *figure-pull-right* - Figure will pop out of the right side of the content-container
+* *full-width* - Figure will extend to the full browser width. (similar to a feature panel)
+* The class can also be left empty, to leave the figure as a standard image that sits within its content container.
+
+Full support for these classes is currently only available when used within a `content-main`
+
+The markup looks roughly as follows:
 
     <figure class="figure-right">
       <div class="media-wrap">
@@ -42,7 +53,6 @@ A figure can be aligned right by adding a `.figure-right` to the `<figure>` tag 
       </div>
       <figcaption>Patrick</figcaption>
     </figure>
-
 
 #### Copyright credit and license
 
