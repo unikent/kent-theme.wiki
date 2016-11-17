@@ -1,10 +1,9 @@
-# Summary listings
-  * [News listing](#news-listing)
-  * [Events listing](#events-listing)
-  * [Profile listing](#profile-listing)
+# Feature Layouts
+  * [News Feature Layout](#news-feature-layout)
+  * [Profile Feature Layout](#profile-feature-layout)
+  * [Infographic Feature Layout](#infographic-feature-layout)
 
-
-## News listing
+## News Feature Layout
 A news listing is implemented as a [Card Panel](https://github.com/unikent/kent-theme/wiki/Card-Panels).
 Where each card is is a news item formatted as below:
 ```
@@ -16,9 +15,7 @@ Where each card is is a news item formatted as below:
 ```
 ![news-listing](https://cloud.githubusercontent.com/assets/9929369/13432601/47e9634c-dfc6-11e5-89c7-74f07eaba97e.png)
 
-## Events listing
-
-## Profile listing
+## Profile Feature Layout
 A profile listing is implemented as a [Card Panel](https://github.com/unikent/kent-theme/wiki/Card-Panels). Using [backed cards](https://github.com/unikent/kent-theme/wiki/Card-Panels#backed-cards) with [split headers](https://github.com/unikent/kent-theme/wiki/Card-Panels#split-header-cards).
 Where each card is is a news item formatted as below:
 ```
