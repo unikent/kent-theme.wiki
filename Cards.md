@@ -13,6 +13,7 @@
   * [Card Meta](#card-meta)
   * [Card Badges](#card-badges)
   * [Card Authors](#card-author) 
+  * [Card Tile Figure](#card-title-figure)
   * [Card Bordered Item](#card-bordered-item) 
   * [Card Image Overlays](#card-image-overlays)
   * [Card Media Wrap, Card Embed Wrap](#card-media-wrap-card-embed-wrap)
@@ -138,6 +139,9 @@ To add an author link with an accompanying avatar you can use the `card-author` 
 </a>
 ```
 ![card-author](https://cloud.githubusercontent.com/assets/9929369/13111631/c40cb73c-d57e-11e5-906f-05f5564100f0.png)
+
+#### Card Title Figure
+To display numerical stats and other figures in an infographic like manner you can add a `card-title-figure` class to a `card-title` this will adjust font size appropriately with support for `<sub>` and `<sup>` tags. Combine with backed cards in different colours in a card panel to achieve an Infographic Feature Layout.
 
 #### Card Bordered Item
 To add border above and below an item in a card you can add the `card-bordered-item` class.
