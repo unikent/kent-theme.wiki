@@ -2,8 +2,7 @@
   * [News listing](#news-listing)
   * [Events listing](#events-listing)
   * [Profile listing](#profile-listing)
-  * [Course listing](#course-listing)
-  * [Project listing](#project-listing)
+
 
 ## News listing
 A news listing is implemented as a [Card Panel](https://github.com/unikent/kent-theme/wiki/Card-Panels).
