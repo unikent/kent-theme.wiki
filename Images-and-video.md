@@ -36,11 +36,11 @@ Images in content pages should ideally be put in a `<figure>` tag. This allows f
 
 A figures appearance and alignment can be controlled by setting an alignment class. The following 5 options are possible.
 
-* *figure-left* - Figure will be aligned to the left
-* *figure-right* - Figure will be aligned to the right
-* *figure-pull-left* - Figure will pop out of the left side of the content-container
-* *figure-pull-right* - Figure will pop out of the right side of the content-container
-* *full-width* - Figure will extend to the full browser width. (similar to a feature panel)
+* **figure-left** - Figure will be aligned to the left
+* **figure-right** - Figure will be aligned to the right
+* **figure-pull-left** - Figure will pop out of the left side of the content-container
+* **figure-pull-right** - Figure will pop out of the right side of the content-container
+* **full-width** - Figure will extend to the full browser width. (similar to a feature panel)
 * The class can also be left empty, to leave the figure as a standard image that sits within its content container.
 
 Full support for these classes is currently only available when used within a `content-main`
