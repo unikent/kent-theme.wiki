@@ -27,5 +27,8 @@ Adding a `.btn` class to a `<button>` or `<a>` tag will apply the default button
 
 **Note:** these are built using the `kent-button-variant` mixin in [buttons.scss](https://github.com/unikent/kent-theme/blob/develop/scss/components/buttons.scss) this is a slight variation on bootstraps own `button-variant` mixin.
 
-### Labels/Tags
-Adding a `.btn .btn-label` classes to a `<button>` or `<a>` tag style it as a label/tag.
+### Tags
+
+Tags can be used in the kent theme in the same way as the [standard bootstrap implementation](http://v4-alpha.getbootstrap.com/components/tag/). The appearance of these tags differs slightly & in addition all standard theme colours can be used in addition to those provided by bootstrap itself. 
+
+    <span class="tag tag-accent">Stuff here</span>
