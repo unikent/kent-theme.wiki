@@ -134,6 +134,7 @@ Header Overlay Cards or Hero Cards are a variant of an Overlay Card for use imme
 ##### Editorial Cards
 Editorial Cards are a variant of an Overlay Card used where a little more test is required.
 Denoted by the addition of a `editorial` class. [Card Title Wrap](#card-title-wrap) elements are styled differently, and will fill a whole half of the card. The background colour of the Card Title Wrap can be changed using an appropriate additional `editorial-{color}` class all `$brand-colors` are supported.
+Basic paragraphs and other markup are supported within the Card Title Wrap and should appear correctly without any additional classes. 
 
 ![editiorial](https://cloud.githubusercontent.com/assets/9929369/13391056/1a24e316-deca-11e5-9e05-de6a8b6141ae.png)
 
