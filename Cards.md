@@ -116,7 +116,12 @@ List cards can be used to display search results and any other data that is best
 	<span class="kf-pin tag text-accent"> Canterbury</span> 
 </div>
 ````
+
+The `selected` class can be added to the card to toggle the selected state.
+
 ![card-list](https://cloud.githubusercontent.com/assets/4137942/20428288/234e2c7e-ad80-11e6-98ab-9ae18382ac1a.gif)
+
+
 
 ##### Header/Hero Overlay Cards
 Header Overlay Cards or Hero Cards are a variant of an Overlay Card for use immediately following the departmental/section navigation. Denoted by the addition of a `header-card-overlay` class. [Card Title Wrap](#card-title-wrap) elements are styled differently, and the whole card if offset upward underneath the departmental/section navigation.
