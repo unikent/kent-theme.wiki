@@ -68,7 +68,8 @@ Copyright attribution should be added to an image wherever possible. This can be
 
 ### Letterboxing
 
-An `<img>` can be letterboxed by wrapping wrapping it with a `.media-wrap-letterbox` class. This crops the image into a letterbox at larger breakpoints with a fixed height.
+An `<img>` can be letterboxed by wrapping wrapping it with a `.media-wrap-letterbox` class. This will enforce a 2.5:1 ratio which will center vertically.
+To control how your image is cropped if it is taller than this aspect ratio you can add `card-img-top` or `card-img-bottom` to crop from either the bottom or top respectively. 
 
 ### Parallax
 
