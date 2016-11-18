@@ -111,7 +111,7 @@ The following card's should be used within a card panel with the `cards-list` cl
 ````
 <div class="card card-linked chevron-link">
 	<a href="#" class="card-title-link ">
-		<h3 style="display:inline;">Course name - <span class="advanced-search-award">Award</span></h3>
+		<h3 style="display:inline;">Course name - <span>Award</span></h3>
 	</a>
 	<a href="#" class="faux-link-overlay" aria-hidden="true">Course name</a>
 	
