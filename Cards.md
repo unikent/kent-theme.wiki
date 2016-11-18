@@ -19,6 +19,7 @@
   * [Card Image Overlays](#card-image-overlays)
   * [Card Media Wrap, Card Embed Wrap](#card-media-wrap-card-embed-wrap)
   * [Card Title Wrap](#card-title-wrap)
+  * [Card Title Overlap](#card-title-overlap)
 
 Cards are an extension of the Bootstrap4 concept of cards. [Docs here](http://v4-alpha.getbootstrap.com/components/card/). The majority of Bootstraps's features of Cards are available though not all combinations are necessarily supported or tested.
 There are a number of notable additions which are key to creating theme components, these are documented below.
