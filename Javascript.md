@@ -260,6 +260,7 @@ This is maintained in an external library. It is planned to provide user & conte
 This primarily only features on mobile, controlling both the primary search and menu tabs. On desktop it is still used in order to switch the main menu in to search mode.
 
 Each menu will fire a `globalmenu:open` event when opened, and a `globalmenu:close` when closed. Each of this is passed with the toggled menu as its parameter.
+Opening the global, audience or search menu on mobile breakpoints should disable scrolling.
 
 Additionally the following options are available via the `window.KENT.global_nav` object.
 
@@ -272,6 +273,7 @@ Additionally the following options are available via the `window.KENT.global_nav
 
 #### 3. Primary Navigation 
 This menu provides the 3 top level links & the drop-downs found on every page of the site. On mobile, this menu is contained within the global navigation's hamburger menu, while on desktop it is always displayed.
+On mobile scrolling should be disabled when the menu is open.
 
 #### 4. Sectional Navigation
 This provides local navigation for the current section of the site. 
