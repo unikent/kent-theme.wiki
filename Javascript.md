@@ -199,8 +199,22 @@ The current pre-set configs are:
 * profile_feature  _(for profile feature only)_
 * card_panel _(responsive slider suitable for generic card panel with 4 cards)_
 
-
 Please see https://github.com/unikent/kent-theme/wiki/Feature-panels#slider-feature-panel for examples of its use.
+
+The responsive breakpoints used by this components can be adjusted by adding the below before the kent theme js is included.
+
+```
+window.KENT.settings.breakpoints = {
+	'sm':   576,
+	'md':   720,
+	'lg':   940,
+	'xl':   1140,
+	'xxl':  1140,
+	'xxxl': 1140
+};
+```
+
+			
 
 ## Parallax
 Parallax on the kent theme is handled via the [Stellar.js](http://markdalgleish.com/projects/stellar.js/docs/) library.
