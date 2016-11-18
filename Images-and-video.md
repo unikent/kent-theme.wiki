@@ -8,11 +8,6 @@
     * [Parallax](#parallax)
   * [Video](#video)
     * [Video launcher](#video-launcher)
-    * [Feature panel modal](#feature-panel-modal)
-    * [Feature panel with looping video](#feature-panel-with-looping-video)
-    * [Content page video](#content-page-video)
-    * [Closed captioning/transcripts](#closed-captioningtranscripts)
-  * [Creating impact with videos and images \- selection and quality](#creating-impact-with-videos-and-images---selection-and-quality)
 
 ## Images
 ### Responsive images
