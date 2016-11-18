@@ -274,19 +274,18 @@ A slider feature is a modification of a [Standard feature panel](#standard-featu
 A Hero or Header feature panel is implemented as a [Header/Hero overlay Card](https://github.com/unikent/kent-theme/wiki/Cards#headerhero-overlay-cards).
 ```
 <div class="card card-overlay header-card-overlay">
-  <div class="card-body">
-    <div class="card-media-wrap">
-      <img class="card-img-bottom" src="/media/images/frog-16x9.jpg" alt="">
-    </div>
-    <div class="card-title-wrap card-title-wrap-link">
-      <a class="card-title-link" href="/news/science/8723/you-scratch-my-back-and-i-might-scratch-yours-chimpanzees">
-          <h2 class="card-title">Surveys of amphibians and reptiles</h2>
-      </a>
-      <a class="faux-link-overlay" href="/news/science/8723/you-scratch-my-back-and-i-might-scratch-yours-chimpanzees" aria-hidden="true">Surveys of amphibians and reptiles</a>
-      <p class="card-text">Innovative new survey protocol demonstrates the impact of the University's research.</p>
-      </div>
-    </a>
-  </div>
+	<div class="card-body">
+		<div class="card-media-wrap">
+			<img class="card-img-bottom" src="/media/images/frog-16x9.jpg" alt="">
+		</div>
+		<div class="card-title-wrap card-title-wrap-link">
+			<a class="card-title-link" href="/news/science/8723/you-scratch-my-back-and-i-might-scratch-yours-chimpanzees">
+				<h2 class="card-title">Surveys of amphibians and reptiles</h2>
+			</a>
+			<a class="faux-link-overlay" href="/news/science/8723/you-scratch-my-back-and-i-might-scratch-yours-chimpanzees" aria-hidden="true">Surveys of amphibians and reptiles</a>
+     			<p class="card-text">Innovative new survey protocol demonstrates the impact of the University's research.</p>
+		</div>
+	</div>
 </div>
 ```
 
