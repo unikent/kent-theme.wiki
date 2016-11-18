@@ -81,8 +81,6 @@ An `<img>` can also be parallaxed by wrapping wrapping it with a `.media-wrap-pa
 
 ## Video
 
-There are a number of bootstrap utilities handy for embedding videos. See the [Components/Utilities/Responsive embeds](http://v4-alpha.getbootstrap.com/components/utilities/#responsive-embeds) section of the bootstrap documentation for more details. 
-
 ### Video launcher
 
 Video's on the kent theme use [Plyr](https://github.com/selz/plyr) and can be created by adding the `video-launcher` class to any block level element. The video launcher must contain at minimum `video-player` class with either an HTMl5 video or youtube/vimeo embed code within it.
