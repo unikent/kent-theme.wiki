@@ -8,6 +8,7 @@
     * [Parallax](#parallax)
   * [Video](#video)
     * [Video launcher](#video-launcher)
+  * [Embeds](#embeds)
 
 ## Images
 ### Responsive images
@@ -118,3 +119,6 @@ More details on the settings available for the [Video launcher](https://github.c
 		<div data-type="youtube" data-video-id="ID_HERE"></div>
 	</div>
 
+##Embeds
+
+We have added a `embed-responsive-2_5by1` class for 2.5:1 ratio embeds to match the standard feature panels.
