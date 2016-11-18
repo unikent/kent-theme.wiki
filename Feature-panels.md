@@ -133,7 +133,7 @@ A [Standard feature panel](#standard-feature-panel) can easily replace its image
     <p class="card-text">Through our European centres and partnerships with universities around the world, we are engaged in collaborative research - empowering the community, changing the world.</p>
   </div>
   <div class="card-media-wrap">
-    <div class="card-embed-wrap embed-responsive embed-responsive-16by9 click-to-interact">
+    <div class="card-embed-wrap embed-responsive embed-responsive-2_5by1 click-to-interact">
       <iframe class="embed-responsive-item" src="https://www.google.com/maps/d/embed?mid=ziomgBMrnTMA.ktkmY8mmBPqE" allowfullscreen=""></iframe>
     </div>
   </div>
