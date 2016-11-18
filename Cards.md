@@ -104,7 +104,7 @@ Overlay cards should have the below structure as a minimum, with [a sufficiently
 
 #### List card
 
-List cards can be used to display search results and any other data that is best shown in a list view. It is also used extensively by the inline quickspot outputs.
+List cards can be used to display search results and any other data that is best shown in a list view. It is also used extensively by the [inline quickspot](https://github.com/unikent/kent-theme/wiki/Javascript#advanced-usage) outputs.
 
 The following card's should be used within a card panel with the `cards-list` class or have the `card-list-item` class added to them.
 
