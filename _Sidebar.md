@@ -17,3 +17,4 @@
   * [Article page](https://github.com/unikent/kent-theme/wiki/Article-page)
   * [Course page](https://github.com/unikent/kent-theme/wiki/Course-page)
 * [Javascript Components](https://github.com/unikent/kent-theme/wiki/Javascript)
+* [Dependencies](https://github.com/unikent/kent-theme/wiki/dependencies)
