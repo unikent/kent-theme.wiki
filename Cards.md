@@ -101,6 +101,23 @@ Overlay cards should have the below structure as a minimum, with [a sufficiently
 ```
 ![card-overlay](https://cloud.githubusercontent.com/assets/9929369/13391170/bc774c94-deca-11e5-98d6-6dfe80fb086e.png)
 
+#### List card
+
+List cards can be used to display search results and any other data that is best shown in a list view. It is also used extensively by the inline quickspot outputs.
+
+````
+<div class="card card-linked chevron-link">
+	<a href="#" class="card-title-link ">
+		<h3 style="display:inline;">Course name - <span class="advanced-search-award">Award</span></h3>
+	</a>
+	<a href="#" class="faux-link-overlay" aria-hidden="true">Course name</a>
+	
+	<span class="kf-clock tag text-accent"> Full-time only</span>
+	<span class="kf-pin tag text-accent"> Canterbury</span> 
+</div>
+````
+![card-list](https://cloud.githubusercontent.com/assets/4137942/20428288/234e2c7e-ad80-11e6-98ab-9ae18382ac1a.gif)
+
 ##### Header/Hero Overlay Cards
 Header Overlay Cards or Hero Cards are a variant of an Overlay Card for use immediately following the departmental/section navigation. Denoted by the addition of a `header-card-overlay` class. [Card Title Wrap](#card-title-wrap) elements are styled differently, and the whole card if offset upward underneath the departmental/section navigation.
 
