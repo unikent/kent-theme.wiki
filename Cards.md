@@ -9,6 +9,7 @@
   * [Overlay Cards](#overlay-cards)
     * [Header/Hero Overlay Cards](#headerhero-overlay-cards)
     * [Editorial Cards](#editorial-cards)
+ * [Card list](#list-card)
 * [Card Elements](#card-elements)
   * [Card Meta](#card-meta)
   * [Card Badges](#card-badges)
@@ -104,6 +105,8 @@ Overlay cards should have the below structure as a minimum, with [a sufficiently
 #### List card
 
 List cards can be used to display search results and any other data that is best shown in a list view. It is also used extensively by the inline quickspot outputs.
+
+The following card's should be used within a card panel with the `cards-list` class or have the `card-list-item` class added to them.
 
 ````
 <div class="card card-linked chevron-link">
