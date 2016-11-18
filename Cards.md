@@ -238,3 +238,31 @@ To link a `card-title-wrap` the faux overlay pattern is used. This just requires
 ```
 
 In headers the `card-title-wrap` will automatically be restyled to use a shaded bottom. This can be prevented by adding a `force-block` class which will cause it to fall back to its default block display.
+
+#### Catd Tile Overlap
+This element is unique to [Overlay Cards](#overlay-cards) or their [Header/Hero Variants](#header-overlay-cards).
+For content pages where you wish to have the page title overlap a header feature you can use a `card-title-overlap` rather than a `card-title-wrap` with a overlay card.
+When used on a page using the content grid add an additional `overlap-content-container` class in order to match the container widths correctly.
+This will appear as below:
+```
+<div class="card card-overlay header-card-overlay">
+	<div class="card-body">
+		<div class="card-media-wrap">
+			<img class="card-img" src="/media/images/paintbrush-16x9.jpg">
+		</div>
+		<div class="card-title-overlap overlap-content-container">
+			<nav class="breadcrumb ">
+	<a href="https://beta-test.kent.ac.uk/courses" rel="index">University of Kent</a>
+
+						<a href="/courses" rel="up">Courses</a>
+								<a href="/courses/undergraduate" rel="up">Undergraduate 2017</a>
+								<span>Accounting and Finance</span>
+			</nav>			<h1>
+				Accounting and Finance - BA (Hons)							</h1>
+							<p class="card-subtitle">UCAS code N400</p>
+					</div>
+        
+	</div>
+</div>
+```
+![screen shot 2016-11-18 at 11 49 12](https://cloud.githubusercontent.com/assets/9929369/20429209/28da13ba-ad85-11e6-8b02-5f1065a85a38.png)
