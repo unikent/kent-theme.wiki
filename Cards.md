@@ -191,7 +191,8 @@ Embeds and Iframes within a card should be wrapped with a `card-embed-wrap` clas
 #### Card Title Wrap
 This element is unique to [Overlay Cards](#overlay-cards) or their [Header/Hero Variants](#header-overlay-cards).
 Use the following markup to add title blocks to these elements.
-To move the title to the right add the `pull-right` class to the `card-title-wrap` element.
+To move the title to the right add the `pull-right` class to the `card-title-wrap` element. `pull-bottom` can also be used to position the block at the bottom.
+
 ```
 <div class="card-title-wrap">
   <h2 class="card-title">Local thinking, global impact</h2>
@@ -199,10 +200,15 @@ To move the title to the right add the `pull-right` class to the `card-title-wra
 </div>
 ```
 
-The `card-title-wrap` element can be a link in which case you should add the `card-title-wrap-link` class. This will add a chevron and hover transition to the element.
+To link a `card-title-wrap` the faux overlay pattern is used. This just requires the addition of `card-title-wrap-link` class and the `faux-link-overlay` as below. This will add a chevron and hover transition to the element.
 ```
-<a href="#" class="card-title-wrap card-title-wrap-link">
-  <h2 class="card-title">Local thinking, global impact</h2>
-  <p class="card-text">Through our European centres and partnerships with universities around the world, we are engaged in collaborative research - empowering the community, changing the world.</p>
-</a>
+<div class="card-title-wrap card-title-wrap-link">
+	<a class="card-title-link" href="#">
+		<h2 class="card-title">Local thinking, global impact</h2>
+	</a>
+	<a class="faux-link-overlay" href="#" aria-hidden="true">Local thinking, global impact</a>
+	<p class="card-text">Through our European centres and partnerships with universities around the world, we are engaged in collaborative research - empowering the community, changing the world.</p>
+</div>
 ```
+
+In headers the `card-title-wrap` will automatically be restyled to use a shaded bottom. This can be prevented by adding a `force-block` class which will cause it to fall back to its default block display.
