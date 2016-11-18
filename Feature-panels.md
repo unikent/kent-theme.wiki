@@ -27,11 +27,11 @@ To control which portion of the image is focused on when letter boxing is applie
 <div class="card card-overlay">
   <div class="card-body">
     <div class="card-title-wrap card-title-wrap-link pull-right">
-	<a class="card-title-link" href="#">
-		<h2 class="card-title">Block heading</h2>
-	</a>
-	<a class="faux-link-overlay" href="#" aria-hidden="true">Block heading</a>
-	<p class="card-text">Block description text</p>
+        <a class="card-title-link" href="#">
+            <h2 class="card-title">Block heading</h2>
+        </a>
+        <a class="faux-link-overlay" href="#" aria-hidden="true">Block heading</a>
+        <p class="card-text">Block description text</p>
     </div>
     <div class="card-media-wrap">
       <img class="card-img-bottom" src="/media/images/students.jpg">
